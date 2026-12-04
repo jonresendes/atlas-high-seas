@@ -1,0 +1,13827 @@
+{
+"c": {
+"AF": {
+"cl": [
+[
+"dry grassland",
+0.31
+],
+[
+"hot desert",
+0.28
+],
+[
+"cold winter",
+0.17
+]
+],
+"kg": [
+[
+"BWh",
+0.285
+],
+[
+"BSk",
+0.264
+],
+[
+"Dsb",
+0.171
+]
+],
+"lf": [
+[
+"range",
+"Hindu Kush"
+],
+[
+"desert",
+"Dasht-e Margo"
+],
+[
+"desert",
+"Registan Desert"
+],
+[
+"range",
+"Paropamisus Mountains"
+]
+],
+"riv": [
+"Panj",
+"Helmand"
+],
+"lk": [],
+"pk": [
+[
+"Noshaq",
+7492
+]
+],
+"sea": [],
+"cargo": {
+"iron": 3,
+"stone": 2,
+"grain": 1,
+"spice": 1
+},
+"why": {
+"iron": "the Hindu Kush, mountains",
+"stone": "the Hindu Kush, mountains",
+"grain": "dry grassland (steppe)",
+"spice": "the Dasht-e Margo, desert salt"
+},
+"land": [
+"CN",
+"IR",
+"PK",
+"TJ",
+"TM",
+"UZ"
+],
+"searoute": [],
+"neutral": false
+},
+"AL": {
+"cl": [
+[
+"Mediterranean",
+0.75
+],
+[
+"mild and rainy",
+0.18
+],
+[
+"cold winter",
+0.03
+]
+],
+"kg": [
+[
+"Csa",
+0.449
+],
+[
+"Csb",
+0.302
+],
+[
+"Cfb",
+0.176
+]
+],
+"lf": [
+[
+"range",
+"Pindus Mountains"
+],
+[
+"range",
+"Dinaric Alps"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Korab",
+2764
+]
+],
+"sea": [
+"Adriatic Sea",
+"Ionian Sea"
+],
+"cargo": {
+"fish": 2,
+"iron": 3,
+"stone": 3,
+"grain": 3
+},
+"why": {
+"fish": "a coast on the Adriatic Sea",
+"iron": "the Dinaric Alps, mountains",
+"stone": "the Dinaric Alps, mountains",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"GR",
+"ME",
+"MK"
+],
+"searoute": [
+"BA",
+"HR",
+"IT"
+],
+"neutral": false
+},
+"DZ": {
+"cl": [
+[
+"hot desert",
+0.89
+],
+[
+"dry grassland",
+0.05
+],
+[
+"Mediterranean",
+0.04
+]
+],
+"kg": [
+[
+"BWh",
+0.886
+],
+[
+"BSk",
+0.048
+],
+[
+"Csa",
+0.04
+]
+],
+"lf": [
+[
+"desert",
+"Sahara"
+],
+[
+"range",
+"Atlas Mountains"
+],
+[
+"range",
+"Ahaggar Mountains"
+],
+[
+"desert",
+"Hamada du Draa"
+],
+[
+"desert",
+"Tassili oua-n-Ahaggar"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Tahat",
+2908
+]
+],
+"sea": [
+"Mediterranean Sea"
+],
+"cargo": {
+"fish": 2,
+"iron": 2,
+"stone": 2,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Mediterranean Sea",
+"iron": "the Atlas Mountains, mountains",
+"stone": "the Atlas Mountains, mountains",
+"spice": "the Sahara, desert salt"
+},
+"land": [
+"LY",
+"MA",
+"ML",
+"MR",
+"NE",
+"TN"
+],
+"searoute": [
+"ES",
+"IT"
+],
+"neutral": false
+},
+"AD": {
+"cl": [
+[
+"mild and rainy",
+0.89
+],
+[
+"taiga",
+0.11
+]
+],
+"kg": [
+[
+"Cfb",
+0.468
+],
+[
+"Cfc",
+0.419
+],
+[
+"Dfc",
+0.113
+]
+],
+"lf": [
+[
+"range",
+"Pyrenees"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Coma Pedrosa",
+2943
+]
+],
+"sea": [],
+"cargo": {
+"timber": 1,
+"iron": 1,
+"stone": 1
+},
+"why": {
+"timber": "cool, rainy forest climate",
+"iron": "the Pyrenees, mountains",
+"stone": "the Pyrenees, mountains"
+},
+"land": [
+"ES",
+"FR"
+],
+"searoute": [],
+"neutral": false
+},
+"AO": {
+"cl": [
+[
+"savanna",
+0.46
+],
+[
+"warm, dry winter",
+0.23
+],
+[
+"dry grassland",
+0.17
+]
+],
+"kg": [
+[
+"Aw",
+0.458
+],
+[
+"Cwa",
+0.234
+],
+[
+"BSh",
+0.171
+]
+],
+"lf": [
+[
+"basin",
+"Congo Basin"
+],
+[
+"plateau",
+"Bié Plateau"
+],
+[
+"plateau",
+"Huíla Plateau"
+]
+],
+"riv": [
+"Kasai",
+"Zambezi",
+"Cubango"
+],
+"lk": [],
+"pk": [
+[
+"Mount Moco",
+2620
+]
+],
+"sea": [
+"Atlantic Ocean"
+],
+"cargo": {
+"fish": 2,
+"iron": 1,
+"stone": 2,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"iron": "Mount Moco (2,620 m), mountains",
+"stone": "the Bié Plateau, rocky uplands",
+"grain": "savanna grassland"
+},
+"land": [
+"CD",
+"CG",
+"NA",
+"ZM"
+],
+"searoute": [
+"GA"
+],
+"neutral": false
+},
+"AG": {
+"cl": [
+[
+"monsoon",
+1.0
+]
+],
+"kg": [
+[
+"Am",
+1.0
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Obama",
+402
+]
+],
+"sea": [
+"Caribbean Sea",
+"Atlantic Ocean"
+],
+"cargo": {
+"fish": 3,
+"timber": 1
+},
+"why": {
+"fish": "an island nation on the Caribbean Sea",
+"timber": "rainforest climate"
+},
+"land": [],
+"searoute": [
+"DM",
+"KN",
+"LC",
+"VC",
+"VE"
+],
+"neutral": false
+},
+"AR": {
+"cl": [
+[
+"dry grassland",
+0.32
+],
+[
+"warm and humid",
+0.24
+],
+[
+"warm, dry winter",
+0.16
+]
+],
+"kg": [
+[
+"BSk",
+0.249
+],
+[
+"Cfa",
+0.237
+],
+[
+"Cwa",
+0.159
+]
+],
+"lf": [
+[
+"plain",
+"Pampas"
+],
+[
+"range",
+"Andes"
+],
+[
+"plain",
+"Gran Chaco"
+],
+[
+"plain",
+"Chaco Austral"
+],
+[
+"wetland",
+"Entre Ríos"
+]
+],
+"riv": [
+"Paraná",
+"Neuquén",
+"Colorado"
+],
+"lk": [
+"Mar Chiquita",
+"Lake Argentino",
+"Lake Viedma"
+],
+"pk": [
+[
+"Aconcagua",
+6959
+]
+],
+"sea": [
+"Atlantic Ocean",
+"Río de la Plata",
+"San Jorge Gulf"
+],
+"cargo": {
+"fish": 2,
+"iron": 3,
+"stone": 2,
+"grain": 3
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"iron": "the Andes, mountains",
+"stone": "the Andes, mountains",
+"grain": "the Pampas, plains"
+},
+"land": [
+"BO",
+"BR",
+"CL",
+"PY",
+"UY"
+],
+"searoute": [],
+"neutral": false
+},
+"AM": {
+"cl": [
+[
+"cold winter",
+0.83
+],
+[
+"dry grassland",
+0.1
+],
+[
+"taiga",
+0.04
+]
+],
+"kg": [
+[
+"Dfb",
+0.7
+],
+[
+"Dfa",
+0.116
+],
+[
+"BSk",
+0.095
+]
+],
+"lf": [
+[
+"range",
+"Lesser Caucasus"
+]
+],
+"riv": [],
+"lk": [
+"Lake Sevan"
+],
+"pk": [
+[
+"Mount Aragats",
+4090
+]
+],
+"sea": [],
+"cargo": {
+"timber": 2,
+"iron": 3,
+"stone": 3,
+"grain": 2
+},
+"why": {
+"timber": "cool, rainy forest climate",
+"iron": "the Lesser Caucasus, mountains",
+"stone": "the Lesser Caucasus, mountains",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"AZ",
+"GE",
+"IR",
+"TR"
+],
+"searoute": [],
+"neutral": false
+},
+"AU": {
+"cl": [
+[
+"hot desert",
+0.42
+],
+[
+"dry grassland",
+0.36
+],
+[
+"savanna",
+0.1
+]
+],
+"kg": [
+[
+"BWh",
+0.416
+],
+[
+"BSh",
+0.295
+],
+[
+"Aw",
+0.097
+]
+],
+"lf": [
+[
+"plateau",
+"Western Plateau"
+],
+[
+"basin",
+"Great Artesian Basin"
+],
+[
+"basin",
+"Murray–Darling Basin"
+],
+[
+"range",
+"Great Dividing Range"
+],
+[
+"desert",
+"Great Sandy Desert"
+]
+],
+"riv": [
+"Murray",
+"Darling",
+"Fitzroy"
+],
+"lk": [
+"Eyre North",
+"Lake Torrens",
+"Lake Gairdner"
+],
+"pk": [
+[
+"Mount Kosciuszko",
+2228
+]
+],
+"sea": [
+"Pacific Ocean",
+"Indian Ocean",
+"Tasman Sea"
+],
+"cargo": {
+"fish": 3,
+"iron": 2,
+"stone": 2,
+"grain": 1,
+"spice": 1
+},
+"why": {
+"fish": "an island nation on the Pacific Ocean",
+"iron": "the Great Dividing Range, mountains",
+"stone": "the Great Dividing Range, mountains",
+"grain": "dry grassland (steppe)",
+"spice": "the Great Sandy Desert, desert salt"
+},
+"land": [],
+"searoute": [
+"ID",
+"NZ",
+"PG",
+"TL"
+],
+"neutral": false
+},
+"AT": {
+"cl": [
+[
+"mild and rainy",
+0.62
+],
+[
+"taiga",
+0.18
+],
+[
+"cold winter",
+0.1
+]
+],
+"kg": [
+[
+"Cfb",
+0.624
+],
+[
+"Dfc",
+0.183
+],
+[
+"Dfb",
+0.097
+]
+],
+"lf": [
+[
+"range",
+"Alps"
+]
+],
+"riv": [
+"Danube",
+"Mur"
+],
+"lk": [],
+"pk": [
+[
+"Grossglockner",
+3798
+]
+],
+"sea": [],
+"cargo": {
+"timber": 2,
+"iron": 3,
+"stone": 3
+},
+"why": {
+"timber": "cool, rainy forest climate",
+"iron": "the Alps, mountains",
+"stone": "the Alps, mountains"
+},
+"land": [
+"CH",
+"CZ",
+"DE",
+"HU",
+"IT",
+"LI",
+"SI",
+"SK"
+],
+"searoute": [],
+"neutral": false
+},
+"AZ": {
+"cl": [
+[
+"dry grassland",
+0.55
+],
+[
+"cold winter",
+0.18
+],
+[
+"warm and humid",
+0.15
+]
+],
+"kg": [
+[
+"BSk",
+0.554
+],
+[
+"Cfa",
+0.154
+],
+[
+"Dfb",
+0.15
+]
+],
+"lf": [
+[
+"range",
+"Lesser Caucasus"
+],
+[
+"range",
+"Caucasus Mountains"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Bazardüzü",
+4466
+]
+],
+"sea": [],
+"cargo": {
+"iron": 3,
+"stone": 3,
+"grain": 3
+},
+"why": {
+"iron": "the Caucasus Mountains, mountains",
+"stone": "the Caucasus Mountains, mountains",
+"grain": "dry grassland (steppe)"
+},
+"land": [
+"AM",
+"GE",
+"IR",
+"RU",
+"TR"
+],
+"searoute": [],
+"neutral": false
+},
+"BS": {
+"cl": [
+[
+"savanna",
+1.0
+]
+],
+"kg": [
+[
+"Aw",
+0.957
+],
+[
+"As",
+0.043
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Alvernia",
+63
+]
+],
+"sea": [
+"Atlantic Ocean",
+"Florida Strait"
+],
+"cargo": {
+"fish": 3,
+"grain": 2
+},
+"why": {
+"fish": "an island nation on the Atlantic Ocean",
+"grain": "savanna grassland"
+},
+"land": [],
+"searoute": [
+"CA",
+"CU",
+"DO",
+"HT",
+"JM",
+"US"
+],
+"neutral": false
+},
+"BH": {
+"cl": [
+[
+"hot desert",
+1.0
+]
+],
+"kg": [
+[
+"BWh",
+1.0
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mountain of Smoke",
+134
+]
+],
+"sea": [
+"Persian Gulf"
+],
+"cargo": {
+"fish": 3,
+"spice": 1
+},
+"why": {
+"fish": "an island nation on the Persian Gulf",
+"spice": "desert salt pans"
+},
+"land": [],
+"searoute": [
+"AE",
+"IR",
+"KW",
+"QA",
+"SA"
+],
+"neutral": false
+},
+"BD": {
+"cl": [
+[
+"savanna",
+0.56
+],
+[
+"monsoon",
+0.32
+],
+[
+"warm, dry winter",
+0.12
+]
+],
+"kg": [
+[
+"Aw",
+0.556
+],
+[
+"Am",
+0.324
+],
+[
+"Cwa",
+0.12
+]
+],
+"lf": [
+[
+"plain",
+"Indo-Gangetic Plain"
+],
+[
+"delta",
+"Ganges Delta"
+],
+[
+"wetland",
+"Sundarbans"
+]
+],
+"riv": [
+"Brahmaputra",
+"Ganges"
+],
+"lk": [],
+"pk": [
+[
+"Mowdok Mual",
+1052
+]
+],
+"sea": [
+"Bay of Bengal"
+],
+"cargo": {
+"fish": 2,
+"timber": 2,
+"stone": 1,
+"grain": 3
+},
+"why": {
+"fish": "a coast on the Bay of Bengal",
+"timber": "rainforest climate",
+"stone": "hills up to 1,052 m (Mowdok Mual)",
+"grain": "the Indo-Gangetic Plain, plains"
+},
+"land": [
+"IN",
+"MM"
+],
+"searoute": [],
+"neutral": false
+},
+"BB": {
+"cl": [
+[
+"tropical",
+1
+]
+],
+"kg": [
+[
+"A",
+1
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Hillaby",
+340
+]
+],
+"sea": [
+"Caribbean Sea",
+"Atlantic Ocean"
+],
+"cargo": {
+"fish": 3
+},
+"why": {
+"fish": "an island nation on the Caribbean Sea"
+},
+"land": [],
+"searoute": [
+"DM",
+"GD",
+"LC",
+"TT",
+"VC",
+"VE"
+],
+"neutral": false
+},
+"BY": {
+"cl": [
+[
+"cold winter",
+0.96
+],
+[
+"mild and rainy",
+0.04
+]
+],
+"kg": [
+[
+"Dfb",
+0.959
+],
+[
+"Cfb",
+0.041
+]
+],
+"lf": [
+[
+"plain",
+"North European Plain"
+]
+],
+"riv": [
+"Dnieper",
+"Daugava"
+],
+"lk": [],
+"pk": [
+[
+"Dzyarzhynskaya Hara",
+346
+]
+],
+"sea": [],
+"cargo": {
+"timber": 2,
+"grain": 3
+},
+"why": {
+"timber": "cool, rainy forest climate",
+"grain": "the North European Plain, plains"
+},
+"land": [
+"LT",
+"LV",
+"PL",
+"RU",
+"UA"
+],
+"searoute": [],
+"neutral": false
+},
+"BE": {
+"cl": [
+[
+"mild and rainy",
+1.0
+]
+],
+"kg": [
+[
+"Cfb",
+1.0
+]
+],
+"lf": [
+[
+"plain",
+"North European Plain"
+],
+[
+"range",
+"Ardennes"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Signal de Botrange",
+694
+]
+],
+"sea": [
+"North Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 1,
+"stone": 2,
+"grain": 1
+},
+"why": {
+"fish": "a coast on the North Sea",
+"timber": "cool, rainy forest climate",
+"stone": "the Ardennes, hills",
+"grain": "the North European Plain, plains"
+},
+"land": [
+"DE",
+"FR",
+"LU",
+"NL"
+],
+"searoute": [
+"GB"
+],
+"neutral": false
+},
+"BZ": {
+"cl": [
+[
+"monsoon",
+0.65
+],
+[
+"savanna",
+0.21
+],
+[
+"rainforest",
+0.14
+]
+],
+"kg": [
+[
+"Am",
+0.646
+],
+[
+"Aw",
+0.2
+],
+[
+"Af",
+0.143
+]
+],
+"lf": [
+[
+"range",
+"Maya Mountains"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Doyle's Delight",
+1174
+]
+],
+"sea": [
+"Caribbean Sea",
+"Gulf of Honduras"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 3,
+"stone": 2
+},
+"why": {
+"fish": "a coast on the Caribbean Sea",
+"timber": "rainforest climate",
+"iron": "the Maya Mountains, mountains",
+"stone": "the Maya Mountains, mountains"
+},
+"land": [
+"GT",
+"MX"
+],
+"searoute": [
+"HN",
+"NI"
+],
+"neutral": false
+},
+"BJ": {
+"cl": [
+[
+"savanna",
+0.95
+],
+[
+"dry grassland",
+0.05
+]
+],
+"kg": [
+[
+"Aw",
+0.949
+],
+[
+"BSh",
+0.051
+]
+],
+"lf": [],
+"riv": [
+"Niger"
+],
+"lk": [],
+"pk": [
+[
+"Atakora Mountains",
+641
+]
+],
+"sea": [
+"Gulf of Guinea"
+],
+"cargo": {
+"fish": 2,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the Gulf of Guinea",
+"grain": "savanna grassland"
+},
+"land": [
+"BF",
+"NE",
+"NG",
+"TG"
+],
+"searoute": [
+"CI",
+"GH"
+],
+"neutral": false
+},
+"BT": {
+"cl": [
+[
+"highland",
+0.45
+],
+[
+"warm, dry winter",
+0.27
+],
+[
+"tundra",
+0.21
+]
+],
+"kg": [
+[
+"Cwb",
+0.437
+],
+[
+"Cwa",
+0.269
+],
+[
+"ET",
+0.211
+]
+],
+"lf": [
+[
+"plateau",
+"Tibetan Plateau"
+],
+[
+"range",
+"Himalayas"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Gangkhar Puensum",
+7570
+]
+],
+"sea": [],
+"cargo": {
+"timber": 3,
+"iron": 3,
+"stone": 3
+},
+"why": {
+"timber": "most of Bhutan is forest",
+"iron": "the Himalayas, mountains",
+"stone": "the Himalayas, mountains"
+},
+"land": [
+"CN",
+"IN"
+],
+"searoute": [],
+"neutral": false
+},
+"BO": {
+"cl": [
+[
+"savanna",
+0.46
+],
+[
+"dry grassland",
+0.15
+],
+[
+"monsoon",
+0.13
+]
+],
+"kg": [
+[
+"Aw",
+0.461
+],
+[
+"Am",
+0.134
+],
+[
+"BSk",
+0.089
+]
+],
+"lf": [
+[
+"basin",
+"Amazon Basin"
+],
+[
+"range",
+"Andes"
+],
+[
+"plateau",
+"Mato Grosso Plateau"
+],
+[
+"range",
+"Cordillera Oriental"
+],
+[
+"foothills",
+"Yungas"
+]
+],
+"riv": [
+"Mamoré",
+"Guaporé",
+"Pilcomayo"
+],
+"lk": [
+"Lake Titicaca"
+],
+"pk": [
+[
+"Nevado Sajama",
+6542
+]
+],
+"sea": [],
+"cargo": {
+"timber": 1,
+"iron": 3,
+"stone": 3,
+"grain": 2,
+"spice": 3
+},
+"why": {
+"timber": "rainforest climate",
+"iron": "the Andes, mountains",
+"stone": "the Andes, mountains",
+"grain": "the Gran Chaco, plains",
+"spice": "the Salar de Uyuni, a salt flat"
+},
+"land": [
+"AR",
+"BR",
+"CL",
+"PE",
+"PY"
+],
+"searoute": [],
+"neutral": false
+},
+"BA": {
+"cl": [
+[
+"mild and rainy",
+0.76
+],
+[
+"warm and humid",
+0.14
+],
+[
+"cold winter",
+0.05
+]
+],
+"kg": [
+[
+"Cfb",
+0.755
+],
+[
+"Cfa",
+0.137
+],
+[
+"Dfb",
+0.054
+]
+],
+"lf": [
+[
+"range",
+"Dinaric Alps"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Maglić",
+2387
+]
+],
+"sea": [
+"Adriatic Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 1,
+"iron": 3,
+"stone": 3,
+"grain": 1
+},
+"why": {
+"fish": "a coast on the Adriatic Sea",
+"timber": "cool, rainy forest climate",
+"iron": "the Dinaric Alps, mountains",
+"stone": "the Dinaric Alps, mountains",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"HR",
+"ME",
+"RS"
+],
+"searoute": [
+"AL",
+"GR",
+"IT",
+"SI"
+],
+"neutral": false
+},
+"BW": {
+"cl": [
+[
+"dry grassland",
+0.77
+],
+[
+"hot desert",
+0.23
+]
+],
+"kg": [
+[
+"BSh",
+0.768
+],
+[
+"BWh",
+0.232
+]
+],
+"lf": [
+[
+"desert",
+"Kalahari Desert"
+],
+[
+"saltflat",
+"Makgadikgadi Pans"
+]
+],
+"riv": [
+"Okavango",
+"Limpopo"
+],
+"lk": [],
+"pk": [
+[
+"Monalanong Hill",
+1494
+]
+],
+"sea": [],
+"cargo": {
+"stone": 1,
+"grain": 2,
+"spice": 3
+},
+"why": {
+"stone": "hills up to 1,494 m (Monalanong Hill)",
+"grain": "dry grassland (steppe)",
+"spice": "the Makgadikgadi Pans, a salt flat"
+},
+"land": [
+"NA",
+"ZA",
+"ZM",
+"ZW"
+],
+"searoute": [],
+"neutral": false
+},
+"BR": {
+"cl": [
+[
+"savanna",
+0.49
+],
+[
+"monsoon",
+0.2
+],
+[
+"rainforest",
+0.16
+]
+],
+"kg": [
+[
+"Aw",
+0.461
+],
+[
+"Am",
+0.204
+],
+[
+"Af",
+0.161
+]
+],
+"lf": [
+[
+"basin",
+"Amazon Basin"
+],
+[
+"plateau",
+"Brazilian Highlands"
+],
+[
+"plateau",
+"Mato Grosso Plateau"
+],
+[
+"plateau",
+"Guiana Highlands"
+],
+[
+"scrub",
+"Caatinga"
+]
+],
+"riv": [
+"Amazon",
+"Paraná",
+"Madeira"
+],
+"lk": [
+"Lagoa Mirim"
+],
+"pk": [
+[
+"Pico da Neblina",
+3014
+]
+],
+"sea": [
+"Atlantic Ocean"
+],
+"cargo": {
+"fish": 2,
+"timber": 2,
+"iron": 2,
+"stone": 3,
+"grain": 1,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"timber": "rainforest climate",
+"iron": "the Serra Geral, mountains",
+"stone": "the Serra Geral, mountains",
+"grain": "savanna grassland",
+"spice": "a big black pepper grower"
+},
+"land": [
+"AR",
+"BO",
+"CO",
+"GY",
+"PE",
+"PY",
+"SR",
+"UY",
+"VE"
+],
+"searoute": [
+"SN"
+],
+"neutral": false
+},
+"BN": {
+"cl": [
+[
+"rainforest",
+1.0
+]
+],
+"kg": [
+[
+"Af",
+1.0
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Bukit Pagon",
+1850
+]
+],
+"sea": [
+"South China Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"stone": 1
+},
+"why": {
+"fish": "a coast on the South China Sea",
+"timber": "rainforest climate",
+"stone": "mountains up to 1,850 m (Bukit Pagon)"
+},
+"land": [
+"MY"
+],
+"searoute": [
+"ID",
+"PH"
+],
+"neutral": false
+},
+"BG": {
+"cl": [
+[
+"warm and humid",
+0.62
+],
+[
+"mild and rainy",
+0.26
+],
+[
+"cold winter",
+0.07
+]
+],
+"kg": [
+[
+"Cfa",
+0.618
+],
+[
+"Cfb",
+0.258
+],
+[
+"Dfb",
+0.072
+]
+],
+"lf": [
+[
+"range",
+"Balkan Mountains"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Musala",
+2925
+]
+],
+"sea": [
+"Black Sea",
+"Aegean Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 1,
+"iron": 3,
+"stone": 2,
+"grain": 3
+},
+"why": {
+"fish": "a coast on the Black Sea",
+"timber": "warm, humid forest climate",
+"iron": "the Balkan Mountains, mountains",
+"stone": "the Balkan Mountains, mountains",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"GR",
+"MK",
+"RO",
+"RS",
+"TR"
+],
+"searoute": [
+"RU",
+"UA"
+],
+"neutral": false
+},
+"BF": {
+"cl": [
+[
+"dry grassland",
+0.59
+],
+[
+"savanna",
+0.36
+],
+[
+"hot desert",
+0.05
+]
+],
+"kg": [
+[
+"BSh",
+0.59
+],
+[
+"Aw",
+0.359
+],
+[
+"BWh",
+0.052
+]
+],
+"lf": [
+[
+"desert",
+"Sahara"
+],
+[
+"steppe",
+"Sahel"
+]
+],
+"riv": [
+"Black Volta",
+"White Volta"
+],
+"lk": [],
+"pk": [
+[
+"Mount Tenakourou",
+747
+]
+],
+"sea": [],
+"cargo": {
+"grain": 2
+},
+"why": {
+"grain": "the Sahel, grassland"
+},
+"land": [
+"BJ",
+"CI",
+"GH",
+"ML",
+"NE",
+"TG"
+],
+"searoute": [],
+"neutral": false
+},
+"BI": {
+"cl": [
+[
+"savanna",
+0.75
+],
+[
+"highland",
+0.19
+],
+[
+"dry grassland",
+0.06
+]
+],
+"kg": [
+[
+"Aw",
+0.748
+],
+[
+"Cwb",
+0.192
+],
+[
+"BSh",
+0.06
+]
+],
+"lf": [
+[
+"valley",
+"Great Rift Valley"
+],
+[
+"steppe",
+"Iwembere Steppe"
+]
+],
+"riv": [
+"Kagera"
+],
+"lk": [],
+"pk": [
+[
+"Mount Heha",
+2670
+]
+],
+"sea": [],
+"cargo": {
+"iron": 1,
+"stone": 2,
+"grain": 3
+},
+"why": {
+"iron": "Mount Heha (2,670 m), mountains",
+"stone": "mountains up to 2,670 m (Mount Heha)",
+"grain": "the Iwembere Steppe, grassland"
+},
+"land": [
+"CD",
+"RW",
+"TZ"
+],
+"searoute": [],
+"neutral": false
+},
+"KH": {
+"cl": [
+[
+"savanna",
+0.88
+],
+[
+"monsoon",
+0.12
+]
+],
+"kg": [
+[
+"Aw",
+0.881
+],
+[
+"Am",
+0.119
+]
+],
+"lf": [
+[
+"range",
+"Annamite Range"
+]
+],
+"riv": [
+"Mekong"
+],
+"lk": [
+"Tonlé Sap"
+],
+"pk": [
+[
+"Phnom Aural",
+1813
+]
+],
+"sea": [
+"Gulf of Thailand",
+"South China Sea"
+],
+"cargo": {
+"fish": 2,
+"iron": 2,
+"stone": 2,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the Gulf of Thailand",
+"iron": "the Annamite Range, mountains",
+"stone": "the Annamite Range, mountains",
+"grain": "savanna grassland"
+},
+"land": [
+"LA",
+"TH",
+"VN"
+],
+"searoute": [
+"CN",
+"MM"
+],
+"neutral": false
+},
+"CM": {
+"cl": [
+[
+"savanna",
+0.79
+],
+[
+"monsoon",
+0.13
+],
+[
+"dry grassland",
+0.04
+]
+],
+"kg": [
+[
+"Aw",
+0.793
+],
+[
+"Am",
+0.134
+],
+[
+"BSh",
+0.045
+]
+],
+"lf": [
+[
+"plateau",
+"Adamawa Plateau"
+],
+[
+"basin",
+"Congo Basin"
+],
+[
+"desert",
+"Sahara"
+],
+[
+"steppe",
+"Sahel"
+],
+[
+"range",
+"Mbang Mountains"
+]
+],
+"riv": [
+"Benue",
+"Sanaga",
+"Lom"
+],
+"lk": [
+"Lake Chad"
+],
+"pk": [
+[
+"Mount Cameroon",
+4040
+]
+],
+"sea": [
+"Gulf of Guinea"
+],
+"cargo": {
+"fish": 2,
+"iron": 2,
+"stone": 3,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the Gulf of Guinea",
+"iron": "the Mbang Mountains, mountains",
+"stone": "the Mbang Mountains, mountains",
+"grain": "the Sahel, grassland"
+},
+"land": [
+"CF",
+"CG",
+"GA",
+"GQ",
+"NG",
+"TD"
+],
+"searoute": [
+"ST"
+],
+"neutral": false
+},
+"CA": {
+"cl": [
+[
+"taiga",
+0.51
+],
+[
+"tundra",
+0.24
+],
+[
+"cold winter",
+0.22
+]
+],
+"kg": [
+[
+"Dfc",
+0.452
+],
+[
+"ET",
+0.242
+],
+[
+"Dfb",
+0.221
+]
+],
+"lf": [
+[
+"shield",
+"Canadian Shield"
+],
+[
+"tundra",
+"Barren Grounds"
+],
+[
+"range",
+"Mackenzie Mountains"
+],
+[
+"range",
+"Rocky Mountains"
+],
+[
+"range",
+"Coast Mountains"
+]
+],
+"riv": [
+"Mackenzie",
+"Peace",
+"Slave"
+],
+"lk": [
+"Lake Athabasca",
+"Lake Reindeer"
+],
+"pk": [
+[
+"Mount Logan",
+5959
+]
+],
+"sea": [
+"Arctic Ocean",
+"Atlantic Ocean",
+"Pacific Ocean"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 3,
+"stone": 3
+},
+"why": {
+"fish": "a coast on the Arctic Ocean",
+"timber": "taiga (northern forest) climate",
+"iron": "the Rocky Mountains, mountains",
+"stone": "the Rocky Mountains, mountains"
+},
+"land": [
+"US"
+],
+"searoute": [
+"BS",
+"IS"
+],
+"neutral": false
+},
+"CV": {
+"cl": [
+[
+"hot desert",
+1
+]
+],
+"kg": [
+[
+"BWh",
+1
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Pico do Fogo",
+2829
+]
+],
+"sea": [
+"Atlantic Ocean"
+],
+"cargo": {
+"fish": 3,
+"iron": 1,
+"stone": 2,
+"spice": 3
+},
+"why": {
+"fish": "an island nation on the Atlantic Ocean",
+"iron": "Pico do Fogo (2,829 m), mountains",
+"stone": "mountains up to 2,829 m (Pico do Fogo)",
+"spice": "desert salt pans"
+},
+"land": [],
+"searoute": [
+"GM",
+"MR",
+"SN"
+],
+"neutral": false
+},
+"CF": {
+"cl": [
+[
+"savanna",
+0.94
+],
+[
+"dry grassland",
+0.06
+]
+],
+"kg": [
+[
+"Aw",
+0.939
+],
+[
+"BSh",
+0.061
+]
+],
+"lf": [
+[
+"basin",
+"Congo Basin"
+],
+[
+"range",
+"Chaine des Mongos"
+]
+],
+"riv": [
+"Uele",
+"Bamingui",
+"Koukourou"
+],
+"lk": [],
+"pk": [
+[
+"Mont Ngaoui",
+1410
+]
+],
+"sea": [],
+"cargo": {
+"iron": 2,
+"stone": 2,
+"grain": 2
+},
+"why": {
+"iron": "the Chaine des Mongos, mountains",
+"stone": "the Chaine des Mongos, mountains",
+"grain": "savanna grassland"
+},
+"land": [
+"CD",
+"CG",
+"CM",
+"SD",
+"SS",
+"TD"
+],
+"searoute": [],
+"neutral": false
+},
+"TD": {
+"cl": [
+[
+"hot desert",
+0.68
+],
+[
+"dry grassland",
+0.19
+],
+[
+"savanna",
+0.12
+]
+],
+"kg": [
+[
+"BWh",
+0.678
+],
+[
+"BSh",
+0.194
+],
+[
+"Aw",
+0.119
+]
+],
+"lf": [
+[
+"desert",
+"Sahara"
+],
+[
+"steppe",
+"Sahel"
+],
+[
+"desert",
+"Libyan Desert"
+],
+[
+"depression",
+"Bodélé Depression"
+],
+[
+"range",
+"Tibesti Mountains"
+]
+],
+"riv": [
+"Chari"
+],
+"lk": [
+"Lake Chad"
+],
+"pk": [
+[
+"Emi Koussi",
+3415
+]
+],
+"sea": [],
+"cargo": {
+"iron": 2,
+"stone": 2,
+"grain": 2,
+"spice": 2
+},
+"why": {
+"iron": "the Tibesti Mountains, mountains",
+"stone": "the Tibesti Mountains, mountains",
+"grain": "the Sahel, grassland",
+"spice": "the Sahara, desert salt"
+},
+"land": [
+"CF",
+"CM",
+"LY",
+"NE",
+"NG",
+"SD"
+],
+"searoute": [],
+"neutral": false
+},
+"CL": {
+"cl": [
+[
+"tundra",
+0.27
+],
+[
+"cold desert",
+0.26
+],
+[
+"mild and rainy",
+0.23
+]
+],
+"kg": [
+[
+"ET",
+0.27
+],
+[
+"BWk",
+0.262
+],
+[
+"Csb",
+0.186
+]
+],
+"lf": [
+[
+"range",
+"Andes"
+],
+[
+"desert",
+"Atacama Desert"
+],
+[
+"plateau",
+"Altiplano"
+],
+[
+"valley",
+"Chilean Central Valley"
+]
+],
+"riv": [
+"Bío-Bío"
+],
+"lk": [
+"General Carrera Lake",
+"Lake Llanquihue",
+"Lake Ranco"
+],
+"pk": [
+[
+"Ojos del Salado",
+6880
+]
+],
+"sea": [
+"Pacific Ocean",
+"Atlantic Ocean",
+"Drake Passage"
+],
+"cargo": {
+"fish": 2,
+"iron": 3,
+"stone": 3,
+"grain": 1,
+"spice": 1
+},
+"why": {
+"fish": "a coast on the Pacific Ocean",
+"iron": "the Andes, mountains",
+"stone": "the Andes, mountains",
+"grain": "a farming climate (warm summers, enough rain)",
+"spice": "the Atacama Desert, desert salt"
+},
+"land": [
+"AR",
+"BO",
+"PE"
+],
+"searoute": [],
+"neutral": false
+},
+"CN": {
+"cl": [
+[
+"cold desert",
+0.19
+],
+[
+"tundra",
+0.19
+],
+[
+"warm and humid",
+0.14
+]
+],
+"kg": [
+[
+"BWk",
+0.191
+],
+[
+"ET",
+0.187
+],
+[
+"Cfa",
+0.139
+]
+],
+"lf": [
+[
+"plateau",
+"Tibetan Plateau"
+],
+[
+"desert",
+"Gobi Desert"
+],
+[
+"plain",
+"North China Plain"
+],
+[
+"basin",
+"Tarim Basin"
+],
+[
+"plateau",
+"Yunnan-Guizhou Plateau"
+]
+],
+"riv": [
+"Yangtze",
+"Mekong",
+"Brahmaputra"
+],
+"lk": [
+"Lake Qinghai",
+"Lake Tai",
+"Lake Hulun"
+],
+"pk": [
+[
+"Mount Everest",
+8848
+]
+],
+"sea": [
+"South China Sea",
+"Yellow Sea",
+"East China Sea"
+],
+"cargo": {
+"fish": 2,
+"iron": 3,
+"stone": 3,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the South China Sea",
+"iron": "the Tian Shan Mountains, mountains",
+"stone": "the Tian Shan Mountains, mountains",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"AF",
+"BT",
+"IN",
+"KG",
+"KP",
+"KZ",
+"LA",
+"MM",
+"MN",
+"NP",
+"PK",
+"RU",
+"TJ",
+"VN"
+],
+"searoute": [
+"JP",
+"KH",
+"KR",
+"TH"
+],
+"neutral": false
+},
+"CO": {
+"cl": [
+[
+"rainforest",
+0.5
+],
+[
+"monsoon",
+0.25
+],
+[
+"savanna",
+0.12
+]
+],
+"kg": [
+[
+"Af",
+0.501
+],
+[
+"Am",
+0.254
+],
+[
+"Aw",
+0.108
+]
+],
+"lf": [
+[
+"range",
+"Andes"
+],
+[
+"basin",
+"Amazon Basin"
+],
+[
+"foothills",
+"Amazon rainforest edge (Selva)"
+],
+[
+"range",
+"Cordillera Oriental"
+],
+[
+"plain",
+"Llanos"
+]
+],
+"riv": [
+"Orinoco",
+"Magdalena",
+"Caquetá"
+],
+"lk": [],
+"pk": [
+[
+"Pico Cristóbal Colón",
+5775
+]
+],
+"sea": [
+"Pacific Ocean",
+"Caribbean Sea",
+"Gulf of Panama"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 3,
+"stone": 3
+},
+"why": {
+"fish": "a coast on the Pacific Ocean",
+"timber": "rainforest climate",
+"iron": "the Andes, mountains",
+"stone": "the Andes, mountains"
+},
+"land": [
+"BR",
+"EC",
+"PA",
+"PE",
+"VE"
+],
+"searoute": [
+"CR",
+"HN",
+"NI"
+],
+"neutral": false
+},
+"KM": {
+"cl": [
+[
+"rainforest",
+0.83
+],
+[
+"warm and humid",
+0.08
+],
+[
+"mild and rainy",
+0.08
+]
+],
+"kg": [
+[
+"Af",
+0.835
+],
+[
+"Cfa",
+0.083
+],
+[
+"Cfb",
+0.083
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Kartala",
+2361
+]
+],
+"sea": [
+"Mozambique Channel",
+"Indian Ocean"
+],
+"cargo": {
+"fish": 3,
+"timber": 3,
+"stone": 2,
+"spice": 3
+},
+"why": {
+"fish": "an island nation on the Mozambique Channel",
+"timber": "rainforest climate",
+"stone": "mountains up to 2,361 m (Kartala)",
+"spice": "a major vanilla grower"
+},
+"land": [],
+"searoute": [
+"MG",
+"MZ",
+"SC",
+"TZ"
+],
+"neutral": false
+},
+"CR": {
+"cl": [
+[
+"rainforest",
+0.5
+],
+[
+"monsoon",
+0.29
+],
+[
+"savanna",
+0.13
+]
+],
+"kg": [
+[
+"Af",
+0.496
+],
+[
+"Am",
+0.286
+],
+[
+"Aw",
+0.133
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Cerro Chirripó",
+3820
+]
+],
+"sea": [
+"Pacific Ocean",
+"Caribbean Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 2,
+"stone": 2
+},
+"why": {
+"fish": "a coast on the Pacific Ocean",
+"timber": "rainforest climate",
+"iron": "Cerro Chirripó (3,820 m), mountains",
+"stone": "mountains up to 3,820 m (Cerro Chirripó)"
+},
+"land": [
+"NI",
+"PA"
+],
+"searoute": [
+"CO",
+"HN",
+"SV"
+],
+"neutral": false
+},
+"HR": {
+"cl": [
+[
+"mild and rainy",
+0.5
+],
+[
+"warm and humid",
+0.33
+],
+[
+"Mediterranean",
+0.17
+]
+],
+"kg": [
+[
+"Cfb",
+0.496
+],
+[
+"Cfa",
+0.334
+],
+[
+"Csa",
+0.132
+]
+],
+"lf": [
+[
+"range",
+"Dinaric Alps"
+]
+],
+"riv": [
+"Danube",
+"Mur"
+],
+"lk": [],
+"pk": [
+[
+"Dinara",
+1831
+]
+],
+"sea": [
+"Adriatic Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 1,
+"iron": 3,
+"stone": 2,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the Adriatic Sea",
+"timber": "cool, rainy forest climate",
+"iron": "the Dinaric Alps, mountains",
+"stone": "the Dinaric Alps, mountains",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"BA",
+"HU",
+"ME",
+"RS",
+"SI"
+],
+"searoute": [
+"AL",
+"GR",
+"IT"
+],
+"neutral": false
+},
+"CU": {
+"cl": [
+[
+"savanna",
+0.91
+],
+[
+"monsoon",
+0.1
+]
+],
+"kg": [
+[
+"Aw",
+0.905
+],
+[
+"Am",
+0.095
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Pico Turquino",
+1974
+]
+],
+"sea": [
+"Atlantic Ocean",
+"Caribbean Sea",
+"Gulf of Mexico"
+],
+"cargo": {
+"fish": 3,
+"stone": 1,
+"grain": 2
+},
+"why": {
+"fish": "an island nation on the Atlantic Ocean",
+"stone": "mountains up to 1,974 m (Pico Turquino)",
+"grain": "savanna grassland"
+},
+"land": [],
+"searoute": [
+"BS",
+"DO",
+"HT",
+"JM",
+"MX",
+"US"
+],
+"neutral": false
+},
+"CY": {
+"cl": [
+[
+"Mediterranean",
+0.94
+],
+[
+"dry grassland",
+0.06
+]
+],
+"kg": [
+[
+"Csa",
+0.923
+],
+[
+"BSh",
+0.064
+],
+[
+"Csb",
+0.013
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Olympus",
+1951
+]
+],
+"sea": [
+"Mediterranean Sea"
+],
+"cargo": {
+"fish": 3,
+"stone": 1,
+"grain": 3
+},
+"why": {
+"fish": "an island nation on the Mediterranean Sea",
+"stone": "mountains up to 1,951 m (Mount Olympus)",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [],
+"searoute": [
+"EG",
+"GR",
+"IL",
+"JO",
+"LB",
+"SY",
+"TR"
+],
+"neutral": false
+},
+"CZ": {
+"cl": [
+[
+"mild and rainy",
+0.92
+],
+[
+"cold winter",
+0.08
+]
+],
+"kg": [
+[
+"Cfb",
+0.917
+],
+[
+"Dfb",
+0.078
+]
+],
+"lf": [
+[
+"range",
+"Carpathian Mountains"
+],
+[
+"range",
+"Bohemian Forest"
+],
+[
+"range",
+"Sudetes Mountains"
+],
+[
+"range",
+"Ore Mountains"
+]
+],
+"riv": [
+"Oder",
+"Elbe"
+],
+"lk": [],
+"pk": [
+[
+"Sněžka",
+1603
+]
+],
+"sea": [],
+"cargo": {
+"timber": 1,
+"iron": 2,
+"stone": 2
+},
+"why": {
+"timber": "cool, rainy forest climate",
+"iron": "the Carpathian Mountains, mountains",
+"stone": "the Carpathian Mountains, mountains"
+},
+"land": [
+"AT",
+"DE",
+"PL",
+"SK"
+],
+"searoute": [],
+"neutral": false
+},
+"DK": {
+"cl": [
+[
+"mild and rainy",
+1.0
+]
+],
+"kg": [
+[
+"Cfb",
+1.0
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Møllehøj",
+171
+]
+],
+"sea": [
+"Baltic Sea",
+"North Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 1
+},
+"why": {
+"fish": "a coast on the Baltic Sea",
+"timber": "cool, rainy forest climate"
+},
+"land": [
+"DE"
+],
+"searoute": [
+"LT",
+"LV",
+"NL",
+"NO",
+"PL",
+"RU",
+"SE"
+],
+"neutral": false
+},
+"DJ": {
+"cl": [
+[
+"hot desert",
+1.0
+]
+],
+"kg": [
+[
+"BWh",
+1.0
+]
+],
+"lf": [
+[
+"desert",
+"Danakil Desert"
+],
+[
+"valley",
+"Great Rift Valley"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mousa Ali",
+2021
+]
+],
+"sea": [
+"Red Sea",
+"Gulf of Aden"
+],
+"cargo": {
+"fish": 2,
+"stone": 2,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Red Sea",
+"stone": "mountains up to 2,021 m (Mousa Ali)",
+"spice": "the Danakil Desert, desert salt"
+},
+"land": [
+"ER",
+"ET",
+"SO"
+],
+"searoute": [
+"SA",
+"YE"
+],
+"neutral": false
+},
+"DM": {
+"cl": [
+[
+"rainforest",
+1.0
+]
+],
+"kg": [
+[
+"Af",
+1.0
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Morne Diablotins",
+1447
+]
+],
+"sea": [
+"Caribbean Sea"
+],
+"cargo": {
+"fish": 3,
+"timber": 1,
+"stone": 1
+},
+"why": {
+"fish": "an island nation on the Caribbean Sea",
+"timber": "rainforest climate",
+"stone": "hills up to 1,447 m (Morne Diablotins)"
+},
+"land": [],
+"searoute": [
+"AG",
+"BB",
+"GD",
+"KN",
+"LC",
+"TT",
+"VC",
+"VE"
+],
+"neutral": false
+},
+"DO": {
+"cl": [
+[
+"rainforest",
+0.34
+],
+[
+"savanna",
+0.33
+],
+[
+"monsoon",
+0.19
+]
+],
+"kg": [
+[
+"Af",
+0.336
+],
+[
+"Aw",
+0.333
+],
+[
+"Am",
+0.189
+]
+],
+"lf": [],
+"riv": [],
+"lk": [
+"Lake Enriquillo"
+],
+"pk": [
+[
+"Pico Duarte",
+3098
+]
+],
+"sea": [
+"Atlantic Ocean",
+"Caribbean Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 2,
+"stone": 2
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"timber": "rainforest climate",
+"iron": "Pico Duarte (3,098 m), mountains",
+"stone": "mountains up to 3,098 m (Pico Duarte)"
+},
+"land": [
+"HT"
+],
+"searoute": [
+"BS",
+"CU",
+"JM"
+],
+"neutral": false
+},
+"CD": {
+"cl": [
+[
+"savanna",
+0.57
+],
+[
+"rainforest",
+0.23
+],
+[
+"monsoon",
+0.16
+]
+],
+"kg": [
+[
+"Aw",
+0.574
+],
+[
+"Af",
+0.225
+],
+[
+"Am",
+0.156
+]
+],
+"lf": [
+[
+"basin",
+"Congo Basin"
+],
+[
+"plateau",
+"Katanga Plateau"
+],
+[
+"range",
+"Mitumba Mountains"
+]
+],
+"riv": [
+"Congo",
+"Uele",
+"Kasai"
+],
+"lk": [
+"Lake Mweru",
+"Lake Edward",
+"Lake Kivu"
+],
+"pk": [
+[
+"Mount Stanley",
+4979
+]
+],
+"sea": [
+"Atlantic Ocean"
+],
+"cargo": {
+"fish": 2,
+"timber": 2,
+"iron": 2,
+"stone": 2,
+"grain": 1
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"timber": "rainforest climate",
+"iron": "the Mitumba Mountains, mountains",
+"stone": "the Mitumba Mountains, mountains",
+"grain": "savanna grassland"
+},
+"land": [
+"AO",
+"BI",
+"CF",
+"CG",
+"RW",
+"SS",
+"TZ",
+"UG",
+"ZM"
+],
+"searoute": [
+"GA"
+],
+"neutral": false
+},
+"EC": {
+"cl": [
+[
+"rainforest",
+0.4
+],
+[
+"savanna",
+0.2
+],
+[
+"mild and rainy",
+0.18
+]
+],
+"kg": [
+[
+"Af",
+0.399
+],
+[
+"Aw",
+0.18
+],
+[
+"Cfb",
+0.162
+]
+],
+"lf": [
+[
+"range",
+"Andes"
+],
+[
+"basin",
+"Amazon Basin"
+],
+[
+"foothills",
+"Amazon rainforest edge (Selva)"
+],
+[
+"range",
+"Cordillera Blanca"
+],
+[
+"range",
+"Cordillera Occidental"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Chimborazo volcano",
+6267
+]
+],
+"sea": [
+"Pacific Ocean"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 3,
+"stone": 3
+},
+"why": {
+"fish": "a coast on the Pacific Ocean",
+"timber": "rainforest climate",
+"iron": "the Andes, mountains",
+"stone": "the Andes, mountains"
+},
+"land": [
+"CO",
+"PE"
+],
+"searoute": [],
+"neutral": false
+},
+"EG": {
+"cl": [
+[
+"hot desert",
+0.99
+]
+],
+"kg": [
+[
+"BWh",
+0.993
+]
+],
+"lf": [
+[
+"desert",
+"Sahara"
+],
+[
+"desert",
+"Libyan Desert"
+],
+[
+"desert",
+"Western Desert"
+],
+[
+"desert",
+"Eastern Desert"
+],
+[
+"plateau",
+"Gilf Kebir"
+]
+],
+"riv": [
+"Nile"
+],
+"lk": [],
+"pk": [
+[
+"Mount Catherine",
+2629
+]
+],
+"sea": [
+"Red Sea",
+"Mediterranean Sea"
+],
+"cargo": {
+"fish": 2,
+"iron": 1,
+"stone": 2,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Red Sea",
+"iron": "Mount Catherine (2,629 m), mountains",
+"stone": "the Gilf Kebir, rocky uplands",
+"spice": "the Sahara, desert salt"
+},
+"land": [
+"IL",
+"LY",
+"SD"
+],
+"searoute": [
+"CY",
+"GR",
+"JO",
+"LB",
+"SA",
+"SY"
+],
+"neutral": false
+},
+"SV": {
+"cl": [
+[
+"savanna",
+0.98
+],
+[
+"monsoon",
+0.02
+]
+],
+"kg": [
+[
+"Aw",
+0.981
+],
+[
+"Am",
+0.016
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Cerro El Pital",
+2730
+]
+],
+"sea": [
+"Pacific Ocean"
+],
+"cargo": {
+"fish": 2,
+"iron": 1,
+"stone": 2,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the Pacific Ocean",
+"iron": "Cerro El Pital (2,730 m), mountains",
+"stone": "mountains up to 2,730 m (Cerro El Pital)",
+"grain": "savanna grassland"
+},
+"land": [
+"GT",
+"HN"
+],
+"searoute": [
+"CR",
+"MX",
+"NI"
+],
+"neutral": false
+},
+"GQ": {
+"cl": [
+[
+"monsoon",
+0.78
+],
+[
+"rainforest",
+0.14
+],
+[
+"savanna",
+0.06
+]
+],
+"kg": [
+[
+"Am",
+0.776
+],
+[
+"Af",
+0.141
+],
+[
+"As",
+0.061
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Pico Basilé",
+3008
+]
+],
+"sea": [
+"Atlantic Ocean",
+"Gulf of Guinea"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 2,
+"stone": 2
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"timber": "rainforest climate",
+"iron": "Pico Basilé (3,008 m), mountains",
+"stone": "mountains up to 3,008 m (Pico Basilé)"
+},
+"land": [
+"CM",
+"GA"
+],
+"searoute": [
+"CG",
+"NG",
+"ST"
+],
+"neutral": false
+},
+"ER": {
+"cl": [
+[
+"hot desert",
+0.67
+],
+[
+"dry grassland",
+0.3
+],
+[
+"savanna",
+0.01
+]
+],
+"kg": [
+[
+"BWh",
+0.673
+],
+[
+"BSh",
+0.287
+],
+[
+"Aw",
+0.013
+]
+],
+"lf": [
+[
+"range",
+"Ethiopian Highlands"
+],
+[
+"desert",
+"Sahara"
+],
+[
+"steppe",
+"Sahel"
+],
+[
+"desert",
+"Danakil Desert"
+],
+[
+"valley",
+"Great Rift Valley"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Emba Soira",
+3018
+]
+],
+"sea": [
+"Red Sea",
+"Gulf of Aden"
+],
+"cargo": {
+"fish": 2,
+"iron": 3,
+"stone": 3,
+"grain": 2,
+"spice": 2
+},
+"why": {
+"fish": "a coast on the Red Sea",
+"iron": "the Ethiopian Highlands, mountains",
+"stone": "the Ethiopian Highlands, mountains",
+"grain": "the Sahel, grassland",
+"spice": "the Sahara, desert salt"
+},
+"land": [
+"DJ",
+"ET",
+"SD"
+],
+"searoute": [
+"SA",
+"YE"
+],
+"neutral": false
+},
+"EE": {
+"cl": [
+[
+"cold winter",
+0.93
+],
+[
+"mild and rainy",
+0.07
+]
+],
+"kg": [
+[
+"Dfb",
+0.932
+],
+[
+"Cfb",
+0.068
+]
+],
+"lf": [
+[
+"plain",
+"North European Plain"
+],
+[
+"plain",
+"North-Estonian Coastal Plain"
+]
+],
+"riv": [],
+"lk": [
+"Lake Peipus",
+"Lake Võrtsjärv"
+],
+"pk": [
+[
+"Suur Munamägi",
+318
+]
+],
+"sea": [
+"Baltic Sea",
+"Gulf of Finland"
+],
+"cargo": {
+"fish": 2,
+"timber": 2,
+"grain": 3
+},
+"why": {
+"fish": "a coast on the Baltic Sea",
+"timber": "cool, rainy forest climate",
+"grain": "the North European Plain, plains"
+},
+"land": [
+"LV",
+"RU"
+],
+"searoute": [
+"FI",
+"LT",
+"PL",
+"SE"
+],
+"neutral": false
+},
+"SZ": {
+"cl": [
+[
+"dry grassland",
+0.42
+],
+[
+"warm, dry winter",
+0.38
+],
+[
+"highland",
+0.19
+]
+],
+"kg": [
+[
+"BSh",
+0.425
+],
+[
+"Cwa",
+0.381
+],
+[
+"Cwb",
+0.194
+]
+],
+"lf": [
+[
+"range",
+"Drakensberg Mountains"
+],
+[
+"range",
+"Lebombo Mountains"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Emlembe",
+1862
+]
+],
+"sea": [],
+"cargo": {
+"iron": 3,
+"stone": 3,
+"grain": 2
+},
+"why": {
+"iron": "the Drakensberg Mountains, mountains",
+"stone": "the Drakensberg Mountains, mountains",
+"grain": "dry grassland (steppe)"
+},
+"land": [
+"MZ",
+"ZA"
+],
+"searoute": [],
+"neutral": false
+},
+"ET": {
+"cl": [
+[
+"savanna",
+0.34
+],
+[
+"dry grassland",
+0.22
+],
+[
+"hot desert",
+0.17
+]
+],
+"kg": [
+[
+"Aw",
+0.325
+],
+[
+"BSh",
+0.221
+],
+[
+"BWh",
+0.17
+]
+],
+"lf": [
+[
+"range",
+"Ethiopian Highlands"
+],
+[
+"valley",
+"Great Rift Valley"
+],
+[
+"desert",
+"Danakil Desert"
+],
+[
+"range",
+"Ahmar Mountains"
+]
+],
+"riv": [
+"Blue Nile",
+"Omo"
+],
+"lk": [
+"Lake Tana",
+"Lake Abaya",
+"Lake Turkana"
+],
+"pk": [
+[
+"Ras Dashen",
+4533
+]
+],
+"sea": [],
+"cargo": {
+"iron": 3,
+"stone": 3,
+"grain": 1
+},
+"why": {
+"iron": "the Ethiopian Highlands, mountains",
+"stone": "the Ethiopian Highlands, mountains",
+"grain": "savanna grassland"
+},
+"land": [
+"DJ",
+"ER",
+"KE",
+"SD",
+"SO",
+"SS"
+],
+"searoute": [],
+"neutral": false
+},
+"FJ": {
+"cl": [
+[
+"rainforest",
+0.94
+],
+[
+"monsoon",
+0.05
+],
+[
+"warm and humid",
+0.01
+]
+],
+"kg": [
+[
+"Af",
+0.936
+],
+[
+"Am",
+0.051
+],
+[
+"Cfa",
+0.013
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Tomanivi",
+1323
+]
+],
+"sea": [
+"Pacific Ocean"
+],
+"cargo": {
+"fish": 3,
+"timber": 3,
+"stone": 1
+},
+"why": {
+"fish": "an island nation on the Pacific Ocean",
+"timber": "rainforest climate",
+"stone": "hills up to 1,323 m (Mount Tomanivi)"
+},
+"land": [],
+"searoute": [
+"NZ",
+"TO",
+"TV",
+"VU",
+"WS"
+],
+"neutral": false
+},
+"FI": {
+"cl": [
+[
+"taiga",
+0.8
+],
+[
+"cold winter",
+0.2
+]
+],
+"kg": [
+[
+"Dfc",
+0.802
+],
+[
+"Dfb",
+0.196
+]
+],
+"lf": [
+[
+"plateau",
+"Finnmarksvidda"
+]
+],
+"riv": [
+"Kemijoki"
+],
+"lk": [
+"Lake Saimaa",
+"Lake Päijänne",
+"Lake Inari"
+],
+"pk": [
+[
+"Halti",
+1328
+]
+],
+"sea": [
+"Baltic Sea",
+"Gulf of Bothnia",
+"Gulf of Finland"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"stone": 1
+},
+"why": {
+"fish": "a coast on the Baltic Sea",
+"timber": "about three-quarters of Finland is forest",
+"stone": "the Finnmarksvidda, rocky uplands"
+},
+"land": [
+"NO",
+"RU",
+"SE"
+],
+"searoute": [
+"EE",
+"LT",
+"LV"
+],
+"neutral": false
+},
+"FR": {
+"cl": [
+[
+"mild and rainy",
+0.83
+],
+[
+"Mediterranean",
+0.08
+],
+[
+"warm and humid",
+0.08
+]
+],
+"kg": [
+[
+"Cfb",
+0.826
+],
+[
+"Cfa",
+0.076
+],
+[
+"Csa",
+0.056
+]
+],
+"lf": [
+[
+"plain",
+"North European Plain"
+],
+[
+"plateau",
+"Massif Central"
+],
+[
+"range",
+"Alps"
+],
+[
+"range",
+"Pyrenees"
+],
+[
+"range",
+"Vosges Mountains"
+]
+],
+"riv": [
+"Seine",
+"Rhine",
+"Loire"
+],
+"lk": [],
+"pk": [
+[
+"Mont Blanc",
+4807
+]
+],
+"sea": [
+"Mediterranean Sea",
+"Bay of Biscay",
+"North Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 1,
+"iron": 2,
+"stone": 2,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the Mediterranean Sea",
+"timber": "cool, rainy forest climate",
+"iron": "the Alps, mountains",
+"stone": "the Alps, mountains",
+"grain": "the North European Plain, plains"
+},
+"land": [
+"AD",
+"BE",
+"CH",
+"DE",
+"ES",
+"IT",
+"LU",
+"MC"
+],
+"searoute": [
+"GB",
+"IE",
+"NL",
+"TN"
+],
+"neutral": false
+},
+"GA": {
+"cl": [
+[
+"savanna",
+0.88
+],
+[
+"monsoon",
+0.12
+]
+],
+"kg": [
+[
+"Aw",
+0.669
+],
+[
+"As",
+0.209
+],
+[
+"Am",
+0.122
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mont Bengoué",
+1070
+]
+],
+"sea": [
+"Atlantic Ocean",
+"Gulf of Guinea"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"stone": 1,
+"grain": 1
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"timber": "almost all of Gabon is rainforest",
+"stone": "hills up to 1,070 m (Mont Bengoué)",
+"grain": "savanna grassland"
+},
+"land": [
+"CG",
+"CM",
+"GQ"
+],
+"searoute": [
+"AO",
+"CD",
+"NG",
+"ST"
+],
+"neutral": false
+},
+"GM": {
+"cl": [
+[
+"dry grassland",
+0.73
+],
+[
+"savanna",
+0.26
+]
+],
+"kg": [
+[
+"BSh",
+0.733
+],
+[
+"As",
+0.257
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [],
+"sea": [
+"Atlantic Ocean"
+],
+"cargo": {
+"fish": 2,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"grain": "dry grassland (steppe)"
+},
+"land": [
+"SN"
+],
+"searoute": [
+"CV",
+"GN",
+"GW",
+"MR",
+"SL"
+],
+"neutral": false
+},
+"GE": {
+"cl": [
+[
+"cold winter",
+0.45
+],
+[
+"warm and humid",
+0.31
+],
+[
+"taiga",
+0.15
+]
+],
+"kg": [
+[
+"Dfb",
+0.397
+],
+[
+"Cfa",
+0.313
+],
+[
+"Dfc",
+0.147
+]
+],
+"lf": [
+[
+"range",
+"Caucasus Mountains"
+],
+[
+"range",
+"Lesser Caucasus"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Shkhara",
+5200
+]
+],
+"sea": [
+"Black Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 2,
+"iron": 3,
+"stone": 3,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the Black Sea",
+"timber": "cool, rainy forest climate",
+"iron": "the Caucasus Mountains, mountains",
+"stone": "the Caucasus Mountains, mountains",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"AM",
+"AZ",
+"RU",
+"TR"
+],
+"searoute": [
+"UA"
+],
+"neutral": false
+},
+"DE": {
+"cl": [
+[
+"mild and rainy",
+1.0
+]
+],
+"kg": [
+[
+"Cfb",
+0.996
+]
+],
+"lf": [
+[
+"plain",
+"North European Plain"
+],
+[
+"range",
+"Harz Mountains"
+],
+[
+"range",
+"Vosges Mountains"
+],
+[
+"range",
+"Ore Mountains"
+],
+[
+"range",
+"Bohemian Forest"
+]
+],
+"riv": [
+"Danube",
+"Rhine",
+"Elbe"
+],
+"lk": [
+"Lake Constance"
+],
+"pk": [
+[
+"Zugspitze",
+2963
+]
+],
+"sea": [
+"Baltic Sea",
+"North Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 1,
+"iron": 1,
+"stone": 2,
+"grain": 1
+},
+"why": {
+"fish": "a coast on the Baltic Sea",
+"timber": "cool, rainy forest climate",
+"iron": "the Harz Mountains, mountains",
+"stone": "the Harz Mountains, mountains",
+"grain": "the North European Plain, plains"
+},
+"land": [
+"AT",
+"BE",
+"CH",
+"CZ",
+"DK",
+"FR",
+"LU",
+"NL",
+"PL"
+],
+"searoute": [
+"GB",
+"NO",
+"RU",
+"SE"
+],
+"neutral": false
+},
+"GH": {
+"cl": [
+[
+"savanna",
+1.0
+]
+],
+"kg": [
+[
+"Aw",
+0.998
+]
+],
+"lf": [],
+"riv": [
+"Black Volta",
+"White Volta"
+],
+"lk": [],
+"pk": [
+[
+"Mount Afadja",
+885
+]
+],
+"sea": [
+"Gulf of Guinea"
+],
+"cargo": {
+"fish": 2,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the Gulf of Guinea",
+"grain": "savanna grassland"
+},
+"land": [
+"BF",
+"CI",
+"TG"
+],
+"searoute": [
+"BJ",
+"NG"
+],
+"neutral": false
+},
+"GR": {
+"cl": [
+[
+"Mediterranean",
+0.9
+],
+[
+"dry grassland",
+0.04
+],
+[
+"warm and humid",
+0.03
+]
+],
+"kg": [
+[
+"Csa",
+0.702
+],
+[
+"Csb",
+0.2
+],
+[
+"BSk",
+0.044
+]
+],
+"lf": [
+[
+"range",
+"Pindus Mountains"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Olympus",
+2917
+]
+],
+"sea": [
+"Mediterranean Sea",
+"Adriatic Sea",
+"Ionian Sea"
+],
+"cargo": {
+"fish": 2,
+"iron": 2,
+"stone": 2,
+"grain": 3
+},
+"why": {
+"fish": "a coast on the Mediterranean Sea",
+"iron": "the Pindus Mountains, mountains",
+"stone": "the Pindus Mountains, mountains",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"AL",
+"BG",
+"MK",
+"TR"
+],
+"searoute": [
+"BA",
+"CY",
+"EG",
+"HR",
+"IT",
+"LY",
+"ME"
+],
+"neutral": false
+},
+"GD": {
+"cl": [
+[
+"tropical",
+1
+]
+],
+"kg": [
+[
+"A",
+1
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Saint Catherine",
+840
+]
+],
+"sea": [
+"Caribbean Sea"
+],
+"cargo": {
+"fish": 3,
+"spice": 3
+},
+"why": {
+"fish": "an island nation on the Caribbean Sea",
+"spice": "the 'Isle of Spice', famous for nutmeg"
+},
+"land": [],
+"searoute": [
+"BB",
+"DM",
+"LC",
+"TT",
+"VC",
+"VE"
+],
+"neutral": false
+},
+"GT": {
+"cl": [
+[
+"monsoon",
+0.34
+],
+[
+"savanna",
+0.25
+],
+[
+"rainforest",
+0.2
+]
+],
+"kg": [
+[
+"Am",
+0.339
+],
+[
+"Aw",
+0.254
+],
+[
+"Af",
+0.205
+]
+],
+"lf": [
+[
+"range",
+"Sierra Madre de Chiapas"
+]
+],
+"riv": [],
+"lk": [
+"Lake Izabal"
+],
+"pk": [
+[
+"Volcán Tajumulco y Tacana",
+4220
+]
+],
+"sea": [
+"Pacific Ocean",
+"Gulf of Honduras"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 2,
+"stone": 2,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Pacific Ocean",
+"timber": "rainforest climate",
+"iron": "the Sierra Madre de Chiapas, mountains",
+"stone": "the Sierra Madre de Chiapas, mountains",
+"spice": "the world's biggest cardamom exporter"
+},
+"land": [
+"BZ",
+"HN",
+"MX",
+"SV"
+],
+"searoute": [
+"NI"
+],
+"neutral": false
+},
+"GN": {
+"cl": [
+[
+"savanna",
+0.95
+],
+[
+"monsoon",
+0.05
+]
+],
+"kg": [
+[
+"Aw",
+0.954
+],
+[
+"Am",
+0.046
+]
+],
+"lf": [
+[
+"plateau",
+"Fouta Djallon"
+],
+[
+"range",
+"Guinea Highlands"
+]
+],
+"riv": [
+"Niger",
+"Bafing"
+],
+"lk": [],
+"pk": [
+[
+"Mount Richard-Molard",
+1752
+]
+],
+"sea": [
+"Atlantic Ocean"
+],
+"cargo": {
+"fish": 2,
+"iron": 2,
+"stone": 3,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"iron": "the Guinea Highlands, mountains",
+"stone": "the Guinea Highlands, mountains",
+"grain": "savanna grassland"
+},
+"land": [
+"CI",
+"GW",
+"LR",
+"ML",
+"SL",
+"SN"
+],
+"searoute": [
+"GM",
+"MR"
+],
+"neutral": false
+},
+"GW": {
+"cl": [
+[
+"savanna",
+1.0
+]
+],
+"kg": [
+[
+"Aw",
+0.955
+],
+[
+"As",
+0.045
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [],
+"sea": [
+"Atlantic Ocean"
+],
+"cargo": {
+"fish": 2,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"grain": "savanna grassland"
+},
+"land": [
+"GN",
+"SN"
+],
+"searoute": [
+"GM",
+"MR",
+"SL"
+],
+"neutral": false
+},
+"GY": {
+"cl": [
+[
+"rainforest",
+0.66
+],
+[
+"monsoon",
+0.29
+],
+[
+"savanna",
+0.05
+]
+],
+"kg": [
+[
+"Af",
+0.659
+],
+[
+"Am",
+0.294
+],
+[
+"Aw",
+0.046
+]
+],
+"lf": [
+[
+"plateau",
+"Guiana Highlands"
+],
+[
+"range",
+"Acarai Mountains"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [],
+"sea": [
+"Atlantic Ocean"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 1,
+"stone": 3
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"timber": "almost all of Guyana is rainforest",
+"iron": "the Acarai Mountains, mountains",
+"stone": "the Acarai Mountains, mountains"
+},
+"land": [
+"BR",
+"SR",
+"VE"
+],
+"searoute": [
+"TT"
+],
+"neutral": false
+},
+"HT": {
+"cl": [
+[
+"rainforest",
+0.6
+],
+[
+"savanna",
+0.26
+],
+[
+"monsoon",
+0.12
+]
+],
+"kg": [
+[
+"Af",
+0.602
+],
+[
+"Aw",
+0.259
+],
+[
+"Am",
+0.12
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Pic la Selle",
+2680
+]
+],
+"sea": [
+"Atlantic Ocean",
+"Caribbean Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 1,
+"stone": 2
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"timber": "rainforest climate",
+"iron": "Pic la Selle (2,680 m), mountains",
+"stone": "mountains up to 2,680 m (Pic la Selle)"
+},
+"land": [
+"DO"
+],
+"searoute": [
+"BS",
+"CU",
+"JM"
+],
+"neutral": false
+},
+"HN": {
+"cl": [
+[
+"savanna",
+0.51
+],
+[
+"monsoon",
+0.37
+],
+[
+"highland",
+0.05
+]
+],
+"kg": [
+[
+"Aw",
+0.404
+],
+[
+"Am",
+0.367
+],
+[
+"As",
+0.106
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Cerro Las Minas",
+2849
+]
+],
+"sea": [
+"Pacific Ocean",
+"Caribbean Sea",
+"Gulf of Honduras"
+],
+"cargo": {
+"fish": 2,
+"timber": 2,
+"iron": 1,
+"stone": 2,
+"grain": 1
+},
+"why": {
+"fish": "a coast on the Pacific Ocean",
+"timber": "rainforest climate",
+"iron": "Cerro Las Minas (2,849 m), mountains",
+"stone": "mountains up to 2,849 m (Cerro Las Minas)",
+"grain": "savanna grassland"
+},
+"land": [
+"GT",
+"NI",
+"SV"
+],
+"searoute": [
+"BZ",
+"CO",
+"CR",
+"MX"
+],
+"neutral": false
+},
+"HU": {
+"cl": [
+[
+"mild and rainy",
+0.88
+],
+[
+"warm and humid",
+0.11
+]
+],
+"kg": [
+[
+"Cfb",
+0.88
+],
+[
+"Cfa",
+0.114
+]
+],
+"lf": [
+[
+"plain",
+"Great Hungarian Plain"
+],
+[
+"range",
+"Carpathian Mountains"
+]
+],
+"riv": [
+"Danube",
+"Mur"
+],
+"lk": [
+"Lake Balaton"
+],
+"pk": [
+[
+"Kékes",
+1015
+]
+],
+"sea": [],
+"cargo": {
+"timber": 1,
+"iron": 1,
+"stone": 1,
+"grain": 2
+},
+"why": {
+"timber": "cool, rainy forest climate",
+"iron": "the Carpathian Mountains, mountains",
+"stone": "the Carpathian Mountains, mountains",
+"grain": "the Great Hungarian Plain, plains"
+},
+"land": [
+"AT",
+"HR",
+"RO",
+"RS",
+"SI",
+"SK",
+"UA"
+],
+"searoute": [],
+"neutral": false
+},
+"IS": {
+"cl": [
+[
+"tundra",
+0.73
+],
+[
+"mild and rainy",
+0.25
+],
+[
+"taiga",
+0.02
+]
+],
+"kg": [
+[
+"ET",
+0.726
+],
+[
+"Cfc",
+0.248
+],
+[
+"Dfc",
+0.022
+]
+],
+"lf": [
+[
+"icecap",
+"Vatnajökull"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Hvannadalshnúkur",
+2110
+]
+],
+"sea": [
+"Atlantic Ocean",
+"Norwegian Sea",
+"Greenland Sea"
+],
+"cargo": {
+"fish": 3,
+"stone": 2
+},
+"why": {
+"fish": "an island nation on the Atlantic Ocean",
+"stone": "mountains up to 2,110 m (Hvannadalshnúkur)"
+},
+"land": [],
+"searoute": [
+"CA",
+"GB",
+"NO"
+],
+"neutral": false
+},
+"IN": {
+"cl": [
+[
+"savanna",
+0.35
+],
+[
+"dry grassland",
+0.23
+],
+[
+"warm, dry winter",
+0.17
+]
+],
+"kg": [
+[
+"Aw",
+0.304
+],
+[
+"BSh",
+0.227
+],
+[
+"Cwa",
+0.175
+]
+],
+"lf": [
+[
+"plain",
+"Indo-Gangetic Plain"
+],
+[
+"plateau",
+"Deccan Plateau"
+],
+[
+"plateau",
+"Tibetan Plateau"
+],
+[
+"plateau",
+"Chota Nagpur Plateau"
+],
+[
+"range",
+"Eastern Ghats"
+]
+],
+"riv": [
+"Brahmaputra",
+"Ganges",
+"Indus"
+],
+"lk": [],
+"pk": [
+[
+"Kanchenjunga",
+8586
+]
+],
+"sea": [
+"Bay of Bengal",
+"Arabian Sea",
+"Andaman Sea"
+],
+"cargo": {
+"fish": 2,
+"iron": 3,
+"stone": 3,
+"grain": 2,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Bay of Bengal",
+"iron": "the Himalayas, mountains",
+"stone": "the Himalayas, mountains",
+"grain": "the Indo-Gangetic Plain, plains",
+"spice": "the world's biggest spice grower (pepper, cardamom, turmeric)"
+},
+"land": [
+"BD",
+"BT",
+"CN",
+"MM",
+"NP",
+"PK"
+],
+"searoute": [
+"ID",
+"LK",
+"MV"
+],
+"neutral": false
+},
+"ID": {
+"cl": [
+[
+"rainforest",
+0.86
+],
+[
+"monsoon",
+0.07
+],
+[
+"savanna",
+0.04
+]
+],
+"kg": [
+[
+"Af",
+0.864
+],
+[
+"Am",
+0.072
+],
+[
+"Aw",
+0.04
+]
+],
+"lf": [
+[
+"range",
+"New Guinea Highlands"
+],
+[
+"range",
+"Maoke Mountains"
+],
+[
+"range",
+"Barisan Mountains"
+]
+],
+"riv": [
+"Kapuas",
+"Kayan",
+"Indragi"
+],
+"lk": [
+"Lake Toba"
+],
+"pk": [
+[
+"Puncak Jaya",
+4884
+]
+],
+"sea": [
+"Pacific Ocean",
+"Indian Ocean",
+"Philippine Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 2,
+"stone": 2,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Pacific Ocean",
+"timber": "rainforest climate",
+"iron": "the New Guinea Highlands, mountains",
+"stone": "the New Guinea Highlands, mountains",
+"spice": "the Maluku 'Spice Islands', home of nutmeg and cloves"
+},
+"land": [
+"MY",
+"PG",
+"TL"
+],
+"searoute": [
+"AU",
+"BN",
+"IN",
+"PH",
+"PW",
+"SG",
+"TH"
+],
+"neutral": false
+},
+"IR": {
+"cl": [
+[
+"hot desert",
+0.42
+],
+[
+"dry grassland",
+0.27
+],
+[
+"Mediterranean",
+0.15
+]
+],
+"kg": [
+[
+"BWh",
+0.418
+],
+[
+"BSk",
+0.196
+],
+[
+"Csa",
+0.151
+]
+],
+"lf": [
+[
+"range",
+"Zagros Mountains"
+],
+[
+"desert",
+"Dasht-e Lut"
+],
+[
+"range",
+"Kuhrud Mountains"
+],
+[
+"range",
+"Alborz Mountains"
+],
+[
+"desert",
+"Dasht-e Kavir"
+]
+],
+"riv": [],
+"lk": [
+"Lake Urmia"
+],
+"pk": [
+[
+"Damavand",
+5610
+]
+],
+"sea": [
+"Arabian Sea",
+"Caspian Sea",
+"Persian Gulf"
+],
+"cargo": {
+"fish": 2,
+"iron": 3,
+"stone": 2,
+"grain": 1,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Arabian Sea",
+"iron": "the Zagros Mountains, mountains",
+"stone": "the Zagros Mountains, mountains",
+"grain": "dry grassland (steppe)",
+"spice": "grows most of the world's saffron"
+},
+"land": [
+"AF",
+"AM",
+"AZ",
+"IQ",
+"PK",
+"TM",
+"TR"
+],
+"searoute": [
+"AE",
+"BH",
+"KW",
+"OM",
+"QA",
+"RU",
+"SA"
+],
+"neutral": false
+},
+"IQ": {
+"cl": [
+[
+"hot desert",
+0.71
+],
+[
+"dry grassland",
+0.18
+],
+[
+"Mediterranean",
+0.1
+]
+],
+"kg": [
+[
+"BWh",
+0.714
+],
+[
+"BSh",
+0.184
+],
+[
+"Csa",
+0.099
+]
+],
+"lf": [
+[
+"desert",
+"Syrian Desert"
+]
+],
+"riv": [
+"Euphrates",
+"Shatt al Arab",
+"Tigris"
+],
+"lk": [
+"Lake Milh",
+"Lake Hammar"
+],
+"pk": [
+[
+"Cheekha Dar",
+3611
+]
+],
+"sea": [
+"Persian Gulf"
+],
+"cargo": {
+"fish": 2,
+"iron": 2,
+"stone": 2,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Persian Gulf",
+"iron": "Cheekha Dar (3,611 m), mountains",
+"stone": "mountains up to 3,611 m (Cheekha Dar)",
+"spice": "the Syrian Desert, desert salt"
+},
+"land": [
+"IR",
+"JO",
+"KW",
+"SA",
+"SY",
+"TR"
+],
+"searoute": [],
+"neutral": false
+},
+"IE": {
+"cl": [
+[
+"mild and rainy",
+1.0
+]
+],
+"kg": [
+[
+"Cfb",
+1.0
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Carrauntoohil",
+1038
+]
+],
+"sea": [
+"Atlantic Ocean",
+"Irish Sea",
+"Sea of the Hebrides"
+],
+"cargo": {
+"fish": 2,
+"timber": 1,
+"stone": 1
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"timber": "cool, rainy forest climate",
+"stone": "hills up to 1,038 m (Carrauntoohil)"
+},
+"land": [
+"GB"
+],
+"searoute": [
+"FR"
+],
+"neutral": false
+},
+"IL": {
+"cl": [
+[
+"Mediterranean",
+0.35
+],
+[
+"hot desert",
+0.35
+],
+[
+"dry grassland",
+0.29
+]
+],
+"kg": [
+[
+"Csa",
+0.348
+],
+[
+"BWh",
+0.347
+],
+[
+"BSh",
+0.293
+]
+],
+"lf": [
+[
+"desert",
+"Negev Desert"
+]
+],
+"riv": [
+"Jordan"
+],
+"lk": [
+"Sea of Galilee"
+],
+"pk": [
+[
+"Meron",
+1208
+]
+],
+"sea": [
+"Mediterranean Sea"
+],
+"cargo": {
+"fish": 2,
+"stone": 1,
+"grain": 2,
+"spice": 1
+},
+"why": {
+"fish": "a coast on the Mediterranean Sea",
+"stone": "hills up to 1,208 m (Meron)",
+"grain": "a farming climate (warm summers, enough rain)",
+"spice": "the Negev Desert, desert salt"
+},
+"land": [
+"EG",
+"JO",
+"LB",
+"SY"
+],
+"searoute": [
+"CY",
+"TR"
+],
+"neutral": false
+},
+"IT": {
+"cl": [
+[
+"Mediterranean",
+0.49
+],
+[
+"warm and humid",
+0.23
+],
+[
+"mild and rainy",
+0.17
+]
+],
+"kg": [
+[
+"Csa",
+0.414
+],
+[
+"Cfa",
+0.231
+],
+[
+"Cfb",
+0.175
+]
+],
+"lf": [
+[
+"range",
+"Appennino Ligure"
+],
+[
+"range",
+"Alps"
+]
+],
+"riv": [
+"Po"
+],
+"lk": [],
+"pk": [
+[
+"Mont Blanc",
+4807
+]
+],
+"sea": [
+"Mediterranean Sea",
+"Tyrrhenian Sea",
+"Adriatic Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 1,
+"iron": 3,
+"stone": 2,
+"grain": 3
+},
+"why": {
+"fish": "a coast on the Mediterranean Sea",
+"timber": "warm, humid forest climate",
+"iron": "the Alps, mountains",
+"stone": "the Alps, mountains",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"AT",
+"CH",
+"FR",
+"SI",
+"SM",
+"VA"
+],
+"searoute": [
+"AL",
+"BA",
+"DZ",
+"ES",
+"GR",
+"HR",
+"LY",
+"MC",
+"ME",
+"MT",
+"TN"
+],
+"neutral": false
+},
+"CI": {
+"cl": [
+[
+"savanna",
+0.98
+],
+[
+"monsoon",
+0.02
+]
+],
+"kg": [
+[
+"Aw",
+0.98
+],
+[
+"Am",
+0.02
+]
+],
+"lf": [
+[
+"range",
+"Guinea Highlands"
+]
+],
+"riv": [
+"Sassandra"
+],
+"lk": [],
+"pk": [
+[
+"Mount Richard-Molard",
+1752
+]
+],
+"sea": [
+"Gulf of Guinea",
+"Atlantic Ocean"
+],
+"cargo": {
+"fish": 2,
+"iron": 1,
+"stone": 1,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the Gulf of Guinea",
+"iron": "the Guinea Highlands, mountains",
+"stone": "the Guinea Highlands, mountains",
+"grain": "savanna grassland"
+},
+"land": [
+"BF",
+"GH",
+"GN",
+"LR",
+"ML"
+],
+"searoute": [
+"BJ",
+"SL",
+"SN",
+"TG"
+],
+"neutral": false
+},
+"JM": {
+"cl": [
+[
+"monsoon",
+0.51
+],
+[
+"rainforest",
+0.38
+],
+[
+"savanna",
+0.11
+]
+],
+"kg": [
+[
+"Am",
+0.507
+],
+[
+"Af",
+0.381
+],
+[
+"Aw",
+0.113
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Blue Mountain Peak",
+2256
+]
+],
+"sea": [
+"Caribbean Sea"
+],
+"cargo": {
+"fish": 3,
+"timber": 3,
+"stone": 2,
+"spice": 3
+},
+"why": {
+"fish": "an island nation on the Caribbean Sea",
+"timber": "rainforest climate",
+"stone": "mountains up to 2,256 m (Blue Mountain Peak)",
+"spice": "allspice was first grown here"
+},
+"land": [],
+"searoute": [
+"BS",
+"CU",
+"DO",
+"HT"
+],
+"neutral": false
+},
+"JP": {
+"cl": [
+[
+"warm and humid",
+0.63
+],
+[
+"cold winter",
+0.28
+],
+[
+"mild and rainy",
+0.06
+]
+],
+"kg": [
+[
+"Cfa",
+0.633
+],
+[
+"Dfb",
+0.282
+],
+[
+"Cfb",
+0.057
+]
+],
+"lf": [],
+"riv": [
+"Ishikari"
+],
+"lk": [],
+"pk": [
+[
+"Mount Fuji",
+3776
+]
+],
+"sea": [
+"Pacific Ocean",
+"Philippine Sea",
+"Sea of Okhotsk"
+],
+"cargo": {
+"fish": 3,
+"timber": 3,
+"iron": 2,
+"stone": 2,
+"grain": 3
+},
+"why": {
+"fish": "an island nation on the Pacific Ocean",
+"timber": "about two-thirds of Japan is forest",
+"iron": "Mount Fuji (3,776 m), mountains",
+"stone": "mountains up to 3,776 m (Mount Fuji)",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [],
+"searoute": [
+"CN",
+"KP",
+"KR",
+"PH",
+"RU"
+],
+"neutral": false
+},
+"JO": {
+"cl": [
+[
+"hot desert",
+0.74
+],
+[
+"dry grassland",
+0.12
+],
+[
+"cold desert",
+0.12
+]
+],
+"kg": [
+[
+"BWh",
+0.739
+],
+[
+"BWk",
+0.115
+],
+[
+"BSk",
+0.081
+]
+],
+"lf": [
+[
+"desert",
+"Syrian Desert"
+]
+],
+"riv": [],
+"lk": [
+"Dead Sea",
+"Dead Sea"
+],
+"pk": [
+[
+"Jabal Ram",
+1754
+]
+],
+"sea": [
+"Mediterranean Sea"
+],
+"cargo": {
+"fish": 2,
+"stone": 1,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Mediterranean Sea",
+"stone": "mountains up to 1,754 m (Jabal Ram)",
+"spice": "the Syrian Desert, desert salt"
+},
+"land": [
+"IL",
+"IQ",
+"SA",
+"SY"
+],
+"searoute": [
+"CY",
+"EG",
+"LB",
+"TR"
+],
+"neutral": false
+},
+"KZ": {
+"cl": [
+[
+"dry grassland",
+0.39
+],
+[
+"cold winter",
+0.33
+],
+[
+"cold desert",
+0.24
+]
+],
+"kg": [
+[
+"BSk",
+0.386
+],
+[
+"BWk",
+0.245
+],
+[
+"Dfb",
+0.242
+]
+],
+"lf": [
+[
+"steppe",
+"Kazakh Steppe"
+],
+[
+"plateau",
+"Kazakh Uplands"
+],
+[
+"desert",
+"Kyzylkum Desert"
+],
+[
+"lowland",
+"Turan Lowland"
+],
+[
+"lowland",
+"Caspian Depression"
+]
+],
+"riv": [
+"Irtysh",
+"Ural",
+"Syr Darya"
+],
+"lk": [
+"Lake Alakol",
+"Lake Siletiteniz"
+],
+"pk": [
+[
+"Pik Talgar",
+4979
+]
+],
+"sea": [],
+"cargo": {
+"iron": 2,
+"stone": 2,
+"grain": 3
+},
+"why": {
+"iron": "the Tarbagatai Mountains, mountains",
+"stone": "the Tarbagatai Mountains, mountains",
+"grain": "the Kazakh Steppe, grassland"
+},
+"land": [
+"CN",
+"KG",
+"RU",
+"TM",
+"UZ"
+],
+"searoute": [],
+"neutral": false
+},
+"KE": {
+"cl": [
+[
+"dry grassland",
+0.48
+],
+[
+"savanna",
+0.2
+],
+[
+"hot desert",
+0.16
+]
+],
+"kg": [
+[
+"BSh",
+0.482
+],
+[
+"BWh",
+0.157
+],
+[
+"Aw",
+0.115
+]
+],
+"lf": [
+[
+"desert",
+"Chalbi Desert"
+],
+[
+"valley",
+"Great Rift Valley"
+],
+[
+"steppe",
+"Serengeti"
+]
+],
+"riv": [],
+"lk": [
+"Lake Turkana"
+],
+"pk": [
+[
+"Mount Kenya",
+5199
+]
+],
+"sea": [
+"Indian Ocean"
+],
+"cargo": {
+"fish": 2,
+"iron": 3,
+"stone": 2,
+"grain": 1,
+"spice": 1
+},
+"why": {
+"fish": "a coast on the Indian Ocean",
+"iron": "Mount Kenya (5,199 m), mountains",
+"stone": "mountains up to 5,199 m (Mount Kenya)",
+"grain": "dry grassland (steppe)",
+"spice": "the Chalbi Desert, desert salt"
+},
+"land": [
+"ET",
+"SO",
+"SS",
+"TZ",
+"UG"
+],
+"searoute": [],
+"neutral": false
+},
+"KI": {
+"cl": [
+[
+"tropical",
+1
+]
+],
+"kg": [
+[
+"A",
+1
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [],
+"sea": [
+"Pacific Ocean"
+],
+"cargo": {
+"fish": 3
+},
+"why": {
+"fish": "an island nation on the Pacific Ocean"
+},
+"land": [],
+"searoute": [
+"MH",
+"TV",
+"WS"
+],
+"neutral": false
+},
+"XK": {
+"cl": [
+[
+"mild and rainy",
+0.65
+],
+[
+"warm and humid",
+0.17
+],
+[
+"cold winter",
+0.15
+]
+],
+"kg": [
+[
+"Cfb",
+0.652
+],
+[
+"Cfa",
+0.167
+],
+[
+"Dfb",
+0.152
+]
+],
+"lf": [
+[
+"range",
+"Dinaric Alps"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Đeravica",
+2656
+]
+],
+"sea": [],
+"cargo": {
+"timber": 2,
+"iron": 3,
+"stone": 2,
+"grain": 1
+},
+"why": {
+"timber": "cool, rainy forest climate",
+"iron": "the Dinaric Alps, mountains",
+"stone": "the Dinaric Alps, mountains",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"AL",
+"ME",
+"MK",
+"RS"
+],
+"searoute": [],
+"neutral": true
+},
+"KW": {
+"cl": [
+[
+"hot desert",
+1.0
+]
+],
+"kg": [
+[
+"BWh",
+1.0
+]
+],
+"lf": [
+[
+"dryplain",
+"Hasa Plain"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [],
+"sea": [
+"Persian Gulf"
+],
+"cargo": {
+"fish": 2,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Persian Gulf",
+"spice": "desert salt pans"
+},
+"land": [
+"IQ",
+"SA"
+],
+"searoute": [
+"BH",
+"IR",
+"QA"
+],
+"neutral": false
+},
+"KG": {
+"cl": [
+[
+"taiga",
+0.27
+],
+[
+"cold winter",
+0.26
+],
+[
+"tundra",
+0.25
+]
+],
+"kg": [
+[
+"ET",
+0.253
+],
+[
+"BSk",
+0.196
+],
+[
+"Dfc",
+0.18
+]
+],
+"lf": [
+[
+"range",
+"Tian Shan Mountains"
+]
+],
+"riv": [
+"Naryn"
+],
+"lk": [
+"Lake Issyk-Kul"
+],
+"pk": [
+[
+"Jengish Chokusu",
+7439
+]
+],
+"sea": [],
+"cargo": {
+"timber": 2,
+"iron": 3,
+"stone": 3,
+"grain": 1
+},
+"why": {
+"timber": "taiga (northern forest) climate",
+"iron": "the Tian Shan Mountains, mountains",
+"stone": "the Tian Shan Mountains, mountains",
+"grain": "dry grassland (steppe)"
+},
+"land": [
+"CN",
+"KZ",
+"TJ",
+"UZ"
+],
+"searoute": [],
+"neutral": false
+},
+"LA": {
+"cl": [
+[
+"savanna",
+0.49
+],
+[
+"warm, dry winter",
+0.31
+],
+[
+"monsoon",
+0.17
+]
+],
+"kg": [
+[
+"Aw",
+0.489
+],
+[
+"Cwa",
+0.309
+],
+[
+"Am",
+0.169
+]
+],
+"lf": [
+[
+"range",
+"Annamite Range"
+]
+],
+"riv": [
+"Mekong"
+],
+"lk": [],
+"pk": [
+[
+"Phou Bia",
+2830
+]
+],
+"sea": [],
+"cargo": {
+"timber": 3,
+"iron": 3,
+"stone": 3,
+"grain": 2
+},
+"why": {
+"timber": "most of Laos is forest",
+"iron": "the Annamite Range, mountains",
+"stone": "the Annamite Range, mountains",
+"grain": "savanna grassland"
+},
+"land": [
+"CN",
+"KH",
+"MM",
+"TH",
+"VN"
+],
+"searoute": [],
+"neutral": false
+},
+"LV": {
+"cl": [
+[
+"cold winter",
+0.64
+],
+[
+"mild and rainy",
+0.35
+]
+],
+"kg": [
+[
+"Dfb",
+0.643
+],
+[
+"Cfb",
+0.355
+]
+],
+"lf": [
+[
+"plain",
+"North European Plain"
+],
+[
+"plain",
+"North-Estonian Coastal Plain"
+]
+],
+"riv": [
+"Daugava"
+],
+"lk": [],
+"pk": [],
+"sea": [
+"Baltic Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 2,
+"grain": 3
+},
+"why": {
+"fish": "a coast on the Baltic Sea",
+"timber": "cool, rainy forest climate",
+"grain": "the North European Plain, plains"
+},
+"land": [
+"BY",
+"EE",
+"LT",
+"RU"
+],
+"searoute": [
+"DK",
+"FI",
+"PL",
+"SE"
+],
+"neutral": false
+},
+"LB": {
+"cl": [
+[
+"Mediterranean",
+0.99
+]
+],
+"kg": [
+[
+"Csa",
+0.668
+],
+[
+"Csb",
+0.325
+]
+],
+"lf": [
+[
+"range",
+"Mount Lebanon Range"
+]
+],
+"riv": [
+"Jordan"
+],
+"lk": [],
+"pk": [
+[
+"Qurnat as Sawda'",
+3088
+]
+],
+"sea": [
+"Mediterranean Sea"
+],
+"cargo": {
+"fish": 2,
+"iron": 3,
+"stone": 3,
+"grain": 3
+},
+"why": {
+"fish": "a coast on the Mediterranean Sea",
+"iron": "the Mount Lebanon Range, mountains",
+"stone": "the Mount Lebanon Range, mountains",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"IL",
+"SY"
+],
+"searoute": [
+"CY",
+"EG",
+"JO",
+"TR"
+],
+"neutral": false
+},
+"LS": {
+"cl": [
+[
+"highland",
+0.97
+],
+[
+"dry grassland",
+0.02
+],
+[
+"warm, dry winter",
+0.01
+]
+],
+"kg": [
+[
+"Cwb",
+0.919
+],
+[
+"Cwc",
+0.046
+],
+[
+"BSk",
+0.019
+]
+],
+"lf": [
+[
+"range",
+"Drakensberg Mountains"
+]
+],
+"riv": [
+"Orange"
+],
+"lk": [],
+"pk": [
+[
+"Thabana Ntlenyana",
+3482
+]
+],
+"sea": [],
+"cargo": {
+"iron": 3,
+"stone": 3
+},
+"why": {
+"iron": "the Drakensberg Mountains, mountains",
+"stone": "the Drakensberg Mountains, mountains"
+},
+"land": [
+"ZA"
+],
+"searoute": [],
+"neutral": false
+},
+"LR": {
+"cl": [
+[
+"monsoon",
+0.76
+],
+[
+"savanna",
+0.24
+]
+],
+"kg": [
+[
+"Am",
+0.756
+],
+[
+"Aw",
+0.244
+]
+],
+"lf": [
+[
+"range",
+"Guinea Highlands"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Wuteve",
+1380
+]
+],
+"sea": [
+"Atlantic Ocean",
+"Gulf of Guinea"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 2,
+"stone": 1
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"timber": "rainforest climate",
+"iron": "the Guinea Highlands, mountains",
+"stone": "the Guinea Highlands, mountains"
+},
+"land": [
+"CI",
+"GN",
+"SL"
+],
+"searoute": [
+"SN"
+],
+"neutral": false
+},
+"LY": {
+"cl": [
+[
+"hot desert",
+0.96
+],
+[
+"dry grassland",
+0.04
+]
+],
+"kg": [
+[
+"BWh",
+0.957
+],
+[
+"BSh",
+0.036
+]
+],
+"lf": [
+[
+"desert",
+"Sahara"
+],
+[
+"desert",
+"Libyan Desert"
+],
+[
+"desert",
+"Calanshio Sand Sea"
+],
+[
+"plateau",
+"Libyan Plateau"
+],
+[
+"desert",
+"Hamada de Tinrhert"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Bikku Bitti",
+2266
+]
+],
+"sea": [
+"Mediterranean Sea"
+],
+"cargo": {
+"fish": 2,
+"iron": 1,
+"stone": 2,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Mediterranean Sea",
+"iron": "the Tibesti Mountains, mountains",
+"stone": "the Tibesti Mountains, mountains",
+"spice": "the Sahara, desert salt"
+},
+"land": [
+"DZ",
+"EG",
+"NE",
+"SD",
+"TD",
+"TN"
+],
+"searoute": [
+"GR",
+"IT",
+"MT"
+],
+"neutral": false
+},
+"LI": {
+"cl": [
+[
+"mild and rainy",
+0.91
+],
+[
+"taiga",
+0.09
+]
+],
+"kg": [
+[
+"Cfb",
+0.909
+],
+[
+"Dfc",
+0.091
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Grauspitz",
+2599
+]
+],
+"sea": [],
+"cargo": {
+"timber": 1,
+"iron": 1,
+"stone": 1
+},
+"why": {
+"timber": "cool, rainy forest climate",
+"iron": "Grauspitz (2,599 m), mountains",
+"stone": "mountains up to 2,599 m (Grauspitz)"
+},
+"land": [
+"AT",
+"CH"
+],
+"searoute": [],
+"neutral": false
+},
+"LT": {
+"cl": [
+[
+"cold winter",
+0.78
+],
+[
+"mild and rainy",
+0.22
+]
+],
+"kg": [
+[
+"Dfb",
+0.784
+],
+[
+"Cfb",
+0.216
+]
+],
+"lf": [
+[
+"plain",
+"North European Plain"
+],
+[
+"plain",
+"North-Estonian Coastal Plain"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [],
+"sea": [
+"Baltic Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 2,
+"grain": 3
+},
+"why": {
+"fish": "a coast on the Baltic Sea",
+"timber": "cool, rainy forest climate",
+"grain": "the North European Plain, plains"
+},
+"land": [
+"BY",
+"LV",
+"PL",
+"RU"
+],
+"searoute": [
+"DK",
+"EE",
+"FI",
+"SE"
+],
+"neutral": false
+},
+"LU": {
+"cl": [
+[
+"mild and rainy",
+1.0
+]
+],
+"kg": [
+[
+"Cfb",
+1.0
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Buurgplaatz",
+559
+]
+],
+"sea": [],
+"cargo": {
+"timber": 1
+},
+"why": {
+"timber": "cool, rainy forest climate"
+},
+"land": [
+"BE",
+"DE",
+"FR"
+],
+"searoute": [],
+"neutral": false
+},
+"MG": {
+"cl": [
+[
+"savanna",
+0.39
+],
+[
+"warm, dry winter",
+0.15
+],
+[
+"dry grassland",
+0.11
+]
+],
+"kg": [
+[
+"Aw",
+0.39
+],
+[
+"Cwa",
+0.148
+],
+[
+"BSh",
+0.107
+]
+],
+"lf": [],
+"riv": [
+"Mangoky"
+],
+"lk": [],
+"pk": [
+[
+"Maromokotro",
+2876
+]
+],
+"sea": [
+"Indian Ocean",
+"Mozambique Channel"
+],
+"cargo": {
+"fish": 3,
+"timber": 1,
+"iron": 1,
+"stone": 2,
+"grain": 2,
+"spice": 3
+},
+"why": {
+"fish": "an island nation on the Indian Ocean",
+"timber": "rainforest climate",
+"iron": "Maromokotro (2,876 m), mountains",
+"stone": "mountains up to 2,876 m (Maromokotro)",
+"grain": "savanna grassland",
+"spice": "the world's biggest vanilla grower"
+},
+"land": [],
+"searoute": [
+"KM",
+"MU",
+"MZ",
+"SC"
+],
+"neutral": false
+},
+"MW": {
+"cl": [
+[
+"savanna",
+0.51
+],
+[
+"warm, dry winter",
+0.42
+],
+[
+"highland",
+0.06
+]
+],
+"kg": [
+[
+"Aw",
+0.508
+],
+[
+"Cwa",
+0.419
+],
+[
+"Cwb",
+0.058
+]
+],
+"lf": [
+[
+"valley",
+"Great Rift Valley"
+]
+],
+"riv": [
+"Shire"
+],
+"lk": [],
+"pk": [
+[
+"Sapitwa",
+3003
+]
+],
+"sea": [],
+"cargo": {
+"iron": 2,
+"stone": 2,
+"grain": 2
+},
+"why": {
+"iron": "Sapitwa (3,003 m), mountains",
+"stone": "mountains up to 3,003 m (Sapitwa)",
+"grain": "savanna grassland"
+},
+"land": [
+"MZ",
+"TZ",
+"ZM"
+],
+"searoute": [],
+"neutral": false
+},
+"MY": {
+"cl": [
+[
+"rainforest",
+0.98
+],
+[
+"monsoon",
+0.01
+]
+],
+"kg": [
+[
+"Af",
+0.982
+],
+[
+"Am",
+0.015
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Kinabalu",
+4101
+]
+],
+"sea": [
+"South China Sea",
+"Celebes Sea",
+"Sulu Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 2,
+"stone": 2,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the South China Sea",
+"timber": "rainforest climate",
+"iron": "Mount Kinabalu (4,101 m), mountains",
+"stone": "mountains up to 4,101 m (Mount Kinabalu)",
+"spice": "pepper farms in Sarawak"
+},
+"land": [
+"BN",
+"ID",
+"TH"
+],
+"searoute": [
+"MM",
+"PH",
+"SG",
+"VN"
+],
+"neutral": false
+},
+"MV": {
+"cl": [
+[
+"tropical",
+1
+]
+],
+"kg": [
+[
+"A",
+1
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [],
+"sea": [
+"Indian Ocean",
+"Arabian Sea",
+"Laccadive Sea"
+],
+"cargo": {
+"fish": 3
+},
+"why": {
+"fish": "an island nation on the Indian Ocean"
+},
+"land": [],
+"searoute": [
+"IN",
+"LK"
+],
+"neutral": false
+},
+"ML": {
+"cl": [
+[
+"hot desert",
+0.72
+],
+[
+"dry grassland",
+0.17
+],
+[
+"savanna",
+0.1
+]
+],
+"kg": [
+[
+"BWh",
+0.721
+],
+[
+"BSh",
+0.175
+],
+[
+"Aw",
+0.104
+]
+],
+"lf": [
+[
+"desert",
+"Sahara"
+],
+[
+"steppe",
+"Sahel"
+],
+[
+"desert",
+"El Djouf"
+],
+[
+"desert",
+"Erg Chech"
+]
+],
+"riv": [
+"Niger",
+"Bafing",
+"Senegal"
+],
+"lk": [],
+"pk": [
+[
+"Mount Hombori",
+1155
+]
+],
+"sea": [],
+"cargo": {
+"stone": 1,
+"grain": 2,
+"spice": 3
+},
+"why": {
+"stone": "hills up to 1,155 m (Mount Hombori)",
+"grain": "the Sahel, grassland",
+"spice": "the Sahara, desert salt"
+},
+"land": [
+"BF",
+"CI",
+"DZ",
+"GN",
+"MR",
+"NE",
+"SN"
+],
+"searoute": [],
+"neutral": false
+},
+"MT": {
+"cl": [
+[
+"Mediterranean",
+1
+]
+],
+"kg": [
+[
+"Csa",
+1
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Dingli Cliffs",
+253
+]
+],
+"sea": [
+"Mediterranean Sea"
+],
+"cargo": {
+"fish": 3
+},
+"why": {
+"fish": "an island nation on the Mediterranean Sea"
+},
+"land": [],
+"searoute": [
+"IT",
+"LY",
+"TN"
+],
+"neutral": false
+},
+"MH": {
+"cl": [
+[
+"tropical",
+1
+]
+],
+"kg": [
+[
+"A",
+1
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [],
+"sea": [
+"Pacific Ocean"
+],
+"cargo": {
+"fish": 3
+},
+"why": {
+"fish": "an island nation on the Pacific Ocean"
+},
+"land": [],
+"searoute": [
+"FM",
+"KI",
+"NR"
+],
+"neutral": false
+},
+"MR": {
+"cl": [
+[
+"hot desert",
+0.99
+]
+],
+"kg": [
+[
+"BWh",
+0.992
+]
+],
+"lf": [
+[
+"desert",
+"Sahara"
+],
+[
+"steppe",
+"Sahel"
+],
+[
+"desert",
+"El Djouf"
+],
+[
+"depression",
+"Aoukâr"
+],
+[
+"desert",
+"Trarza"
+]
+],
+"riv": [
+"Senegal"
+],
+"lk": [],
+"pk": [
+[
+"Kdeyyat ej Joul",
+915
+]
+],
+"sea": [
+"Atlantic Ocean"
+],
+"cargo": {
+"fish": 2,
+"grain": 1,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"grain": "the Sahel, grassland",
+"spice": "the Sahara, desert salt"
+},
+"land": [
+"DZ",
+"ML",
+"SN"
+],
+"searoute": [
+"CV",
+"ES",
+"GM",
+"GN",
+"GW",
+"MA"
+],
+"neutral": false
+},
+"MU": {
+"cl": [
+[
+"tropical",
+1
+]
+],
+"kg": [
+[
+"A",
+1
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Piton de la Petite Rivière Noire",
+828
+]
+],
+"sea": [
+"Indian Ocean"
+],
+"cargo": {
+"fish": 3
+},
+"why": {
+"fish": "an island nation on the Indian Ocean"
+},
+"land": [],
+"searoute": [
+"MG",
+"SC"
+],
+"neutral": false
+},
+"MX": {
+"cl": [
+[
+"dry grassland",
+0.37
+],
+[
+"savanna",
+0.18
+],
+[
+"hot desert",
+0.17
+]
+],
+"kg": [
+[
+"BSh",
+0.259
+],
+[
+"BWh",
+0.173
+],
+[
+"Aw",
+0.149
+]
+],
+"lf": [
+[
+"plateau",
+"Mexican Plateau"
+],
+[
+"range",
+"Sierra Madre Occidental"
+],
+[
+"range",
+"Sierra Madre del Sur"
+],
+[
+"desert",
+"Chihuahuan Desert"
+],
+[
+"range",
+"Sierra Madre Oriental"
+]
+],
+"riv": [
+"Rio Grande"
+],
+"lk": [
+"Laguna Madre",
+"Lake Chapala"
+],
+"pk": [
+[
+"Pico de Orizaba",
+5636
+]
+],
+"sea": [
+"Pacific Ocean",
+"Caribbean Sea",
+"Gulf of Mexico"
+],
+"cargo": {
+"fish": 2,
+"iron": 3,
+"stone": 3,
+"grain": 2,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Pacific Ocean",
+"iron": "the Sierra Madre Occidental, mountains",
+"stone": "the Sierra Madre Occidental, mountains",
+"grain": "dry grassland (steppe)",
+"spice": "vanilla first came from Mexico"
+},
+"land": [
+"BZ",
+"GT",
+"US"
+],
+"searoute": [
+"CU",
+"HN",
+"SV"
+],
+"neutral": false
+},
+"FM": {
+"cl": [
+[
+"tropical",
+1
+]
+],
+"kg": [
+[
+"A",
+1
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Nanlaud",
+791
+]
+],
+"sea": [
+"Pacific Ocean",
+"Philippine Sea"
+],
+"cargo": {
+"fish": 3
+},
+"why": {
+"fish": "an island nation on the Pacific Ocean"
+},
+"land": [],
+"searoute": [
+"MH",
+"NR",
+"PG",
+"PW",
+"SB"
+],
+"neutral": false
+},
+"MD": {
+"cl": [
+[
+"warm and humid",
+0.84
+],
+[
+"mild and rainy",
+0.16
+]
+],
+"kg": [
+[
+"Cfa",
+0.843
+],
+[
+"Cfb",
+0.157
+]
+],
+"lf": [
+[
+"steppe",
+"Pontic–Caspian Steppe"
+]
+],
+"riv": [
+"Dniester"
+],
+"lk": [],
+"pk": [
+[
+"Bălănești Hill",
+429
+]
+],
+"sea": [],
+"cargo": {
+"timber": 1,
+"grain": 3
+},
+"why": {
+"timber": "warm, humid forest climate",
+"grain": "the Pontic–Caspian Steppe, grassland"
+},
+"land": [
+"RO",
+"UA"
+],
+"searoute": [],
+"neutral": false
+},
+"MC": {
+"cl": [
+[
+"Mediterranean",
+0.5
+],
+[
+"mild and rainy",
+0.47
+],
+[
+"taiga",
+0.03
+]
+],
+"kg": [
+[
+"Cfb",
+0.385
+],
+[
+"Csa",
+0.304
+],
+[
+"Csb",
+0.2
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mont Agel",
+140
+]
+],
+"sea": [
+"Mediterranean Sea"
+],
+"cargo": {
+"fish": 2
+},
+"why": {
+"fish": "a coast on the Mediterranean Sea"
+},
+"land": [
+"FR"
+],
+"searoute": [
+"ES",
+"IT"
+],
+"neutral": false
+},
+"MN": {
+"cl": [
+[
+"cold desert",
+0.39
+],
+[
+"dry grassland",
+0.35
+],
+[
+"taiga",
+0.2
+]
+],
+"kg": [
+[
+"BWk",
+0.385
+],
+[
+"BSk",
+0.352
+],
+[
+"Dwc",
+0.203
+]
+],
+"lf": [
+[
+"plateau",
+"Mongolian Plateau"
+],
+[
+"desert",
+"Gobi Desert"
+],
+[
+"range",
+"Altai Mountains"
+],
+[
+"range",
+"Khangai Mountains"
+],
+[
+"range",
+"Khentii Mountains"
+]
+],
+"riv": [
+"Selenga"
+],
+"lk": [
+"Lake Uvs",
+"Lake Khövsgöl",
+"Lake Khar-Us"
+],
+"pk": [
+[
+"Tavan Bogd",
+4374
+]
+],
+"sea": [],
+"cargo": {
+"timber": 1,
+"iron": 3,
+"stone": 3,
+"grain": 1,
+"spice": 1
+},
+"why": {
+"timber": "taiga (northern forest) climate",
+"iron": "the Altai Mountains, mountains",
+"stone": "the Altai Mountains, mountains",
+"grain": "dry grassland (steppe)",
+"spice": "the Gobi Desert, desert salt"
+},
+"land": [
+"CN",
+"RU"
+],
+"searoute": [],
+"neutral": false
+},
+"ME": {
+"cl": [
+[
+"mild and rainy",
+0.48
+],
+[
+"cold winter",
+0.29
+],
+[
+"Mediterranean",
+0.16
+]
+],
+"kg": [
+[
+"Cfb",
+0.484
+],
+[
+"Dfb",
+0.294
+],
+[
+"Csa",
+0.164
+]
+],
+"lf": [
+[
+"range",
+"Dinaric Alps"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Durmitor",
+2522
+]
+],
+"sea": [
+"Adriatic Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 2,
+"iron": 3,
+"stone": 3,
+"grain": 1
+},
+"why": {
+"fish": "a coast on the Adriatic Sea",
+"timber": "cool, rainy forest climate",
+"iron": "the Dinaric Alps, mountains",
+"stone": "the Dinaric Alps, mountains",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"AL",
+"BA",
+"HR",
+"RS"
+],
+"searoute": [
+"GR",
+"IT",
+"SI"
+],
+"neutral": false
+},
+"MA": {
+"cl": [
+[
+"hot desert",
+0.53
+],
+[
+"Mediterranean",
+0.22
+],
+[
+"dry grassland",
+0.18
+]
+],
+"kg": [
+[
+"BWh",
+0.526
+],
+[
+"Csa",
+0.189
+],
+[
+"BSk",
+0.096
+]
+],
+"lf": [
+[
+"range",
+"Atlas Mountains"
+],
+[
+"desert",
+"Sahara"
+],
+[
+"range",
+"Anti-Atlas"
+],
+[
+"range",
+"High Atlas"
+],
+[
+"desert",
+"Hamada du Draa"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Jbel Toubkal",
+4165
+]
+],
+"sea": [
+"Atlantic Ocean",
+"Strait of Gibraltar"
+],
+"cargo": {
+"fish": 2,
+"iron": 3,
+"stone": 3,
+"grain": 1,
+"spice": 2
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"iron": "the Atlas Mountains, mountains",
+"stone": "the Atlas Mountains, mountains",
+"grain": "a farming climate (warm summers, enough rain)",
+"spice": "the Sahara, desert salt"
+},
+"land": [
+"DZ"
+],
+"searoute": [
+"ES",
+"MR",
+"PT"
+],
+"neutral": false
+},
+"MZ": {
+"cl": [
+[
+"savanna",
+0.69
+],
+[
+"dry grassland",
+0.24
+],
+[
+"warm, dry winter",
+0.07
+]
+],
+"kg": [
+[
+"Aw",
+0.689
+],
+[
+"BSh",
+0.239
+],
+[
+"Cwa",
+0.068
+]
+],
+"lf": [
+[
+"range",
+"Mount Nyangani"
+],
+[
+"range",
+"Lebombo Mountains"
+],
+[
+"delta",
+"Zambezi Delta"
+]
+],
+"riv": [
+"Zambezi",
+"Limpopo"
+],
+"lk": [],
+"pk": [
+[
+"Monte Binga",
+2436
+]
+],
+"sea": [
+"Indian Ocean",
+"Mozambique Channel"
+],
+"cargo": {
+"fish": 2,
+"iron": 1,
+"stone": 2,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the Indian Ocean",
+"iron": "the Mount Nyangani, mountains",
+"stone": "the Mount Nyangani, mountains",
+"grain": "savanna grassland"
+},
+"land": [
+"MW",
+"SZ",
+"TZ",
+"ZA",
+"ZM",
+"ZW"
+],
+"searoute": [
+"KM",
+"MG"
+],
+"neutral": false
+},
+"MM": {
+"cl": [
+[
+"warm, dry winter",
+0.33
+],
+[
+"savanna",
+0.3
+],
+[
+"monsoon",
+0.22
+]
+],
+"kg": [
+[
+"Cwa",
+0.329
+],
+[
+"Aw",
+0.305
+],
+[
+"Am",
+0.224
+]
+],
+"lf": [
+[
+"plateau",
+"Shan Plateau"
+],
+[
+"range",
+"Arakan Mountains"
+],
+[
+"delta",
+"Irrawaddy Delta"
+],
+[
+"range",
+"Naga Hills"
+],
+[
+"range",
+"Chin Hills"
+]
+],
+"riv": [
+"Mekong",
+"Irrawaddy",
+"Salween"
+],
+"lk": [],
+"pk": [
+[
+"Hkakabo Razi",
+5881
+]
+],
+"sea": [
+"Bay of Bengal",
+"Andaman Sea",
+"Gulf of Thailand"
+],
+"cargo": {
+"fish": 2,
+"timber": 1,
+"iron": 3,
+"stone": 2,
+"grain": 1
+},
+"why": {
+"fish": "a coast on the Bay of Bengal",
+"timber": "rainforest climate",
+"iron": "the Arakan Mountains, mountains",
+"stone": "the Arakan Mountains, mountains",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"BD",
+"CN",
+"IN",
+"LA",
+"TH"
+],
+"searoute": [
+"KH",
+"MY",
+"VN"
+],
+"neutral": false
+},
+"NA": {
+"cl": [
+[
+"hot desert",
+0.49
+],
+[
+"dry grassland",
+0.4
+],
+[
+"cold desert",
+0.12
+]
+],
+"kg": [
+[
+"BWh",
+0.486
+],
+[
+"BSh",
+0.377
+],
+[
+"BWk",
+0.118
+]
+],
+"lf": [
+[
+"desert",
+"Kalahari Desert"
+],
+[
+"desert",
+"Namib Desert"
+],
+[
+"range",
+"Karas Mountains"
+],
+[
+"plateau",
+"Khomas Highland"
+],
+[
+"saltflat",
+"Etosha Pan"
+]
+],
+"riv": [
+"Orange",
+"Cubango"
+],
+"lk": [],
+"pk": [
+[
+"Brandberg",
+2579
+]
+],
+"sea": [
+"Atlantic Ocean"
+],
+"cargo": {
+"fish": 2,
+"iron": 1,
+"stone": 2,
+"grain": 1,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"iron": "the Karas Mountains, mountains",
+"stone": "the Karas Mountains, mountains",
+"grain": "dry grassland (steppe)",
+"spice": "the Etosha Pan, a salt flat"
+},
+"land": [
+"AO",
+"BW",
+"ZA",
+"ZM"
+],
+"searoute": [],
+"neutral": false
+},
+"NR": {
+"cl": [
+[
+"tropical",
+1
+]
+],
+"kg": [
+[
+"A",
+1
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [],
+"sea": [
+"Pacific Ocean"
+],
+"cargo": {
+"fish": 3
+},
+"why": {
+"fish": "an island nation on the Pacific Ocean"
+},
+"land": [],
+"searoute": [
+"FM",
+"MH",
+"SB"
+],
+"neutral": false
+},
+"NP": {
+"cl": [
+[
+"warm, dry winter",
+0.52
+],
+[
+"highland",
+0.23
+],
+[
+"tundra",
+0.19
+]
+],
+"kg": [
+[
+"Cwa",
+0.516
+],
+[
+"Cwb",
+0.228
+],
+[
+"ET",
+0.191
+]
+],
+"lf": [
+[
+"range",
+"Himalayas"
+],
+[
+"plateau",
+"Tibetan Plateau"
+],
+[
+"range",
+"Siwalik Hills"
+],
+[
+"plain",
+"Indo-Gangetic Plain"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Everest",
+8848
+]
+],
+"sea": [],
+"cargo": {
+"iron": 3,
+"stone": 3,
+"grain": 1
+},
+"why": {
+"iron": "the Himalayas, mountains",
+"stone": "the Himalayas, mountains",
+"grain": "the Indo-Gangetic Plain, plains"
+},
+"land": [
+"CN",
+"IN"
+],
+"searoute": [],
+"neutral": false
+},
+"NL": {
+"cl": [
+[
+"mild and rainy",
+1.0
+]
+],
+"kg": [
+[
+"Cfb",
+1.0
+]
+],
+"lf": [
+[
+"plain",
+"North European Plain"
+]
+],
+"riv": [
+"Rhine"
+],
+"lk": [
+"Lake IJsselmeer"
+],
+"pk": [
+[
+"Vaalserberg",
+321
+]
+],
+"sea": [
+"North Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 1,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the North Sea",
+"timber": "cool, rainy forest climate",
+"grain": "the North European Plain, plains"
+},
+"land": [
+"BE",
+"DE"
+],
+"searoute": [
+"DK",
+"FR",
+"GB"
+],
+"neutral": false
+},
+"NZ": {
+"cl": [
+[
+"mild and rainy",
+0.95
+],
+[
+"tundra",
+0.04
+]
+],
+"kg": [
+[
+"Cfb",
+0.83
+],
+[
+"Cfc",
+0.121
+],
+[
+"ET",
+0.04
+]
+],
+"lf": [
+[
+"range",
+"Southern Alps"
+],
+[
+"plateau",
+"North Island Volcanic Plateau"
+]
+],
+"riv": [
+"Waikato",
+"Clutha",
+"Whanganui"
+],
+"lk": [
+"Lake Taupō",
+"Lake Wakatipu",
+"Lake Wānaka"
+],
+"pk": [
+[
+"Aoraki / Mount Cook",
+3754
+]
+],
+"sea": [
+"Pacific Ocean",
+"Indian Ocean",
+"Tasman Sea"
+],
+"cargo": {
+"fish": 3,
+"timber": 1,
+"iron": 2,
+"stone": 2
+},
+"why": {
+"fish": "an island nation on the Pacific Ocean",
+"timber": "cool, rainy forest climate",
+"iron": "the Southern Alps, mountains",
+"stone": "the Southern Alps, mountains"
+},
+"land": [],
+"searoute": [
+"AU",
+"FJ",
+"TO"
+],
+"neutral": false
+},
+"NI": {
+"cl": [
+[
+"monsoon",
+0.57
+],
+[
+"savanna",
+0.38
+],
+[
+"rainforest",
+0.04
+]
+],
+"kg": [
+[
+"Am",
+0.575
+],
+[
+"Aw",
+0.375
+],
+[
+"Af",
+0.044
+]
+],
+"lf": [],
+"riv": [],
+"lk": [
+"Lake Nicaragua",
+"Lake Managua"
+],
+"pk": [
+[
+"Mogotón",
+2106
+]
+],
+"sea": [
+"Pacific Ocean",
+"Caribbean Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"stone": 2
+},
+"why": {
+"fish": "a coast on the Pacific Ocean",
+"timber": "rainforest climate",
+"stone": "mountains up to 2,106 m (Mogotón)"
+},
+"land": [
+"CR",
+"HN"
+],
+"searoute": [
+"BZ",
+"CO",
+"GT",
+"PA",
+"SV"
+],
+"neutral": false
+},
+"NE": {
+"cl": [
+[
+"hot desert",
+0.94
+],
+[
+"dry grassland",
+0.06
+]
+],
+"kg": [
+[
+"BWh",
+0.944
+],
+[
+"BSh",
+0.056
+]
+],
+"lf": [
+[
+"desert",
+"Sahara"
+],
+[
+"steppe",
+"Sahel"
+],
+[
+"desert",
+"Ténéré Desert"
+],
+[
+"depression",
+"Bodélé Depression"
+],
+[
+"range",
+"Aïr Mountains"
+]
+],
+"riv": [
+"Niger"
+],
+"lk": [],
+"pk": [
+[
+"Monts Bagzane",
+2022
+]
+],
+"sea": [],
+"cargo": {
+"iron": 1,
+"stone": 2,
+"grain": 2,
+"spice": 3
+},
+"why": {
+"iron": "the Aïr Mountains, mountains",
+"stone": "the Aïr Mountains, mountains",
+"grain": "the Sahel, grassland",
+"spice": "the Sahara, desert salt"
+},
+"land": [
+"BF",
+"BJ",
+"DZ",
+"LY",
+"ML",
+"NG",
+"TD"
+],
+"searoute": [],
+"neutral": false
+},
+"NG": {
+"cl": [
+[
+"savanna",
+0.66
+],
+[
+"dry grassland",
+0.22
+],
+[
+"monsoon",
+0.07
+]
+],
+"kg": [
+[
+"Aw",
+0.661
+],
+[
+"BSh",
+0.22
+],
+[
+"Am",
+0.075
+]
+],
+"lf": [
+[
+"plateau",
+"Adamawa Plateau"
+],
+[
+"plateau",
+"Jos Plateau"
+]
+],
+"riv": [
+"Niger",
+"Benue"
+],
+"lk": [],
+"pk": [
+[
+"Chappal Waddi",
+2419
+]
+],
+"sea": [
+"Gulf of Guinea"
+],
+"cargo": {
+"fish": 2,
+"stone": 2,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the Gulf of Guinea",
+"stone": "the Adamawa Plateau, rocky uplands",
+"grain": "savanna grassland"
+},
+"land": [
+"BJ",
+"CM",
+"NE",
+"TD"
+],
+"searoute": [
+"GA",
+"GH",
+"GQ",
+"ST",
+"TG"
+],
+"neutral": false
+},
+"KP": {
+"cl": [
+[
+"cold winter",
+0.87
+],
+[
+"taiga",
+0.12
+]
+],
+"kg": [
+[
+"Dwb",
+0.412
+],
+[
+"Dwa",
+0.405
+],
+[
+"Dwc",
+0.121
+]
+],
+"lf": [
+[
+"range",
+"Hamgyong Mountains"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Baekdu Mountain",
+2744
+]
+],
+"sea": [
+"Sea of Japan",
+"Yellow Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 2,
+"iron": 3,
+"stone": 3,
+"grain": 3
+},
+"why": {
+"fish": "a coast on the Sea of Japan",
+"timber": "cool, rainy forest climate",
+"iron": "the Hamgyong Mountains, mountains",
+"stone": "the Hamgyong Mountains, mountains",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"CN",
+"KR",
+"RU"
+],
+"searoute": [
+"JP"
+],
+"neutral": false
+},
+"MK": {
+"cl": [
+[
+"mild and rainy",
+0.43
+],
+[
+"warm and humid",
+0.37
+],
+[
+"Mediterranean",
+0.11
+]
+],
+"kg": [
+[
+"Cfb",
+0.431
+],
+[
+"Cfa",
+0.367
+],
+[
+"Csb",
+0.089
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Korab",
+2764
+]
+],
+"sea": [],
+"cargo": {
+"timber": 1,
+"iron": 1,
+"stone": 2,
+"grain": 2
+},
+"why": {
+"timber": "cool, rainy forest climate",
+"iron": "Korab (2,764 m), mountains",
+"stone": "mountains up to 2,764 m (Korab)",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"AL",
+"BG",
+"GR",
+"RS"
+],
+"searoute": [],
+"neutral": false
+},
+"NO": {
+"cl": [
+[
+"taiga",
+0.56
+],
+[
+"tundra",
+0.25
+],
+[
+"mild and rainy",
+0.14
+]
+],
+"kg": [
+[
+"Dfc",
+0.565
+],
+[
+"ET",
+0.248
+],
+[
+"Cfb",
+0.103
+]
+],
+"lf": [
+[
+"range",
+"Scandinavian Mountains"
+],
+[
+"plateau",
+"Hardangervidda"
+],
+[
+"plateau",
+"Finnmarksvidda"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Galdhøpiggen",
+2469
+]
+],
+"sea": [
+"Arctic Ocean",
+"Norwegian Sea",
+"Greenland Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 3,
+"stone": 3
+},
+"why": {
+"fish": "a coast on the Arctic Ocean",
+"timber": "taiga (northern forest) climate",
+"iron": "the Scandinavian Mountains, mountains",
+"stone": "the Scandinavian Mountains, mountains"
+},
+"land": [
+"FI",
+"RU",
+"SE"
+],
+"searoute": [
+"DE",
+"DK",
+"GB",
+"IS"
+],
+"neutral": false
+},
+"OM": {
+"cl": [
+[
+"hot desert",
+1.0
+]
+],
+"kg": [
+[
+"BWh",
+0.997
+]
+],
+"lf": [
+[
+"desert",
+"Rub' al Khali"
+],
+[
+"range",
+"Al Hajar Mountains"
+],
+[
+"desert",
+"Wahiba Sands"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Jebel Shams",
+3035
+]
+],
+"sea": [
+"Arabian Sea",
+"Persian Gulf",
+"Gulf of Oman"
+],
+"cargo": {
+"fish": 2,
+"iron": 2,
+"stone": 2,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Arabian Sea",
+"iron": "the Al Hajar Mountains, mountains",
+"stone": "the Al Hajar Mountains, mountains",
+"spice": "the Rub' al Khali, desert salt"
+},
+"land": [
+"AE",
+"SA",
+"YE"
+],
+"searoute": [
+"IR",
+"PK",
+"QA"
+],
+"neutral": false
+},
+"PK": {
+"cl": [
+[
+"hot desert",
+0.63
+],
+[
+"dry grassland",
+0.19
+],
+[
+"warm, dry winter",
+0.04
+]
+],
+"kg": [
+[
+"BWh",
+0.626
+],
+[
+"BSh",
+0.111
+],
+[
+"BSk",
+0.077
+]
+],
+"lf": [
+[
+"range",
+"Hindu Kush"
+],
+[
+"desert",
+"Thar Desert"
+],
+[
+"plateau",
+"Tibetan Plateau"
+],
+[
+"range",
+"Sulaiman Mountains"
+],
+[
+"range",
+"Central Makran Range"
+]
+],
+"riv": [
+"Indus",
+"Chenab",
+"Sutlej"
+],
+"lk": [],
+"pk": [
+[
+"K2",
+8611
+]
+],
+"sea": [
+"Arabian Sea",
+"Gulf of Oman"
+],
+"cargo": {
+"fish": 2,
+"iron": 3,
+"stone": 2,
+"spice": 2
+},
+"why": {
+"fish": "a coast on the Arabian Sea",
+"iron": "the Hindu Kush, mountains",
+"stone": "the Hindu Kush, mountains",
+"spice": "the Thar Desert, desert salt"
+},
+"land": [
+"AF",
+"CN",
+"IN",
+"IR"
+],
+"searoute": [
+"OM"
+],
+"neutral": false
+},
+"PW": {
+"cl": [
+[
+"tropical",
+1
+]
+],
+"kg": [
+[
+"A",
+1
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Ngerchelchuus",
+242
+]
+],
+"sea": [
+"Pacific Ocean",
+"Philippine Sea"
+],
+"cargo": {
+"fish": 3
+},
+"why": {
+"fish": "an island nation on the Pacific Ocean"
+},
+"land": [],
+"searoute": [
+"FM",
+"ID",
+"PH"
+],
+"neutral": false
+},
+"PS": {
+"cl": [
+[
+"Mediterranean",
+0.7
+],
+[
+"dry grassland",
+0.28
+],
+[
+"hot desert",
+0.03
+]
+],
+"kg": [
+[
+"Csa",
+0.7
+],
+[
+"BSh",
+0.275
+],
+[
+"BWh",
+0.025
+]
+],
+"lf": [],
+"riv": [
+"Jordan"
+],
+"lk": [],
+"pk": [],
+"sea": [
+"Mediterranean Sea"
+],
+"cargo": {
+"fish": 2,
+"grain": 3
+},
+"why": {
+"fish": "a coast on the Mediterranean Sea",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"EG",
+"IL",
+"JO"
+],
+"searoute": [],
+"neutral": true
+},
+"PA": {
+"cl": [
+[
+"monsoon",
+0.48
+],
+[
+"savanna",
+0.24
+],
+[
+"rainforest",
+0.24
+]
+],
+"kg": [
+[
+"Am",
+0.479
+],
+[
+"Aw",
+0.243
+],
+[
+"Af",
+0.242
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Barú Volcano",
+3475
+]
+],
+"sea": [
+"Pacific Ocean",
+"Caribbean Sea",
+"Gulf of Panama"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 2,
+"stone": 2
+},
+"why": {
+"fish": "a coast on the Pacific Ocean",
+"timber": "rainforest climate",
+"iron": "Barú Volcano (3,475 m), mountains",
+"stone": "mountains up to 3,475 m (Barú Volcano)"
+},
+"land": [
+"CO",
+"CR"
+],
+"searoute": [
+"NI",
+"VE"
+],
+"neutral": false
+},
+"PG": {
+"cl": [
+[
+"rainforest",
+0.84
+],
+[
+"mild and rainy",
+0.09
+],
+[
+"monsoon",
+0.06
+]
+],
+"kg": [
+[
+"Af",
+0.84
+],
+[
+"Cfb",
+0.086
+],
+[
+"Am",
+0.062
+]
+],
+"lf": [
+[
+"range",
+"New Guinea Highlands"
+],
+[
+"range",
+"Owen Stanley Range"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Wilhelm",
+4509
+]
+],
+"sea": [
+"Pacific Ocean",
+"Coral Sea",
+"Arafura Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 3,
+"stone": 2
+},
+"why": {
+"fish": "a coast on the Pacific Ocean",
+"timber": "most of Papua New Guinea is rainforest",
+"iron": "the New Guinea Highlands, mountains",
+"stone": "the New Guinea Highlands, mountains"
+},
+"land": [
+"ID"
+],
+"searoute": [
+"AU",
+"FM",
+"SB"
+],
+"neutral": false
+},
+"PY": {
+"cl": [
+[
+"savanna",
+0.37
+],
+[
+"warm and humid",
+0.36
+],
+[
+"dry grassland",
+0.18
+]
+],
+"kg": [
+[
+"Aw",
+0.372
+],
+[
+"Cfa",
+0.36
+],
+[
+"BSh",
+0.183
+]
+],
+"lf": [
+[
+"plain",
+"Gran Chaco"
+],
+[
+"plain",
+"Chaco Boreal"
+],
+[
+"plateau",
+"Brazilian Highlands"
+]
+],
+"riv": [
+"Paraná"
+],
+"lk": [],
+"pk": [
+[
+"Cerro Tres Kandú",
+842
+]
+],
+"sea": [],
+"cargo": {
+"timber": 1,
+"stone": 2,
+"grain": 3
+},
+"why": {
+"timber": "warm, humid forest climate",
+"stone": "the Brazilian Highlands, rocky uplands",
+"grain": "the Gran Chaco, plains"
+},
+"land": [
+"AR",
+"BO",
+"BR"
+],
+"searoute": [],
+"neutral": false
+},
+"PE": {
+"cl": [
+[
+"rainforest",
+0.41
+],
+[
+"tundra",
+0.16
+],
+[
+"monsoon",
+0.1
+]
+],
+"kg": [
+[
+"Af",
+0.413
+],
+[
+"ET",
+0.164
+],
+[
+"Am",
+0.095
+]
+],
+"lf": [
+[
+"basin",
+"Amazon Basin"
+],
+[
+"range",
+"Andes"
+],
+[
+"foothills",
+"Amazon rainforest edge (Selva)"
+],
+[
+"range",
+"Cordillera Blanca"
+],
+[
+"range",
+"Cordillera Oriental"
+]
+],
+"riv": [
+"Ucayali",
+"Amazon",
+"Marañón"
+],
+"lk": [
+"Lake Titicaca"
+],
+"pk": [
+[
+"Huascarán",
+6768
+]
+],
+"sea": [
+"Pacific Ocean"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 3,
+"stone": 3
+},
+"why": {
+"fish": "a coast on the Pacific Ocean",
+"timber": "rainforest climate",
+"iron": "the Andes, mountains",
+"stone": "the Andes, mountains"
+},
+"land": [
+"BO",
+"BR",
+"CL",
+"CO",
+"EC"
+],
+"searoute": [],
+"neutral": false
+},
+"PH": {
+"cl": [
+[
+"rainforest",
+0.63
+],
+[
+"monsoon",
+0.29
+],
+[
+"savanna",
+0.07
+]
+],
+"kg": [
+[
+"Af",
+0.627
+],
+[
+"Am",
+0.287
+],
+[
+"Aw",
+0.067
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Apo",
+2954
+]
+],
+"sea": [
+"Philippine Sea",
+"South China Sea",
+"Celebes Sea"
+],
+"cargo": {
+"fish": 3,
+"timber": 3,
+"iron": 1,
+"stone": 2
+},
+"why": {
+"fish": "an island nation on the Philippine Sea",
+"timber": "rainforest climate",
+"iron": "Mount Apo (2,954 m), mountains",
+"stone": "mountains up to 2,954 m (Mount Apo)"
+},
+"land": [],
+"searoute": [
+"BN",
+"ID",
+"JP",
+"MY",
+"PW"
+],
+"neutral": false
+},
+"PL": {
+"cl": [
+[
+"mild and rainy",
+0.93
+],
+[
+"cold winter",
+0.07
+]
+],
+"kg": [
+[
+"Cfb",
+0.93
+],
+[
+"Dfb",
+0.067
+]
+],
+"lf": [
+[
+"plain",
+"North European Plain"
+],
+[
+"range",
+"Carpathian Mountains"
+],
+[
+"range",
+"Tatra Mountains"
+],
+[
+"range",
+"Sudetes Mountains"
+]
+],
+"riv": [
+"Oder",
+"Vistula"
+],
+"lk": [
+"Vistula Lagoon"
+],
+"pk": [
+[
+"Sněžka",
+1603
+]
+],
+"sea": [
+"Baltic Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 1,
+"iron": 2,
+"stone": 2,
+"grain": 1
+},
+"why": {
+"fish": "a coast on the Baltic Sea",
+"timber": "cool, rainy forest climate",
+"iron": "the Carpathian Mountains, mountains",
+"stone": "the Carpathian Mountains, mountains",
+"grain": "the North European Plain, plains"
+},
+"land": [
+"BY",
+"CZ",
+"DE",
+"LT",
+"RU",
+"SK",
+"UA"
+],
+"searoute": [
+"DK",
+"EE",
+"LV",
+"SE"
+],
+"neutral": false
+},
+"PT": {
+"cl": [
+[
+"Mediterranean",
+1.0
+]
+],
+"kg": [
+[
+"Csa",
+0.696
+],
+[
+"Csb",
+0.304
+]
+],
+"lf": [],
+"riv": [
+"Tagus",
+"Douro"
+],
+"lk": [],
+"pk": [
+[
+"Mount Pico",
+2351
+]
+],
+"sea": [
+"Atlantic Ocean"
+],
+"cargo": {
+"fish": 2,
+"stone": 2,
+"grain": 3
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"stone": "mountains up to 2,351 m (Mount Pico)",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"ES"
+],
+"searoute": [
+"MA"
+],
+"neutral": false
+},
+"QA": {
+"cl": [
+[
+"hot desert",
+1.0
+]
+],
+"kg": [
+[
+"BWh",
+1.0
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [],
+"sea": [
+"Persian Gulf"
+],
+"cargo": {
+"fish": 2,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Persian Gulf",
+"spice": "desert salt pans"
+},
+"land": [
+"SA"
+],
+"searoute": [
+"AE",
+"BH",
+"IR",
+"KW",
+"OM"
+],
+"neutral": false
+},
+"CG": {
+"cl": [
+[
+"savanna",
+0.64
+],
+[
+"monsoon",
+0.28
+],
+[
+"rainforest",
+0.08
+]
+],
+"kg": [
+[
+"Aw",
+0.603
+],
+[
+"Am",
+0.276
+],
+[
+"Af",
+0.083
+]
+],
+"lf": [
+[
+"basin",
+"Congo Basin"
+]
+],
+"riv": [
+"Congo",
+"Ubangi",
+"Sangha"
+],
+"lk": [],
+"pk": [
+[
+"Mont Nabemba",
+1020
+]
+],
+"sea": [
+"Atlantic Ocean"
+],
+"cargo": {
+"fish": 2,
+"timber": 2,
+"stone": 1,
+"grain": 1
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"timber": "rainforest climate",
+"stone": "hills up to 1,020 m (Mont Nabemba)",
+"grain": "savanna grassland"
+},
+"land": [
+"AO",
+"CD",
+"CF",
+"CM",
+"GA"
+],
+"searoute": [
+"GQ"
+],
+"neutral": false
+},
+"RO": {
+"cl": [
+[
+"warm and humid",
+0.37
+],
+[
+"mild and rainy",
+0.34
+],
+[
+"cold winter",
+0.23
+]
+],
+"kg": [
+[
+"Cfa",
+0.37
+],
+[
+"Cfb",
+0.338
+],
+[
+"Dfb",
+0.227
+]
+],
+"lf": [
+[
+"range",
+"Carpathian Mountains"
+],
+[
+"range",
+"Southern Carpathians"
+],
+[
+"steppe",
+"Pontic–Caspian Steppe"
+],
+[
+"plain",
+"Great Hungarian Plain"
+],
+[
+"delta",
+"Danube Delta"
+]
+],
+"riv": [
+"Danube"
+],
+"lk": [],
+"pk": [
+[
+"Moldoveanu Peak",
+2543
+]
+],
+"sea": [
+"Black Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 2,
+"iron": 3,
+"stone": 3,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the Black Sea",
+"timber": "cool, rainy forest climate",
+"iron": "the Carpathian Mountains, mountains",
+"stone": "the Carpathian Mountains, mountains",
+"grain": "the Pontic–Caspian Steppe, grassland"
+},
+"land": [
+"BG",
+"HU",
+"MD",
+"RS",
+"UA"
+],
+"searoute": [
+"RU",
+"TR"
+],
+"neutral": false
+},
+"RU": {
+"cl": [
+[
+"taiga",
+0.66
+],
+[
+"cold winter",
+0.24
+],
+[
+"tundra",
+0.07
+]
+],
+"kg": [
+[
+"Dfc",
+0.463
+],
+[
+"Dfb",
+0.195
+],
+[
+"Dwc",
+0.1
+]
+],
+"lf": [
+[
+"plateau",
+"Central Siberian Plateau"
+],
+[
+"lowland",
+"West Siberian Plain"
+],
+[
+"plain",
+"North European Plain"
+],
+[
+"steppe",
+"Pontic–Caspian Steppe"
+],
+[
+"range",
+"Yablonoi Mountains"
+]
+],
+"riv": [
+"Lena",
+"Ob",
+"Irtysh"
+],
+"lk": [
+"Lake Onega",
+"Lake Taymyr"
+],
+"pk": [
+[
+"Mount Elbrus",
+5642
+]
+],
+"sea": [
+"Arctic Ocean",
+"Pacific Ocean",
+"Black Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 3,
+"stone": 2,
+"grain": 1
+},
+"why": {
+"fish": "a coast on the Arctic Ocean",
+"timber": "taiga (northern forest) climate",
+"iron": "the Yablonoi Mountains, mountains",
+"stone": "the Yablonoi Mountains, mountains",
+"grain": "the North European Plain, plains"
+},
+"land": [
+"AZ",
+"BY",
+"CN",
+"EE",
+"FI",
+"GE",
+"KP",
+"KZ",
+"LT",
+"LV",
+"MN",
+"NO",
+"PL",
+"UA"
+],
+"searoute": [
+"BG",
+"DE",
+"DK",
+"IR",
+"JP",
+"RO",
+"SE",
+"TR",
+"US"
+],
+"neutral": false
+},
+"RW": {
+"cl": [
+[
+"savanna",
+0.69
+],
+[
+"mild and rainy",
+0.23
+],
+[
+"highland",
+0.08
+]
+],
+"kg": [
+[
+"Aw",
+0.687
+],
+[
+"Cfb",
+0.232
+],
+[
+"Cwb",
+0.081
+]
+],
+"lf": [
+[
+"valley",
+"Great Rift Valley"
+]
+],
+"riv": [
+"Kagera"
+],
+"lk": [
+"Lake Kivu"
+],
+"pk": [
+[
+"Mount Karisimbi",
+4519
+]
+],
+"sea": [],
+"cargo": {
+"iron": 2,
+"stone": 2,
+"grain": 1
+},
+"why": {
+"iron": "Mount Karisimbi (4,519 m), mountains",
+"stone": "mountains up to 4,519 m (Mount Karisimbi)",
+"grain": "savanna grassland"
+},
+"land": [
+"BI",
+"CD",
+"TZ",
+"UG"
+],
+"searoute": [],
+"neutral": false
+},
+"KN": {
+"cl": [
+[
+"monsoon",
+1.0
+]
+],
+"kg": [
+[
+"Am",
+1.0
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Misery",
+1156
+]
+],
+"sea": [
+"Caribbean Sea"
+],
+"cargo": {
+"fish": 3,
+"timber": 1,
+"stone": 1
+},
+"why": {
+"fish": "an island nation on the Caribbean Sea",
+"timber": "rainforest climate",
+"stone": "hills up to 1,156 m (Mount Misery)"
+},
+"land": [],
+"searoute": [
+"AG",
+"DM",
+"LC",
+"VC",
+"VE"
+],
+"neutral": false
+},
+"LC": {
+"cl": [
+[
+"tropical",
+1
+]
+],
+"kg": [
+[
+"A",
+1
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Gimie",
+950
+]
+],
+"sea": [
+"Caribbean Sea"
+],
+"cargo": {
+"fish": 3
+},
+"why": {
+"fish": "an island nation on the Caribbean Sea"
+},
+"land": [],
+"searoute": [
+"AG",
+"BB",
+"DM",
+"GD",
+"KN",
+"TT",
+"VC",
+"VE"
+],
+"neutral": false
+},
+"VC": {
+"cl": [
+[
+"tropical",
+1
+]
+],
+"kg": [
+[
+"A",
+1
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"La Soufrière",
+1234
+]
+],
+"sea": [
+"Caribbean Sea"
+],
+"cargo": {
+"fish": 3,
+"stone": 1
+},
+"why": {
+"fish": "an island nation on the Caribbean Sea",
+"stone": "hills up to 1,234 m (La Soufrière)"
+},
+"land": [],
+"searoute": [
+"AG",
+"BB",
+"DM",
+"GD",
+"KN",
+"LC",
+"TT",
+"VE"
+],
+"neutral": false
+},
+"WS": {
+"cl": [
+[
+"tropical",
+1
+]
+],
+"kg": [
+[
+"A",
+1
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Silisili",
+1858
+]
+],
+"sea": [
+"Pacific Ocean"
+],
+"cargo": {
+"fish": 3,
+"stone": 1
+},
+"why": {
+"fish": "an island nation on the Pacific Ocean",
+"stone": "mountains up to 1,858 m (Silisili)"
+},
+"land": [],
+"searoute": [
+"FJ",
+"KI",
+"TO"
+],
+"neutral": false
+},
+"SM": {
+"cl": [
+[
+"warm and humid",
+0.67
+],
+[
+"mild and rainy",
+0.33
+]
+],
+"kg": [
+[
+"Cfa",
+0.667
+],
+[
+"Cfb",
+0.333
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Monte Titano",
+739
+]
+],
+"sea": [],
+"cargo": {
+"stone": 1
+},
+"why": {
+"stone": "Mount Titano, the mountain San Marino is built on"
+},
+"land": [
+"IT"
+],
+"searoute": [],
+"neutral": false
+},
+"ST": {
+"cl": [
+[
+"savanna",
+1.0
+]
+],
+"kg": [
+[
+"As",
+1.0
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Pico de São Tomé",
+2024
+]
+],
+"sea": [
+"Atlantic Ocean",
+"Gulf of Guinea"
+],
+"cargo": {
+"fish": 3,
+"stone": 2
+},
+"why": {
+"fish": "an island nation on the Atlantic Ocean",
+"stone": "mountains up to 2,024 m (Pico de São Tomé)"
+},
+"land": [],
+"searoute": [
+"CM",
+"GA",
+"GQ",
+"NG"
+],
+"neutral": false
+},
+"SA": {
+"cl": [
+[
+"hot desert",
+0.99
+]
+],
+"kg": [
+[
+"BWh",
+0.992
+]
+],
+"lf": [
+[
+"desert",
+"Rub' al Khali"
+],
+[
+"range",
+"Hejaz Mountains"
+],
+[
+"range",
+"Asir Mountains"
+],
+[
+"desert",
+"Nafud Desert"
+],
+[
+"plain",
+"Tihāmah"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Jabal Sawda",
+3000
+]
+],
+"sea": [
+"Red Sea",
+"Persian Gulf"
+],
+"cargo": {
+"fish": 2,
+"iron": 2,
+"stone": 2,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Red Sea",
+"iron": "the Hejaz Mountains, mountains",
+"stone": "the Hejaz Mountains, mountains",
+"spice": "the Rub' al Khali, desert salt"
+},
+"land": [
+"AE",
+"IQ",
+"JO",
+"KW",
+"OM",
+"QA",
+"YE"
+],
+"searoute": [
+"BH",
+"DJ",
+"EG",
+"ER",
+"IR",
+"SD"
+],
+"neutral": false
+},
+"SN": {
+"cl": [
+[
+"dry grassland",
+0.53
+],
+[
+"savanna",
+0.24
+],
+[
+"hot desert",
+0.23
+]
+],
+"kg": [
+[
+"BSh",
+0.531
+],
+[
+"BWh",
+0.23
+],
+[
+"Aw",
+0.182
+]
+],
+"lf": [
+[
+"steppe",
+"Sahel"
+],
+[
+"desert",
+"Sahara"
+]
+],
+"riv": [
+"Senegal"
+],
+"lk": [],
+"pk": [],
+"sea": [
+"Atlantic Ocean"
+],
+"cargo": {
+"fish": 2,
+"grain": 2,
+"spice": 1
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"grain": "the Sahel, grassland",
+"spice": "the Sahara, desert salt"
+},
+"land": [
+"GM",
+"GN",
+"GW",
+"ML",
+"MR"
+],
+"searoute": [
+"BR",
+"CI",
+"CV",
+"LR",
+"SL"
+],
+"neutral": false
+},
+"RS": {
+"cl": [
+[
+"warm and humid",
+0.56
+],
+[
+"mild and rainy",
+0.4
+],
+[
+"cold winter",
+0.04
+]
+],
+"kg": [
+[
+"Cfa",
+0.563
+],
+[
+"Cfb",
+0.396
+],
+[
+"Dfb",
+0.04
+]
+],
+"lf": [
+[
+"range",
+"Dinaric Alps"
+],
+[
+"plain",
+"Great Hungarian Plain"
+]
+],
+"riv": [
+"Danube",
+"Tisza"
+],
+"lk": [],
+"pk": [
+[
+"Midžor",
+2168
+]
+],
+"sea": [],
+"cargo": {
+"timber": 1,
+"iron": 3,
+"stone": 2,
+"grain": 3
+},
+"why": {
+"timber": "warm, humid forest climate",
+"iron": "the Dinaric Alps, mountains",
+"stone": "the Dinaric Alps, mountains",
+"grain": "the Great Hungarian Plain, plains"
+},
+"land": [
+"BA",
+"BG",
+"HR",
+"HU",
+"ME",
+"MK",
+"RO"
+],
+"searoute": [],
+"neutral": false
+},
+"SC": {
+"cl": [
+[
+"tropical",
+1
+]
+],
+"kg": [
+[
+"A",
+1
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Morne Seychellois",
+905
+]
+],
+"sea": [
+"Indian Ocean"
+],
+"cargo": {
+"fish": 3
+},
+"why": {
+"fish": "an island nation on the Indian Ocean"
+},
+"land": [],
+"searoute": [
+"KM",
+"MG",
+"MU"
+],
+"neutral": false
+},
+"SL": {
+"cl": [
+[
+"savanna",
+0.64
+],
+[
+"monsoon",
+0.36
+]
+],
+"kg": [
+[
+"Aw",
+0.644
+],
+[
+"Am",
+0.356
+]
+],
+"lf": [
+[
+"range",
+"Loma Mountains"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Bintumani",
+1945
+]
+],
+"sea": [
+"Atlantic Ocean"
+],
+"cargo": {
+"fish": 2,
+"timber": 2,
+"iron": 2,
+"stone": 2,
+"grain": 1
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"timber": "rainforest climate",
+"iron": "the Loma Mountains, mountains",
+"stone": "the Loma Mountains, mountains",
+"grain": "savanna grassland"
+},
+"land": [
+"GN",
+"LR"
+],
+"searoute": [
+"CI",
+"GM",
+"GW",
+"SN"
+],
+"neutral": false
+},
+"SG": {
+"cl": [
+[
+"rainforest",
+1.0
+]
+],
+"kg": [
+[
+"Af",
+1.0
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Bukit Timah",
+176
+]
+],
+"sea": [
+"Singapore Strait",
+"Strait of Malacca",
+"South China Sea"
+],
+"cargo": {
+"fish": 3,
+"timber": 1
+},
+"why": {
+"fish": "an island nation on the Singapore Strait",
+"timber": "rainforest climate"
+},
+"land": [],
+"searoute": [
+"ID",
+"MY",
+"TH"
+],
+"neutral": false
+},
+"SK": {
+"cl": [
+[
+"mild and rainy",
+0.56
+],
+[
+"cold winter",
+0.38
+],
+[
+"taiga",
+0.06
+]
+],
+"kg": [
+[
+"Cfb",
+0.555
+],
+[
+"Dfb",
+0.383
+],
+[
+"Dfc",
+0.06
+]
+],
+"lf": [
+[
+"range",
+"Carpathian Mountains"
+],
+[
+"range",
+"Tatra Mountains"
+]
+],
+"riv": [
+"Danube"
+],
+"lk": [],
+"pk": [
+[
+"Gerlachovský štít",
+2655
+]
+],
+"sea": [],
+"cargo": {
+"timber": 2,
+"iron": 3,
+"stone": 3
+},
+"why": {
+"timber": "cool, rainy forest climate",
+"iron": "the Carpathian Mountains, mountains",
+"stone": "the Carpathian Mountains, mountains"
+},
+"land": [
+"AT",
+"CZ",
+"HU",
+"PL",
+"UA"
+],
+"searoute": [],
+"neutral": false
+},
+"SI": {
+"cl": [
+[
+"mild and rainy",
+0.89
+],
+[
+"cold winter",
+0.04
+],
+[
+"taiga",
+0.04
+]
+],
+"kg": [
+[
+"Cfb",
+0.887
+],
+[
+"Dfb",
+0.044
+],
+[
+"Dfc",
+0.037
+]
+],
+"lf": [
+[
+"range",
+"Dinaric Alps"
+],
+[
+"range",
+"Alps"
+]
+],
+"riv": [
+"Mur"
+],
+"lk": [],
+"pk": [
+[
+"Triglav",
+2864
+]
+],
+"sea": [
+"Adriatic Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 3,
+"stone": 3
+},
+"why": {
+"fish": "a coast on the Adriatic Sea",
+"timber": "most of Slovenia is forest",
+"iron": "the Alps, mountains",
+"stone": "the Alps, mountains"
+},
+"land": [
+"AT",
+"HR",
+"HU",
+"IT"
+],
+"searoute": [
+"BA",
+"ME"
+],
+"neutral": false
+},
+"SB": {
+"cl": [
+[
+"rainforest",
+1.0
+]
+],
+"kg": [
+[
+"Af",
+0.997
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Popomanaseu",
+2335
+]
+],
+"sea": [
+"Pacific Ocean",
+"Coral Sea",
+"Solomon Sea"
+],
+"cargo": {
+"fish": 3,
+"timber": 3,
+"stone": 2
+},
+"why": {
+"fish": "an island nation on the Pacific Ocean",
+"timber": "most of the Solomon Islands is rainforest",
+"stone": "mountains up to 2,335 m (Mount Popomanaseu)"
+},
+"land": [],
+"searoute": [
+"FM",
+"NR",
+"PG",
+"TV",
+"VU"
+],
+"neutral": false
+},
+"SO": {
+"cl": [
+[
+"hot desert",
+0.58
+],
+[
+"dry grassland",
+0.41
+],
+[
+"savanna",
+0.01
+]
+],
+"kg": [
+[
+"BWh",
+0.58
+],
+[
+"BSh",
+0.407
+],
+[
+"As",
+0.013
+]
+],
+"lf": [
+[
+"range",
+"Ogo Mountains"
+]
+],
+"riv": [
+"Jubba"
+],
+"lk": [],
+"pk": [],
+"sea": [
+"Indian Ocean",
+"Arabian Sea",
+"Gulf of Aden"
+],
+"cargo": {
+"fish": 2,
+"iron": 1,
+"stone": 1,
+"grain": 1,
+"spice": 2
+},
+"why": {
+"fish": "a coast on the Indian Ocean",
+"iron": "the Ogo Mountains, mountains",
+"stone": "the Ogo Mountains, mountains",
+"grain": "dry grassland (steppe)",
+"spice": "desert salt pans"
+},
+"land": [
+"DJ",
+"ET",
+"KE"
+],
+"searoute": [
+"TZ",
+"YE"
+],
+"neutral": false
+},
+"ZA": {
+"cl": [
+[
+"dry grassland",
+0.44
+],
+[
+"hot desert",
+0.18
+],
+[
+"highland",
+0.12
+]
+],
+"kg": [
+[
+"BSh",
+0.247
+],
+[
+"BSk",
+0.197
+],
+[
+"BWh",
+0.177
+]
+],
+"lf": [
+[
+"range",
+"Drakensberg Mountains"
+],
+[
+"desert",
+"Kalahari Desert"
+],
+[
+"plateau",
+"Karoo"
+],
+[
+"plateau",
+"Great Karoo"
+],
+[
+"range",
+"Witwatersrand"
+]
+],
+"riv": [
+"Orange",
+"Vaal"
+],
+"lk": [],
+"pk": [
+[
+"Mafadi",
+3451
+]
+],
+"sea": [
+"Indian Ocean",
+"Atlantic Ocean",
+"Mozambique Channel"
+],
+"cargo": {
+"fish": 2,
+"iron": 2,
+"stone": 3,
+"grain": 1
+},
+"why": {
+"fish": "a coast on the Indian Ocean",
+"iron": "the Drakensberg Mountains, mountains",
+"stone": "the Drakensberg Mountains, mountains",
+"grain": "dry grassland (steppe)"
+},
+"land": [
+"BW",
+"LS",
+"MZ",
+"NA",
+"SZ",
+"ZW"
+],
+"searoute": [],
+"neutral": false
+},
+"KR": {
+"cl": [
+[
+"cold winter",
+0.41
+],
+[
+"warm, dry winter",
+0.38
+],
+[
+"warm and humid",
+0.2
+]
+],
+"kg": [
+[
+"Cwa",
+0.381
+],
+[
+"Dwa",
+0.263
+],
+[
+"Cfa",
+0.205
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Hallasan",
+1950
+]
+],
+"sea": [
+"Sea of Japan",
+"Yellow Sea",
+"East China Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"stone": 1,
+"grain": 3
+},
+"why": {
+"fish": "a coast on the Sea of Japan",
+"timber": "most of South Korea is forested hills",
+"stone": "mountains up to 1,950 m (Hallasan)",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"KP"
+],
+"searoute": [
+"CN",
+"JP"
+],
+"neutral": false
+},
+"SS": {
+"cl": [
+[
+"savanna",
+0.65
+],
+[
+"dry grassland",
+0.35
+]
+],
+"kg": [
+[
+"Aw",
+0.647
+],
+[
+"BSh",
+0.35
+]
+],
+"lf": [
+[
+"basin",
+"Congo Basin"
+],
+[
+"steppe",
+"Sahel"
+],
+[
+"desert",
+"Sahara"
+]
+],
+"riv": [
+"White Nile",
+"Bahr el Zeraf"
+],
+"lk": [],
+"pk": [
+[
+"Kinyeti",
+3187
+]
+],
+"sea": [],
+"cargo": {
+"iron": 2,
+"stone": 2,
+"grain": 2
+},
+"why": {
+"iron": "Kinyeti (3,187 m), mountains",
+"stone": "mountains up to 3,187 m (Kinyeti)",
+"grain": "the Sahel, grassland"
+},
+"land": [
+"CD",
+"CF",
+"ET",
+"KE",
+"SD",
+"UG"
+],
+"searoute": [],
+"neutral": false
+},
+"ES": {
+"cl": [
+[
+"Mediterranean",
+0.67
+],
+[
+"dry grassland",
+0.15
+],
+[
+"mild and rainy",
+0.13
+]
+],
+"kg": [
+[
+"Csa",
+0.451
+],
+[
+"Csb",
+0.223
+],
+[
+"BSk",
+0.135
+]
+],
+"lf": [
+[
+"range",
+"Sierra Morena"
+],
+[
+"range",
+"Cantabrian Mountains"
+],
+[
+"range",
+"Sierra Nevada"
+],
+[
+"range",
+"Pyrenees"
+]
+],
+"riv": [
+"Ebro",
+"Tagus",
+"Douro"
+],
+"lk": [],
+"pk": [
+[
+"Teide",
+3718
+]
+],
+"sea": [
+"Atlantic Ocean",
+"Mediterranean Sea",
+"Bay of Biscay"
+],
+"cargo": {
+"fish": 2,
+"iron": 2,
+"stone": 2,
+"grain": 3
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"iron": "the Pyrenees, mountains",
+"stone": "the Pyrenees, mountains",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"AD",
+"FR",
+"PT"
+],
+"searoute": [
+"DZ",
+"IT",
+"MA",
+"MC",
+"MR"
+],
+"neutral": false
+},
+"LK": {
+"cl": [
+[
+"savanna",
+0.42
+],
+[
+"rainforest",
+0.29
+],
+[
+"monsoon",
+0.28
+]
+],
+"kg": [
+[
+"As",
+0.404
+],
+[
+"Af",
+0.293
+],
+[
+"Am",
+0.278
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Pidurutalagala",
+2524
+]
+],
+"sea": [
+"Indian Ocean",
+"Bay of Bengal",
+"Laccadive Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 1,
+"stone": 2,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Indian Ocean",
+"timber": "rainforest climate",
+"iron": "Pidurutalagala (2,524 m), mountains",
+"stone": "mountains up to 2,524 m (Pidurutalagala)",
+"spice": "true cinnamon comes from Sri Lanka"
+},
+"land": [],
+"searoute": [
+"IN",
+"MV"
+],
+"neutral": false
+},
+"SD": {
+"cl": [
+[
+"hot desert",
+0.77
+],
+[
+"dry grassland",
+0.23
+]
+],
+"kg": [
+[
+"BWh",
+0.765
+],
+[
+"BSh",
+0.226
+]
+],
+"lf": [
+[
+"desert",
+"Sahara"
+],
+[
+"steppe",
+"Sahel"
+],
+[
+"desert",
+"Libyan Desert"
+],
+[
+"desert",
+"Nubian Desert"
+],
+[
+"plateau",
+"Jabal Abyad Plateau"
+]
+],
+"riv": [
+"Nile",
+"White Nile",
+"Blue Nile"
+],
+"lk": [],
+"pk": [
+[
+"Marrah Mountains",
+3042
+]
+],
+"sea": [
+"Red Sea"
+],
+"cargo": {
+"fish": 2,
+"iron": 2,
+"stone": 2,
+"grain": 2,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Red Sea",
+"iron": "the Marrah Mountains, mountains",
+"stone": "the Marrah Mountains, mountains",
+"grain": "the Sahel, grassland",
+"spice": "the Sahara, desert salt"
+},
+"land": [
+"CF",
+"EG",
+"ER",
+"ET",
+"LY",
+"SS",
+"TD"
+],
+"searoute": [
+"SA"
+],
+"neutral": false
+},
+"SR": {
+"cl": [
+[
+"rainforest",
+0.53
+],
+[
+"monsoon",
+0.47
+]
+],
+"kg": [
+[
+"Af",
+0.528
+],
+[
+"Am",
+0.472
+]
+],
+"lf": [
+[
+"plateau",
+"Guiana Highlands"
+],
+[
+"range",
+"Wilhelmina Mountains"
+],
+[
+"range",
+"Tumuc-Humac Mountains"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Julianatop",
+1230
+]
+],
+"sea": [
+"Atlantic Ocean"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 2,
+"stone": 3
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"timber": "almost all of Suriname is rainforest",
+"iron": "the Wilhelmina Mountains, mountains",
+"stone": "the Wilhelmina Mountains, mountains"
+},
+"land": [
+"BR",
+"GY"
+],
+"searoute": [
+"VE"
+],
+"neutral": false
+},
+"SE": {
+"cl": [
+[
+"taiga",
+0.63
+],
+[
+"mild and rainy",
+0.28
+],
+[
+"cold winter",
+0.06
+]
+],
+"kg": [
+[
+"Dfc",
+0.627
+],
+[
+"Cfb",
+0.279
+],
+[
+"Dfb",
+0.06
+]
+],
+"lf": [
+[
+"range",
+"Scandinavian Mountains"
+]
+],
+"riv": [
+"Dalälven"
+],
+"lk": [
+"Lake Vänern",
+"Lake Vättern",
+"Lake Mälaren"
+],
+"pk": [
+[
+"Kebnekaise",
+2111
+]
+],
+"sea": [
+"Baltic Sea",
+"Gulf of Bothnia",
+"Norwegian Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 3,
+"iron": 1,
+"stone": 2
+},
+"why": {
+"fish": "a coast on the Baltic Sea",
+"timber": "about two-thirds of Sweden is forest",
+"iron": "the Scandinavian Mountains, mountains",
+"stone": "the Scandinavian Mountains, mountains"
+},
+"land": [
+"FI",
+"NO"
+],
+"searoute": [
+"DE",
+"DK",
+"EE",
+"LT",
+"LV",
+"PL",
+"RU"
+],
+"neutral": false
+},
+"CH": {
+"cl": [
+[
+"mild and rainy",
+0.61
+],
+[
+"tundra",
+0.26
+],
+[
+"taiga",
+0.12
+]
+],
+"kg": [
+[
+"Cfb",
+0.585
+],
+[
+"ET",
+0.261
+],
+[
+"Dfc",
+0.124
+]
+],
+"lf": [
+[
+"range",
+"Alps"
+],
+[
+"range",
+"Jura Mountains"
+]
+],
+"riv": [
+"Rhine",
+"Rhône"
+],
+"lk": [
+"Lake Geneva"
+],
+"pk": [
+[
+"Monte Rosa Massif",
+4634
+]
+],
+"sea": [],
+"cargo": {
+"timber": 1,
+"iron": 3,
+"stone": 3
+},
+"why": {
+"timber": "cool, rainy forest climate",
+"iron": "the Alps, mountains",
+"stone": "the Alps, mountains"
+},
+"land": [
+"AT",
+"DE",
+"FR",
+"IT",
+"LI"
+],
+"searoute": [],
+"neutral": false
+},
+"SY": {
+"cl": [
+[
+"hot desert",
+0.37
+],
+[
+"dry grassland",
+0.34
+],
+[
+"Mediterranean",
+0.2
+]
+],
+"kg": [
+[
+"BWh",
+0.366
+],
+[
+"BSh",
+0.221
+],
+[
+"Csa",
+0.184
+]
+],
+"lf": [
+[
+"desert",
+"Syrian Desert"
+]
+],
+"riv": [
+"Euphrates"
+],
+"lk": [],
+"pk": [
+[
+"Mount Hermon",
+2814
+]
+],
+"sea": [
+"Mediterranean Sea"
+],
+"cargo": {
+"fish": 2,
+"iron": 1,
+"stone": 2,
+"grain": 2,
+"spice": 2
+},
+"why": {
+"fish": "a coast on the Mediterranean Sea",
+"iron": "Mount Hermon (2,814 m), mountains",
+"stone": "mountains up to 2,814 m (Mount Hermon)",
+"grain": "dry grassland (steppe)",
+"spice": "the Syrian Desert, desert salt"
+},
+"land": [
+"IL",
+"IQ",
+"JO",
+"LB",
+"TR"
+],
+"searoute": [
+"CY",
+"EG"
+],
+"neutral": false
+},
+"TW": {
+"cl": [
+[
+"warm and humid",
+0.3
+],
+[
+"mild and rainy",
+0.26
+],
+[
+"warm, dry winter",
+0.24
+]
+],
+"kg": [
+[
+"Cfa",
+0.304
+],
+[
+"Cfb",
+0.245
+],
+[
+"Cwa",
+0.241
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Yushan Main Peak",
+3952
+]
+],
+"sea": [
+"Philippine Sea",
+"South China Sea",
+"Luzon Strait"
+],
+"cargo": {
+"fish": 3,
+"timber": 1,
+"iron": 2,
+"stone": 2,
+"grain": 2
+},
+"why": {
+"fish": "an island nation on the Philippine Sea",
+"timber": "warm, humid forest climate",
+"iron": "Yushan Main Peak (3,952 m), mountains",
+"stone": "mountains up to 3,952 m (Yushan Main Peak)",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [],
+"searoute": [],
+"neutral": true
+},
+"TJ": {
+"cl": [
+[
+"tundra",
+0.32
+],
+[
+"taiga",
+0.17
+],
+[
+"dry grassland",
+0.16
+]
+],
+"kg": [
+[
+"ET",
+0.32
+],
+[
+"BSk",
+0.161
+],
+[
+"Dsc",
+0.155
+]
+],
+"lf": [
+[
+"range",
+"Pamir Mountains"
+]
+],
+"riv": [
+"Panj",
+"Pamir"
+],
+"lk": [],
+"pk": [
+[
+"Ismoil Somoni Peak",
+7495
+]
+],
+"sea": [],
+"cargo": {
+"timber": 1,
+"iron": 3,
+"stone": 3,
+"grain": 1
+},
+"why": {
+"timber": "taiga (northern forest) climate",
+"iron": "the Pamir Mountains, mountains",
+"stone": "the Pamir Mountains, mountains",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"AF",
+"CN",
+"KG",
+"UZ"
+],
+"searoute": [],
+"neutral": false
+},
+"TZ": {
+"cl": [
+[
+"savanna",
+0.75
+],
+[
+"dry grassland",
+0.11
+],
+[
+"highland",
+0.07
+]
+],
+"kg": [
+[
+"Aw",
+0.75
+],
+[
+"BSh",
+0.107
+],
+[
+"Cwb",
+0.069
+]
+],
+"lf": [
+[
+"steppe",
+"Iwembere Steppe"
+],
+[
+"steppe",
+"Maasai Steppe"
+],
+[
+"valley",
+"Great Rift Valley"
+],
+[
+"steppe",
+"Serengeti"
+]
+],
+"riv": [
+"Kagera",
+"Ruvuma"
+],
+"lk": [
+"Lake Rukwa",
+"Lake Manyara"
+],
+"pk": [
+[
+"Mount Kilimanjaro",
+5895
+]
+],
+"sea": [
+"Indian Ocean",
+"Mozambique Channel"
+],
+"cargo": {
+"fish": 2,
+"iron": 3,
+"stone": 2,
+"grain": 3,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Indian Ocean",
+"iron": "Mount Kilimanjaro (5,895 m), mountains",
+"stone": "mountains up to 5,895 m (Mount Kilimanjaro)",
+"grain": "the Iwembere Steppe, grassland",
+"spice": "Zanzibar's clove farms"
+},
+"land": [
+"BI",
+"CD",
+"KE",
+"MW",
+"MZ",
+"RW",
+"UG",
+"ZM"
+],
+"searoute": [
+"KM",
+"SO"
+],
+"neutral": false
+},
+"TH": {
+"cl": [
+[
+"savanna",
+0.81
+],
+[
+"monsoon",
+0.16
+],
+[
+"warm, dry winter",
+0.02
+]
+],
+"kg": [
+[
+"Aw",
+0.812
+],
+[
+"Am",
+0.159
+],
+[
+"Cwa",
+0.017
+]
+],
+"lf": [
+[
+"plateau",
+"Khorat Plateau"
+],
+[
+"range",
+"Dângrêk Mountains"
+]
+],
+"riv": [
+"Mekong"
+],
+"lk": [],
+"pk": [
+[
+"Doi Inthanon",
+2580
+]
+],
+"sea": [
+"Andaman Sea",
+"Gulf of Thailand",
+"Strait of Malacca"
+],
+"cargo": {
+"fish": 2,
+"timber": 1,
+"iron": 1,
+"stone": 2,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the Andaman Sea",
+"timber": "rainforest climate",
+"iron": "the Dângrêk Mountains, mountains",
+"stone": "the Dângrêk Mountains, mountains",
+"grain": "savanna grassland"
+},
+"land": [
+"KH",
+"LA",
+"MM",
+"MY"
+],
+"searoute": [
+"CN",
+"ID",
+"SG",
+"VN"
+],
+"neutral": false
+},
+"TL": {
+"cl": [
+[
+"savanna",
+0.98
+],
+[
+"highland",
+0.02
+]
+],
+"kg": [
+[
+"Aw",
+0.978
+],
+[
+"Cwb",
+0.017
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Tatamailau",
+2986
+]
+],
+"sea": [
+"Banda Sea",
+"Timor Sea"
+],
+"cargo": {
+"fish": 2,
+"iron": 1,
+"stone": 2,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the Banda Sea",
+"iron": "Tatamailau (2,986 m), mountains",
+"stone": "mountains up to 2,986 m (Tatamailau)",
+"grain": "savanna grassland"
+},
+"land": [
+"ID"
+],
+"searoute": [
+"AU"
+],
+"neutral": false
+},
+"TG": {
+"cl": [
+[
+"savanna",
+1.0
+]
+],
+"kg": [
+[
+"Aw",
+1.0
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Agou",
+968
+]
+],
+"sea": [
+"Gulf of Guinea"
+],
+"cargo": {
+"fish": 2,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the Gulf of Guinea",
+"grain": "savanna grassland"
+},
+"land": [
+"BF",
+"BJ",
+"GH"
+],
+"searoute": [
+"CI",
+"NG"
+],
+"neutral": false
+},
+"TO": {
+"cl": [
+[
+"tropical",
+1
+]
+],
+"kg": [
+[
+"A",
+1
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Kao",
+1109
+]
+],
+"sea": [
+"Pacific Ocean"
+],
+"cargo": {
+"fish": 3,
+"stone": 1
+},
+"why": {
+"fish": "an island nation on the Pacific Ocean",
+"stone": "hills up to 1,109 m (Kao)"
+},
+"land": [],
+"searoute": [
+"FJ",
+"NZ",
+"WS"
+],
+"neutral": false
+},
+"TT": {
+"cl": [
+[
+"monsoon",
+1.0
+]
+],
+"kg": [
+[
+"Am",
+1.0
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"El Cerro del Aripo",
+940
+]
+],
+"sea": [
+"Caribbean Sea",
+"Atlantic Ocean"
+],
+"cargo": {
+"fish": 3,
+"timber": 3
+},
+"why": {
+"fish": "an island nation on the Caribbean Sea",
+"timber": "rainforest climate"
+},
+"land": [],
+"searoute": [
+"BB",
+"DM",
+"GD",
+"GY",
+"LC",
+"VC",
+"VE"
+],
+"neutral": false
+},
+"TN": {
+"cl": [
+[
+"hot desert",
+0.64
+],
+[
+"dry grassland",
+0.21
+],
+[
+"Mediterranean",
+0.15
+]
+],
+"kg": [
+[
+"BWh",
+0.644
+],
+[
+"Csa",
+0.148
+],
+[
+"BSh",
+0.109
+]
+],
+"lf": [
+[
+"desert",
+"Sahara"
+],
+[
+"range",
+"Atlas Mountains"
+],
+[
+"desert",
+"Grand Erg Oriental"
+],
+[
+"range",
+"Nafusa Mountains"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Jebel ech Chambi",
+1544
+]
+],
+"sea": [
+"Mediterranean Sea"
+],
+"cargo": {
+"fish": 2,
+"iron": 3,
+"stone": 3,
+"grain": 1,
+"spice": 2
+},
+"why": {
+"fish": "a coast on the Mediterranean Sea",
+"iron": "the Atlas Mountains, mountains",
+"stone": "the Atlas Mountains, mountains",
+"grain": "a farming climate (warm summers, enough rain)",
+"spice": "the Sahara, desert salt"
+},
+"land": [
+"DZ",
+"LY"
+],
+"searoute": [
+"FR",
+"IT",
+"MT"
+],
+"neutral": false
+},
+"TR": {
+"cl": [
+[
+"Mediterranean",
+0.59
+],
+[
+"cold winter",
+0.25
+],
+[
+"dry grassland",
+0.06
+]
+],
+"kg": [
+[
+"Csa",
+0.417
+],
+[
+"Csb",
+0.17
+],
+[
+"Dsb",
+0.162
+]
+],
+"lf": [
+[
+"range",
+"Pontic Mountains"
+],
+[
+"range",
+"Taurus Mountains"
+]
+],
+"riv": [
+"Euphrates",
+"Tigris"
+],
+"lk": [
+"Lake Van",
+"Lake Tuz"
+],
+"pk": [
+[
+"Mount Ararat",
+5137
+]
+],
+"sea": [
+"Black Sea",
+"Mediterranean Sea",
+"Aegean Sea"
+],
+"cargo": {
+"fish": 2,
+"iron": 3,
+"stone": 2,
+"grain": 3
+},
+"why": {
+"fish": "a coast on the Black Sea",
+"iron": "the Pontic Mountains, mountains",
+"stone": "the Pontic Mountains, mountains",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"AM",
+"AZ",
+"BG",
+"GE",
+"GR",
+"IQ",
+"IR",
+"SY"
+],
+"searoute": [
+"CY",
+"IL",
+"JO",
+"LB",
+"RO",
+"RU",
+"UA"
+],
+"neutral": false
+},
+"TM": {
+"cl": [
+[
+"cold desert",
+0.77
+],
+[
+"dry grassland",
+0.18
+],
+[
+"hot desert",
+0.04
+]
+],
+"kg": [
+[
+"BWk",
+0.77
+],
+[
+"BSk",
+0.15
+],
+[
+"BWh",
+0.044
+]
+],
+"lf": [
+[
+"lowland",
+"Turan Lowland"
+],
+[
+"desert",
+"Karakum Desert"
+],
+[
+"range",
+"Kopet Dag"
+]
+],
+"riv": [
+"Amu Darya"
+],
+"lk": [
+"Lake Sarygamysh"
+],
+"pk": [
+[
+"Aýrybaba",
+3137
+]
+],
+"sea": [],
+"cargo": {
+"iron": 2,
+"stone": 2,
+"spice": 3
+},
+"why": {
+"iron": "the Kopet Dag, mountains",
+"stone": "the Kopet Dag, mountains",
+"spice": "the Karakum Desert, desert salt"
+},
+"land": [
+"AF",
+"IR",
+"KZ",
+"UZ"
+],
+"searoute": [],
+"neutral": false
+},
+"TV": {
+"cl": [
+[
+"tropical",
+1
+]
+],
+"kg": [
+[
+"A",
+1
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [],
+"sea": [
+"Pacific Ocean"
+],
+"cargo": {
+"fish": 3
+},
+"why": {
+"fish": "an island nation on the Pacific Ocean"
+},
+"land": [],
+"searoute": [
+"FJ",
+"KI",
+"SB"
+],
+"neutral": false
+},
+"UG": {
+"cl": [
+[
+"savanna",
+0.79
+],
+[
+"monsoon",
+0.09
+],
+[
+"rainforest",
+0.07
+]
+],
+"kg": [
+[
+"Aw",
+0.736
+],
+[
+"Am",
+0.094
+],
+[
+"Af",
+0.074
+]
+],
+"lf": [
+[
+"valley",
+"Great Rift Valley"
+],
+[
+"range",
+"Rwenzori Mountains"
+]
+],
+"riv": [
+"White Nile"
+],
+"lk": [
+"Lake Kyoga",
+"Lake Edward"
+],
+"pk": [
+[
+"Mount Stanley",
+4979
+]
+],
+"sea": [],
+"cargo": {
+"timber": 1,
+"iron": 2,
+"stone": 2,
+"grain": 2
+},
+"why": {
+"timber": "rainforest climate",
+"iron": "the Rwenzori Mountains, mountains",
+"stone": "the Rwenzori Mountains, mountains",
+"grain": "savanna grassland"
+},
+"land": [
+"CD",
+"KE",
+"RW",
+"SS",
+"TZ"
+],
+"searoute": [],
+"neutral": false
+},
+"UA": {
+"cl": [
+[
+"cold winter",
+0.75
+],
+[
+"warm and humid",
+0.13
+],
+[
+"mild and rainy",
+0.11
+]
+],
+"kg": [
+[
+"Dfb",
+0.595
+],
+[
+"Dfa",
+0.158
+],
+[
+"Cfa",
+0.128
+]
+],
+"lf": [
+[
+"steppe",
+"Pontic–Caspian Steppe"
+],
+[
+"plateau",
+"Dnieper Upland"
+],
+[
+"plateau",
+"Azov Upland"
+]
+],
+"riv": [
+"Dnieper",
+"Dniester"
+],
+"lk": [
+"Lake Syvash"
+],
+"pk": [
+[
+"Hoverla",
+2058
+]
+],
+"sea": [
+"Black Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 2,
+"stone": 2,
+"grain": 3
+},
+"why": {
+"fish": "a coast on the Black Sea",
+"timber": "cool, rainy forest climate",
+"stone": "the Dnieper Upland, rocky uplands",
+"grain": "the Pontic–Caspian Steppe, grassland"
+},
+"land": [
+"BY",
+"HU",
+"MD",
+"PL",
+"RO",
+"RU",
+"SK"
+],
+"searoute": [
+"BG",
+"GE",
+"TR"
+],
+"neutral": false
+},
+"AE": {
+"cl": [
+[
+"hot desert",
+1.0
+]
+],
+"kg": [
+[
+"BWh",
+1.0
+]
+],
+"lf": [
+[
+"desert",
+"Rub' al Khali"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Jabal Yibir",
+1527
+]
+],
+"sea": [
+"Persian Gulf",
+"Gulf of Oman"
+],
+"cargo": {
+"fish": 2,
+"stone": 1,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Persian Gulf",
+"stone": "mountains up to 1,527 m (Jabal Yibir)",
+"spice": "the Rub' al Khali, desert salt"
+},
+"land": [
+"OM",
+"SA"
+],
+"searoute": [
+"BH",
+"IR",
+"QA"
+],
+"neutral": false
+},
+"GB": {
+"cl": [
+[
+"mild and rainy",
+1.0
+]
+],
+"kg": [
+[
+"Cfb",
+0.94
+],
+[
+"Cfc",
+0.06
+]
+],
+"lf": [
+[
+"range",
+"Cambrian Mountains"
+]
+],
+"riv": [
+"Thames"
+],
+"lk": [
+"Lough Neagh"
+],
+"pk": [
+[
+"Ben Nevis",
+1343
+]
+],
+"sea": [
+"Atlantic Ocean",
+"Norwegian Sea",
+"North Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 1,
+"iron": 1,
+"stone": 1
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"timber": "cool, rainy forest climate",
+"iron": "the Cambrian Mountains, mountains",
+"stone": "the Cambrian Mountains, mountains"
+},
+"land": [
+"IE"
+],
+"searoute": [
+"BE",
+"DE",
+"FR",
+"IS",
+"NL",
+"NO"
+],
+"neutral": false
+},
+"US": {
+"cl": [
+[
+"warm and humid",
+0.28
+],
+[
+"cold winter",
+0.23
+],
+[
+"dry grassland",
+0.19
+]
+],
+"kg": [
+[
+"Cfa",
+0.282
+],
+[
+"BSk",
+0.178
+],
+[
+"Dfb",
+0.144
+]
+],
+"lf": [
+[
+"plain",
+"Central Lowlands"
+],
+[
+"plain",
+"Great Plains"
+],
+[
+"range",
+"Rocky Mountains"
+],
+[
+"range",
+"Appalachian Mountains"
+],
+[
+"plain",
+"Atlantic coastal plain"
+]
+],
+"riv": [
+"Mississippi",
+"Missouri",
+"Columbia"
+],
+"lk": [
+"Great Salt",
+"Lake Iliamna"
+],
+"pk": [
+[
+"Denali",
+6194
+]
+],
+"sea": [
+"Arctic Ocean",
+"Atlantic Ocean",
+"Pacific Ocean"
+],
+"cargo": {
+"fish": 2,
+"timber": 1,
+"iron": 3,
+"stone": 3,
+"grain": 3,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Arctic Ocean",
+"timber": "taiga (northern forest) climate",
+"iron": "the Rocky Mountains, mountains",
+"stone": "the Rocky Mountains, mountains",
+"grain": "the Central Lowlands, plains",
+"spice": "the Great Salt Lake Desert, a salt flat"
+},
+"land": [
+"CA",
+"MX"
+],
+"searoute": [
+"BS",
+"CU",
+"RU"
+],
+"neutral": false
+},
+"UY": {
+"cl": [
+[
+"warm and humid",
+0.99
+]
+],
+"kg": [
+[
+"Cfa",
+0.992
+]
+],
+"lf": [
+[
+"range",
+"Cuchilla Grande"
+]
+],
+"riv": [],
+"lk": [
+"Lagoa Mirim"
+],
+"pk": [
+[
+"Cerro Catedral",
+514
+]
+],
+"sea": [
+"Atlantic Ocean",
+"Río de la Plata"
+],
+"cargo": {
+"fish": 2,
+"timber": 1,
+"stone": 2,
+"grain": 3
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"timber": "warm, humid forest climate",
+"stone": "the Cuchilla Grande, hills",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"AR",
+"BR"
+],
+"searoute": [],
+"neutral": false
+},
+"UZ": {
+"cl": [
+[
+"cold desert",
+0.68
+],
+[
+"dry grassland",
+0.17
+],
+[
+"Mediterranean",
+0.1
+]
+],
+"kg": [
+[
+"BWk",
+0.676
+],
+[
+"BSk",
+0.169
+],
+[
+"Csa",
+0.105
+]
+],
+"lf": [
+[
+"lowland",
+"Turan Lowland"
+],
+[
+"desert",
+"Kyzylkum Desert"
+],
+[
+"desert",
+"Karakum Desert"
+],
+[
+"plateau",
+"Ustyurt Plateau"
+],
+[
+"valley",
+"Fergana Valley"
+]
+],
+"riv": [
+"Amu Darya",
+"Naryn"
+],
+"lk": [
+"Lake Sarygamysh"
+],
+"pk": [
+[
+"Gora Manas",
+4482
+]
+],
+"sea": [],
+"cargo": {
+"iron": 2,
+"stone": 2,
+"grain": 1,
+"spice": 2
+},
+"why": {
+"iron": "Gora Manas (4,482 m), mountains",
+"stone": "the Ustyurt Plateau, rocky uplands",
+"grain": "dry grassland (steppe)",
+"spice": "the Kyzylkum Desert, desert salt"
+},
+"land": [
+"AF",
+"KG",
+"KZ",
+"TJ",
+"TM"
+],
+"searoute": [],
+"neutral": false
+},
+"VU": {
+"cl": [
+[
+"rainforest",
+0.99
+]
+],
+"kg": [
+[
+"Af",
+0.991
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Tabwemasana",
+1877
+]
+],
+"sea": [
+"Pacific Ocean",
+"Coral Sea"
+],
+"cargo": {
+"fish": 3,
+"timber": 3,
+"stone": 1
+},
+"why": {
+"fish": "an island nation on the Pacific Ocean",
+"timber": "rainforest climate",
+"stone": "mountains up to 1,877 m (Mount Tabwemasana)"
+},
+"land": [],
+"searoute": [
+"FJ",
+"SB"
+],
+"neutral": false
+},
+"VA": {
+"cl": [
+[
+"Mediterranean",
+0.96
+],
+[
+"mild and rainy",
+0.03
+],
+[
+"warm and humid",
+0.02
+]
+],
+"kg": [
+[
+"Csa",
+0.925
+],
+[
+"Csb",
+0.032
+],
+[
+"Cfb",
+0.027
+]
+],
+"lf": [],
+"riv": [],
+"lk": [],
+"pk": [],
+"sea": [],
+"cargo": {
+"stone": 1
+},
+"why": {
+"stone": "Vatican Hill, one of the hills of Rome"
+},
+"land": [
+"IT"
+],
+"searoute": [],
+"neutral": false
+},
+"VE": {
+"cl": [
+[
+"savanna",
+0.52
+],
+[
+"rainforest",
+0.24
+],
+[
+"monsoon",
+0.2
+]
+],
+"kg": [
+[
+"Aw",
+0.517
+],
+[
+"Af",
+0.239
+],
+[
+"Am",
+0.199
+]
+],
+"lf": [
+[
+"plateau",
+"Guiana Highlands"
+],
+[
+"plain",
+"Llanos"
+],
+[
+"range",
+"Andes"
+],
+[
+"range",
+"Cordillera Oriental"
+],
+[
+"range",
+"Cordillera de Mérida"
+]
+],
+"riv": [
+"Orinoco",
+"Meta"
+],
+"lk": [],
+"pk": [
+[
+"Pico Bolívar",
+4980
+]
+],
+"sea": [
+"Atlantic Ocean",
+"Caribbean Sea"
+],
+"cargo": {
+"fish": 2,
+"timber": 2,
+"iron": 3,
+"stone": 3,
+"grain": 2
+},
+"why": {
+"fish": "a coast on the Atlantic Ocean",
+"timber": "rainforest climate",
+"iron": "the Andes, mountains",
+"stone": "the Andes, mountains",
+"grain": "the Llanos, plains"
+},
+"land": [
+"BR",
+"CO",
+"GY"
+],
+"searoute": [
+"AG",
+"BB",
+"DM",
+"GD",
+"KN",
+"LC",
+"PA",
+"SR",
+"TT",
+"VC"
+],
+"neutral": false
+},
+"VN": {
+"cl": [
+[
+"savanna",
+0.41
+],
+[
+"warm, dry winter",
+0.33
+],
+[
+"monsoon",
+0.23
+]
+],
+"kg": [
+[
+"Aw",
+0.414
+],
+[
+"Cwa",
+0.327
+],
+[
+"Am",
+0.235
+]
+],
+"lf": [
+[
+"range",
+"Annamite Range"
+],
+[
+"range",
+"Central Highlands"
+],
+[
+"delta",
+"Mekong Delta"
+]
+],
+"riv": [
+"Mekong"
+],
+"lk": [],
+"pk": [
+[
+"Fansipan",
+3142
+]
+],
+"sea": [
+"South China Sea",
+"Gulf of Thailand",
+"Gulf of Tonkin"
+],
+"cargo": {
+"fish": 2,
+"timber": 1,
+"iron": 3,
+"stone": 3,
+"grain": 2,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the South China Sea",
+"timber": "rainforest climate",
+"iron": "the Annamite Range, mountains",
+"stone": "the Annamite Range, mountains",
+"grain": "savanna grassland",
+"spice": "the world's biggest black pepper grower"
+},
+"land": [
+"CN",
+"KH",
+"LA"
+],
+"searoute": [
+"MM",
+"MY",
+"TH"
+],
+"neutral": false
+},
+"YE": {
+"cl": [
+[
+"hot desert",
+0.87
+],
+[
+"cold desert",
+0.07
+],
+[
+"dry grassland",
+0.06
+]
+],
+"kg": [
+[
+"BWh",
+0.869
+],
+[
+"BWk",
+0.068
+],
+[
+"BSh",
+0.042
+]
+],
+"lf": [
+[
+"desert",
+"Rub' al Khali"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Jabal an Nabi Shu'ayb",
+3666
+]
+],
+"sea": [
+"Arabian Sea",
+"Red Sea",
+"Gulf of Aden"
+],
+"cargo": {
+"fish": 2,
+"iron": 2,
+"stone": 2,
+"spice": 3
+},
+"why": {
+"fish": "a coast on the Arabian Sea",
+"iron": "Jabal an Nabi Shu'ayb (3,666 m), mountains",
+"stone": "mountains up to 3,666 m (Jabal an Nabi Shu'ayb)",
+"spice": "the Rub' al Khali, desert salt"
+},
+"land": [
+"OM",
+"SA"
+],
+"searoute": [
+"DJ",
+"ER",
+"SO"
+],
+"neutral": false
+},
+"ZM": {
+"cl": [
+[
+"warm, dry winter",
+0.57
+],
+[
+"savanna",
+0.31
+],
+[
+"dry grassland",
+0.12
+]
+],
+"kg": [
+[
+"Cwa",
+0.57
+],
+[
+"Aw",
+0.306
+],
+[
+"BSh",
+0.12
+]
+],
+"lf": [
+[
+"plateau",
+"Katanga Plateau"
+],
+[
+"range",
+"Muchinga Mountains"
+]
+],
+"riv": [
+"Zambezi",
+"Kafue"
+],
+"lk": [
+"Lake Mweru",
+"Lake Bangweulu"
+],
+"pk": [
+[
+"Mount Sunzu",
+2067
+]
+],
+"sea": [],
+"cargo": {
+"iron": 2,
+"stone": 3,
+"grain": 2
+},
+"why": {
+"iron": "the Muchinga Mountains, mountains",
+"stone": "the Muchinga Mountains, mountains",
+"grain": "a farming climate (warm summers, enough rain)"
+},
+"land": [
+"AO",
+"BW",
+"CD",
+"MW",
+"MZ",
+"NA",
+"TZ",
+"ZW"
+],
+"searoute": [],
+"neutral": false
+},
+"ZW": {
+"cl": [
+[
+"dry grassland",
+0.68
+],
+[
+"warm, dry winter",
+0.25
+],
+[
+"highland",
+0.05
+]
+],
+"kg": [
+[
+"BSh",
+0.678
+],
+[
+"Cwa",
+0.246
+],
+[
+"Cwb",
+0.054
+]
+],
+"lf": [
+[
+"range",
+"Mount Nyangani"
+]
+],
+"riv": [],
+"lk": [],
+"pk": [
+[
+"Mount Nyangani",
+2592
+]
+],
+"sea": [],
+"cargo": {
+"iron": 1,
+"stone": 2,
+"grain": 2
+},
+"why": {
+"iron": "the Mount Nyangani, mountains",
+"stone": "the Mount Nyangani, mountains",
+"grain": "dry grassland (steppe)"
+},
+"land": [
+"BW",
+"MZ",
+"ZA",
+"ZM"
+],
+"searoute": [],
+"neutral": false
+}
+},
+"seas": {
+"africa": {
+"n": "the African Sea",
+"ids": [
+"DZ",
+"AO",
+"BJ",
+"BW",
+"BF",
+"BI",
+"CM",
+"CV",
+"CF",
+"TD",
+"KM",
+"DJ",
+"CD",
+"EG",
+"GQ",
+"ER",
+"SZ",
+"ET",
+"GA",
+"GM",
+"GH",
+"GN",
+"GW",
+"CI",
+"KE",
+"LS",
+"LR",
+"LY",
+"MG",
+"MW",
+"ML",
+"MR",
+"MU",
+"MA",
+"MZ",
+"NA",
+"NE",
+"NG",
+"CG",
+"RW",
+"ST",
+"SN",
+"SC",
+"SL",
+"SO",
+"ZA",
+"SS",
+"SD",
+"TZ",
+"TG",
+"TN",
+"UG",
+"ZM",
+"ZW"
+]
+},
+"europe": {
+"n": "the European Sea",
+"ids": [
+"AL",
+"AD",
+"AT",
+"BY",
+"BE",
+"BA",
+"BG",
+"HR",
+"CY",
+"CZ",
+"DK",
+"EE",
+"FI",
+"FR",
+"DE",
+"GR",
+"HU",
+"IS",
+"IE",
+"IT",
+"XK",
+"LV",
+"LI",
+"LT",
+"LU",
+"MT",
+"MD",
+"MC",
+"ME",
+"NL",
+"MK",
+"NO",
+"PL",
+"PT",
+"RO",
+"RU",
+"SM",
+"RS",
+"SK",
+"SI",
+"ES",
+"SE",
+"CH",
+"UA",
+"GB",
+"VA"
+]
+},
+"asia": {
+"n": "the Asian Sea",
+"ids": [
+"AF",
+"AM",
+"AZ",
+"BH",
+"BD",
+"BT",
+"BN",
+"KH",
+"CN",
+"GE",
+"IN",
+"ID",
+"IR",
+"IQ",
+"IL",
+"JP",
+"JO",
+"KZ",
+"KW",
+"KG",
+"LA",
+"LB",
+"MY",
+"MV",
+"MN",
+"MM",
+"NP",
+"KP",
+"OM",
+"PK",
+"PS",
+"PH",
+"QA",
+"SA",
+"SG",
+"KR",
+"LK",
+"SY",
+"TW",
+"TJ",
+"TH",
+"TL",
+"TR",
+"TM",
+"AE",
+"UZ",
+"VN",
+"YE"
+]
+},
+"americas": {
+"n": "the Americas",
+"ids": [
+"AG",
+"AR",
+"BS",
+"BB",
+"BZ",
+"BO",
+"BR",
+"CA",
+"CL",
+"CO",
+"CR",
+"CU",
+"DM",
+"DO",
+"EC",
+"SV",
+"GD",
+"GT",
+"GY",
+"HT",
+"HN",
+"JM",
+"MX",
+"NI",
+"PA",
+"PY",
+"PE",
+"KN",
+"LC",
+"VC",
+"SR",
+"TT",
+"US",
+"UY",
+"VE"
+]
+},
+"south": {
+"n": "the South Seas",
+"ids": [
+"AU",
+"BN",
+"KH",
+"FJ",
+"ID",
+"KI",
+"LA",
+"MY",
+"MH",
+"FM",
+"MM",
+"NR",
+"NZ",
+"PW",
+"PG",
+"PH",
+"WS",
+"SG",
+"SB",
+"TH",
+"TL",
+"TO",
+"TV",
+"VU",
+"VN"
+]
+},
+"world": {
+"n": "the Seven Seas",
+"ids": [
+"AF",
+"AL",
+"DZ",
+"AD",
+"AO",
+"AG",
+"AR",
+"AM",
+"AU",
+"AT",
+"AZ",
+"BS",
+"BH",
+"BD",
+"BB",
+"BY",
+"BE",
+"BZ",
+"BJ",
+"BT",
+"BO",
+"BA",
+"BW",
+"BR",
+"BN",
+"BG",
+"BF",
+"BI",
+"KH",
+"CM",
+"CA",
+"CV",
+"CF",
+"TD",
+"CL",
+"CN",
+"CO",
+"KM",
+"CR",
+"HR",
+"CU",
+"CY",
+"CZ",
+"DK",
+"DJ",
+"DM",
+"DO",
+"CD",
+"EC",
+"EG",
+"SV",
+"GQ",
+"ER",
+"EE",
+"SZ",
+"ET",
+"FJ",
+"FI",
+"FR",
+"GA",
+"GM",
+"GE",
+"DE",
+"GH",
+"GR",
+"GD",
+"GT",
+"GN",
+"GW",
+"GY",
+"HT",
+"HN",
+"HU",
+"IS",
+"IN",
+"ID",
+"IR",
+"IQ",
+"IE",
+"IL",
+"IT",
+"CI",
+"JM",
+"JP",
+"JO",
+"KZ",
+"KE",
+"KI",
+"XK",
+"KW",
+"KG",
+"LA",
+"LV",
+"LB",
+"LS",
+"LR",
+"LY",
+"LI",
+"LT",
+"LU",
+"MG",
+"MW",
+"MY",
+"MV",
+"ML",
+"MT",
+"MH",
+"MR",
+"MU",
+"MX",
+"FM",
+"MD",
+"MC",
+"MN",
+"ME",
+"MA",
+"MZ",
+"MM",
+"NA",
+"NR",
+"NP",
+"NL",
+"NZ",
+"NI",
+"NE",
+"NG",
+"KP",
+"MK",
+"NO",
+"OM",
+"PK",
+"PW",
+"PS",
+"PA",
+"PG",
+"PY",
+"PE",
+"PH",
+"PL",
+"PT",
+"QA",
+"CG",
+"RO",
+"RU",
+"RW",
+"KN",
+"LC",
+"VC",
+"WS",
+"SM",
+"ST",
+"SA",
+"SN",
+"RS",
+"SC",
+"SL",
+"SG",
+"SK",
+"SI",
+"SB",
+"SO",
+"ZA",
+"KR",
+"SS",
+"ES",
+"LK",
+"SD",
+"SR",
+"SE",
+"CH",
+"SY",
+"TW",
+"TJ",
+"TZ",
+"TH",
+"TL",
+"TG",
+"TO",
+"TT",
+"TN",
+"TR",
+"TM",
+"TV",
+"UG",
+"UA",
+"AE",
+"GB",
+"US",
+"UY",
+"UZ",
+"VU",
+"VA",
+"VE",
+"VN",
+"YE",
+"ZM",
+"ZW"
+]
+}
+},
+"added": [],
+"missing": []
+}

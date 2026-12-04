@@ -1,0 +1,27 @@
+Copyright (c) 2026 Jonathan Resendes. All rights reserved.
+
+Atlas Explorers and Atlas Explorers: High Seas, including their code, design, artwork, text and game content,
+is the property of the copyright holder. No part of it may be copied,
+modified, distributed, published, sold or used to make other works without
+written permission from the copyright holder.
+
+The game is made available at https://jonresendes.github.io/atlas-explorers/
+for personal play only. Being able to see these files on GitHub does not
+give permission to copy or reuse them.
+
+"Atlas Explorers" and the Atlas Explorers logo and game icons are used by the
+copyright holder as the name and marks of the game.
+
+Third-party material included in the game keeps its own licence. In summary:
+- Country shapes: Natural Earth (public domain), via world-atlas
+- Country facts: world-countries by Mohammed Le Doze (ODbL 1.0); the country data
+  derived from it (data/country-meta.json and the facts built into the game) is
+  likewise made available under the ODbL 1.0
+- Satellite imagery: NASA Blue Marble (public domain)
+- Flag designs: public domain
+- three.js, globe.gl, three-globe, d3 and related libraries in dist/globe-view.js
+  (MIT, ISC, Apache-2.0, MPL-2.0/Apache-2.0, Unlicense and 0BSD licences)
+- html2canvas.min.js (MIT licence)
+- Fonts: Cinzel, Fraunces, Lilita One and Nunito (SIL Open Font License 1.1)
+
+The full licence texts and copyright notices are in THIRD-PARTY-NOTICES.txt.

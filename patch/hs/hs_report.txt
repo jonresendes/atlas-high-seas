@@ -1,0 +1,1185 @@
+Afghanistan (AF)
+  climate: [('dry grassland', 0.31), ('hot desert', 0.28), ('cold winter', 0.17)]
+  land: [('range', 'Hindu Kush'), ('desert', 'Dasht-e Margo'), ('desert', 'Registan Desert'), ('range', 'Paropamisus Mountains')]
+  rivers: ['Panj', 'Helmand'] lakes: [] peak: [('Noshaq', 7492)] sea: []
+  cargo: iron★★★ ← the Hindu Kush, mountains; stone★★ ← the Hindu Kush, mountains; grain★ ← dry grassland (steppe); spice★ ← the Dasht-e Margo, desert salt
+  land links: ['CN', 'IR', 'PK', 'TJ', 'TM', 'UZ']  sea routes: []
+Albania (AL)
+  climate: [('Mediterranean', 0.75), ('mild and rainy', 0.18), ('cold winter', 0.03)]
+  land: [('range', 'Pindus Mountains'), ('range', 'Dinaric Alps')]
+  rivers: [] lakes: [] peak: [('Korab', 2764)] sea: ['Adriatic Sea', 'Ionian Sea']
+  cargo: fish★★ ← a coast on the Adriatic Sea; iron★★★ ← the Dinaric Alps, mountains; stone★★★ ← the Dinaric Alps, mountains; grain★★★ ← a farming climate (warm summers, enough rain)
+  land links: ['GR', 'ME', 'MK']  sea routes: ['BA', 'HR', 'IT']
+Algeria (DZ)
+  climate: [('hot desert', 0.89), ('dry grassland', 0.05), ('Mediterranean', 0.04)]
+  land: [('desert', 'Sahara'), ('range', 'Atlas Mountains'), ('range', 'Ahaggar Mountains'), ('desert', 'Hamada du Draa'), ('desert', 'Tassili oua-n-Ahaggar')]
+  rivers: [] lakes: [] peak: [('Mount Tahat', 2908)] sea: ['Mediterranean Sea']
+  cargo: fish★★ ← a coast on the Mediterranean Sea; iron★★ ← the Atlas Mountains, mountains; stone★★ ← the Atlas Mountains, mountains; spice★★★ ← the Sahara, desert salt
+  land links: ['LY', 'MA', 'ML', 'MR', 'NE', 'TN']  sea routes: ['ES', 'IT']
+Andorra (AD)
+  climate: [('mild and rainy', 0.89), ('taiga', 0.11)]
+  land: [('range', 'Pyrenees')]
+  rivers: [] lakes: [] peak: [('Coma Pedrosa', 2943)] sea: []
+  cargo: timber★ ← cool, rainy forest climate; iron★ ← the Pyrenees, mountains; stone★ ← the Pyrenees, mountains
+  land links: ['ES', 'FR']  sea routes: []
+Angola (AO)
+  climate: [('savanna', 0.46), ('warm, dry winter', 0.23), ('dry grassland', 0.17)]
+  land: [('basin', 'Congo Basin'), ('plateau', 'Bié Plateau'), ('plateau', 'Huíla Plateau')]
+  rivers: ['Kasai', 'Zambezi', 'Cubango'] lakes: [] peak: [('Mount Moco', 2620)] sea: ['Atlantic Ocean']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; iron★ ← Mount Moco (2,620 m), mountains; stone★★ ← the Bié Plateau, rocky uplands; grain★★ ← savanna grassland
+  land links: ['CD', 'CG', 'NA', 'ZM']  sea routes: ['GA']
+Antigua and Barbuda (AG)
+  climate: [('monsoon', 1.0)]
+  land: []
+  rivers: [] lakes: [] peak: [('Mount Obama', 402)] sea: ['Caribbean Sea', 'Atlantic Ocean']
+  cargo: fish★★★ ← an island nation on the Caribbean Sea; timber★ ← rainforest climate
+  land links: []  sea routes: ['DM', 'KN', 'LC', 'VC', 'VE']
+Argentina (AR)
+  climate: [('dry grassland', 0.32), ('warm and humid', 0.24), ('warm, dry winter', 0.16)]
+  land: [('plain', 'Pampas'), ('range', 'Andes'), ('plain', 'Gran Chaco'), ('plain', 'Chaco Austral'), ('wetland', 'Entre Ríos')]
+  rivers: ['Paraná', 'Neuquén', 'Colorado'] lakes: ['Mar Chiquita', 'Lake Argentino', 'Lake Viedma'] peak: [('Aconcagua', 6959)] sea: ['Atlantic Ocean', 'Río de la Plata', 'San Jorge Gulf']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; iron★★★ ← the Andes, mountains; stone★★ ← the Andes, mountains; grain★★★ ← the Pampas, plains
+  land links: ['BO', 'BR', 'CL', 'PY', 'UY']  sea routes: []
+Armenia (AM)
+  climate: [('cold winter', 0.83), ('dry grassland', 0.1), ('taiga', 0.04)]
+  land: [('range', 'Lesser Caucasus')]
+  rivers: [] lakes: ['Lake Sevan'] peak: [('Mount Aragats', 4090)] sea: []
+  cargo: timber★★ ← cool, rainy forest climate; iron★★★ ← the Lesser Caucasus, mountains; stone★★★ ← the Lesser Caucasus, mountains; grain★★ ← a farming climate (warm summers, enough rain)
+  land links: ['AZ', 'GE', 'IR', 'TR']  sea routes: []
+Australia (AU)
+  climate: [('hot desert', 0.42), ('dry grassland', 0.36), ('savanna', 0.1)]
+  land: [('plateau', 'Western Plateau'), ('basin', 'Great Artesian Basin'), ('basin', 'Murray–Darling Basin'), ('range', 'Great Dividing Range'), ('desert', 'Great Sandy Desert')]
+  rivers: ['Murray', 'Darling', 'Fitzroy'] lakes: ['Eyre North', 'Lake Torrens', 'Lake Gairdner'] peak: [('Mount Kosciuszko', 2228)] sea: ['Pacific Ocean', 'Indian Ocean', 'Tasman Sea']
+  cargo: fish★★★ ← an island nation on the Pacific Ocean; iron★★ ← the Great Dividing Range, mountains; stone★★ ← the Great Dividing Range, mountains; grain★ ← dry grassland (steppe); spice★ ← the Great Sandy Desert, desert salt
+  land links: []  sea routes: ['ID', 'NZ', 'PG', 'TL']
+Austria (AT)
+  climate: [('mild and rainy', 0.62), ('taiga', 0.18), ('cold winter', 0.1)]
+  land: [('range', 'Alps')]
+  rivers: ['Danube', 'Mur'] lakes: [] peak: [('Grossglockner', 3798)] sea: []
+  cargo: timber★★ ← cool, rainy forest climate; iron★★★ ← the Alps, mountains; stone★★★ ← the Alps, mountains
+  land links: ['CH', 'CZ', 'DE', 'HU', 'IT', 'LI', 'SI', 'SK']  sea routes: []
+Azerbaijan (AZ)
+  climate: [('dry grassland', 0.55), ('cold winter', 0.18), ('warm and humid', 0.15)]
+  land: [('range', 'Lesser Caucasus'), ('range', 'Caucasus Mountains')]
+  rivers: [] lakes: [] peak: [('Mount Bazardüzü', 4466)] sea: []
+  cargo: iron★★★ ← the Caucasus Mountains, mountains; stone★★★ ← the Caucasus Mountains, mountains; grain★★★ ← dry grassland (steppe)
+  land links: ['AM', 'GE', 'IR', 'RU', 'TR']  sea routes: []
+Bahamas (BS)
+  climate: [('savanna', 1.0)]
+  land: []
+  rivers: [] lakes: [] peak: [('Mount Alvernia', 63)] sea: ['Atlantic Ocean', 'Florida Strait']
+  cargo: fish★★★ ← an island nation on the Atlantic Ocean; grain★★ ← savanna grassland
+  land links: []  sea routes: ['CA', 'CU', 'DO', 'HT', 'JM', 'US']
+Bahrain (BH)
+  climate: [('hot desert', 1.0)]
+  land: []
+  rivers: [] lakes: [] peak: [('Mountain of Smoke', 134)] sea: ['Persian Gulf']
+  cargo: fish★★★ ← an island nation on the Persian Gulf; spice★ ← desert salt pans
+  land links: []  sea routes: ['AE', 'IR', 'KW', 'QA', 'SA']
+Bangladesh (BD)
+  climate: [('savanna', 0.56), ('monsoon', 0.32), ('warm, dry winter', 0.12)]
+  land: [('plain', 'Indo-Gangetic Plain'), ('delta', 'Ganges Delta'), ('wetland', 'Sundarbans')]
+  rivers: ['Brahmaputra', 'Ganges'] lakes: [] peak: [('Mowdok Mual', 1052)] sea: ['Bay of Bengal']
+  cargo: fish★★ ← a coast on the Bay of Bengal; timber★★ ← rainforest climate; stone★ ← hills up to 1,052 m (Mowdok Mual); grain★★★ ← the Indo-Gangetic Plain, plains
+  land links: ['IN', 'MM']  sea routes: []
+Barbados (BB)
+  climate: [('tropical', 1)]
+  land: []
+  rivers: [] lakes: [] peak: [('Mount Hillaby', 340)] sea: ['Caribbean Sea', 'Atlantic Ocean']
+  cargo: fish★★★ ← an island nation on the Caribbean Sea
+  land links: []  sea routes: ['DM', 'GD', 'LC', 'TT', 'VC', 'VE']
+Belarus (BY)
+  climate: [('cold winter', 0.96), ('mild and rainy', 0.04)]
+  land: [('plain', 'North European Plain')]
+  rivers: ['Dnieper', 'Daugava'] lakes: [] peak: [('Dzyarzhynskaya Hara', 346)] sea: []
+  cargo: timber★★ ← cool, rainy forest climate; grain★★★ ← the North European Plain, plains
+  land links: ['LT', 'LV', 'PL', 'RU', 'UA']  sea routes: []
+Belgium (BE)
+  climate: [('mild and rainy', 1.0)]
+  land: [('plain', 'North European Plain'), ('range', 'Ardennes')]
+  rivers: [] lakes: [] peak: [('Signal de Botrange', 694)] sea: ['North Sea']
+  cargo: fish★★ ← a coast on the North Sea; timber★ ← cool, rainy forest climate; stone★★ ← the Ardennes, hills; grain★ ← the North European Plain, plains
+  land links: ['DE', 'FR', 'LU', 'NL']  sea routes: ['GB']
+Belize (BZ)
+  climate: [('monsoon', 0.65), ('savanna', 0.21), ('rainforest', 0.14)]
+  land: [('range', 'Maya Mountains')]
+  rivers: [] lakes: [] peak: [("Doyle's Delight", 1174)] sea: ['Caribbean Sea', 'Gulf of Honduras']
+  cargo: fish★★ ← a coast on the Caribbean Sea; timber★★★ ← rainforest climate; iron★★★ ← the Maya Mountains, mountains; stone★★ ← the Maya Mountains, mountains
+  land links: ['GT', 'MX']  sea routes: ['HN', 'NI']
+Benin (BJ)
+  climate: [('savanna', 0.95), ('dry grassland', 0.05)]
+  land: []
+  rivers: ['Niger'] lakes: [] peak: [('Atakora Mountains', 641)] sea: ['Gulf of Guinea']
+  cargo: fish★★ ← a coast on the Gulf of Guinea; grain★★ ← savanna grassland
+  land links: ['BF', 'NE', 'NG', 'TG']  sea routes: ['CI', 'GH']
+Bhutan (BT)
+  climate: [('highland', 0.45), ('warm, dry winter', 0.27), ('tundra', 0.21)]
+  land: [('plateau', 'Tibetan Plateau'), ('range', 'Himalayas')]
+  rivers: [] lakes: [] peak: [('Gangkhar Puensum', 7570)] sea: []
+  cargo: timber★★★ ← most of Bhutan is forest; iron★★★ ← the Himalayas, mountains; stone★★★ ← the Himalayas, mountains
+  land links: ['CN', 'IN']  sea routes: []
+Bolivia (BO)
+  climate: [('savanna', 0.46), ('dry grassland', 0.15), ('monsoon', 0.13)]
+  land: [('basin', 'Amazon Basin'), ('range', 'Andes'), ('plateau', 'Mato Grosso Plateau'), ('range', 'Cordillera Oriental'), ('foothills', 'Yungas')]
+  rivers: ['Mamoré', 'Guaporé', 'Pilcomayo'] lakes: ['Lake Titicaca'] peak: [('Nevado Sajama', 6542)] sea: []
+  cargo: timber★ ← rainforest climate; iron★★★ ← the Andes, mountains; stone★★★ ← the Andes, mountains; grain★★ ← the Gran Chaco, plains; spice★★★ ← the Salar de Uyuni, a salt flat
+  land links: ['AR', 'BR', 'CL', 'PE', 'PY']  sea routes: []
+Bosnia and Herzegovina (BA)
+  climate: [('mild and rainy', 0.76), ('warm and humid', 0.14), ('cold winter', 0.05)]
+  land: [('range', 'Dinaric Alps')]
+  rivers: [] lakes: [] peak: [('Maglić', 2387)] sea: ['Adriatic Sea']
+  cargo: fish★★ ← a coast on the Adriatic Sea; timber★ ← cool, rainy forest climate; iron★★★ ← the Dinaric Alps, mountains; stone★★★ ← the Dinaric Alps, mountains; grain★ ← a farming climate (warm summers, enough rain)
+  land links: ['HR', 'ME', 'RS']  sea routes: ['AL', 'GR', 'IT', 'SI']
+Botswana (BW)
+  climate: [('dry grassland', 0.77), ('hot desert', 0.23)]
+  land: [('desert', 'Kalahari Desert'), ('saltflat', 'Makgadikgadi Pans')]
+  rivers: ['Okavango', 'Limpopo'] lakes: [] peak: [('Monalanong Hill', 1494)] sea: []
+  cargo: stone★ ← hills up to 1,494 m (Monalanong Hill); grain★★ ← dry grassland (steppe); spice★★★ ← the Makgadikgadi Pans, a salt flat
+  land links: ['NA', 'ZA', 'ZM', 'ZW']  sea routes: []
+Brazil (BR)
+  climate: [('savanna', 0.49), ('monsoon', 0.2), ('rainforest', 0.16)]
+  land: [('basin', 'Amazon Basin'), ('plateau', 'Brazilian Highlands'), ('plateau', 'Mato Grosso Plateau'), ('plateau', 'Guiana Highlands'), ('scrub', 'Caatinga')]
+  rivers: ['Amazon', 'Paraná', 'Madeira'] lakes: ['Lagoa Mirim'] peak: [('Pico da Neblina', 3014)] sea: ['Atlantic Ocean']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; timber★★ ← rainforest climate; iron★★ ← the Serra Geral, mountains; stone★★★ ← the Serra Geral, mountains; grain★ ← savanna grassland; spice★★★ ← a big black pepper grower
+  land links: ['AR', 'BO', 'CO', 'GY', 'PE', 'PY', 'SR', 'UY', 'VE']  sea routes: ['SN']
+Brunei (BN)
+  climate: [('rainforest', 1.0)]
+  land: []
+  rivers: [] lakes: [] peak: [('Bukit Pagon', 1850)] sea: ['South China Sea']
+  cargo: fish★★ ← a coast on the South China Sea; timber★★★ ← rainforest climate; stone★ ← mountains up to 1,850 m (Bukit Pagon)
+  land links: ['MY']  sea routes: ['ID', 'PH']
+Bulgaria (BG)
+  climate: [('warm and humid', 0.62), ('mild and rainy', 0.26), ('cold winter', 0.07)]
+  land: [('range', 'Balkan Mountains')]
+  rivers: [] lakes: [] peak: [('Musala', 2925)] sea: ['Black Sea', 'Aegean Sea']
+  cargo: fish★★ ← a coast on the Black Sea; timber★ ← warm, humid forest climate; iron★★★ ← the Balkan Mountains, mountains; stone★★ ← the Balkan Mountains, mountains; grain★★★ ← a farming climate (warm summers, enough rain)
+  land links: ['GR', 'MK', 'RO', 'RS', 'TR']  sea routes: ['RU', 'UA']
+Burkina Faso (BF)
+  climate: [('dry grassland', 0.59), ('savanna', 0.36), ('hot desert', 0.05)]
+  land: [('desert', 'Sahara'), ('steppe', 'Sahel')]
+  rivers: ['Black Volta', 'White Volta'] lakes: [] peak: [('Mount Tenakourou', 747)] sea: []
+  cargo: grain★★ ← the Sahel, grassland
+  land links: ['BJ', 'CI', 'GH', 'ML', 'NE', 'TG']  sea routes: []
+Burundi (BI)
+  climate: [('savanna', 0.75), ('highland', 0.19), ('dry grassland', 0.06)]
+  land: [('valley', 'Great Rift Valley'), ('steppe', 'Iwembere Steppe')]
+  rivers: ['Kagera'] lakes: [] peak: [('Mount Heha', 2670)] sea: []
+  cargo: iron★ ← Mount Heha (2,670 m), mountains; stone★★ ← mountains up to 2,670 m (Mount Heha); grain★★★ ← the Iwembere Steppe, grassland
+  land links: ['CD', 'RW', 'TZ']  sea routes: []
+Cambodia (KH)
+  climate: [('savanna', 0.88), ('monsoon', 0.12)]
+  land: [('range', 'Annamite Range')]
+  rivers: ['Mekong'] lakes: ['Tonlé Sap'] peak: [('Phnom Aural', 1813)] sea: ['Gulf of Thailand', 'South China Sea']
+  cargo: fish★★ ← a coast on the Gulf of Thailand; iron★★ ← the Annamite Range, mountains; stone★★ ← the Annamite Range, mountains; grain★★ ← savanna grassland
+  land links: ['LA', 'TH', 'VN']  sea routes: ['CN', 'MM']
+Cameroon (CM)
+  climate: [('savanna', 0.79), ('monsoon', 0.13), ('dry grassland', 0.04)]
+  land: [('plateau', 'Adamawa Plateau'), ('basin', 'Congo Basin'), ('desert', 'Sahara'), ('steppe', 'Sahel'), ('range', 'Mbang Mountains')]
+  rivers: ['Benue', 'Sanaga', 'Lom'] lakes: ['Lake Chad'] peak: [('Mount Cameroon', 4040)] sea: ['Gulf of Guinea']
+  cargo: fish★★ ← a coast on the Gulf of Guinea; iron★★ ← the Mbang Mountains, mountains; stone★★★ ← the Mbang Mountains, mountains; grain★★ ← the Sahel, grassland
+  land links: ['CF', 'CG', 'GA', 'GQ', 'NG', 'TD']  sea routes: ['ST']
+Canada (CA)
+  climate: [('taiga', 0.51), ('tundra', 0.24), ('cold winter', 0.22)]
+  land: [('shield', 'Canadian Shield'), ('tundra', 'Barren Grounds'), ('range', 'Mackenzie Mountains'), ('range', 'Rocky Mountains'), ('range', 'Coast Mountains')]
+  rivers: ['Mackenzie', 'Peace', 'Slave'] lakes: ['Lake Athabasca', 'Lake Reindeer'] peak: [('Mount Logan', 5959)] sea: ['Arctic Ocean', 'Atlantic Ocean', 'Pacific Ocean']
+  cargo: fish★★ ← a coast on the Arctic Ocean; timber★★★ ← taiga (northern forest) climate; iron★★★ ← the Rocky Mountains, mountains; stone★★★ ← the Rocky Mountains, mountains
+  land links: ['US']  sea routes: ['BS', 'IS']
+Cape Verde (CV)
+  climate: [('hot desert', 1)]
+  land: []
+  rivers: [] lakes: [] peak: [('Pico do Fogo', 2829)] sea: ['Atlantic Ocean']
+  cargo: fish★★★ ← an island nation on the Atlantic Ocean; iron★ ← Pico do Fogo (2,829 m), mountains; stone★★ ← mountains up to 2,829 m (Pico do Fogo); spice★★★ ← desert salt pans
+  land links: []  sea routes: ['GM', 'MR', 'SN']
+Central African Republic (CF)
+  climate: [('savanna', 0.94), ('dry grassland', 0.06)]
+  land: [('basin', 'Congo Basin'), ('range', 'Chaine des Mongos')]
+  rivers: ['Uele', 'Bamingui', 'Koukourou'] lakes: [] peak: [('Mont Ngaoui', 1410)] sea: []
+  cargo: iron★★ ← the Chaine des Mongos, mountains; stone★★ ← the Chaine des Mongos, mountains; grain★★ ← savanna grassland
+  land links: ['CD', 'CG', 'CM', 'SD', 'SS', 'TD']  sea routes: []
+Chad (TD)
+  climate: [('hot desert', 0.68), ('dry grassland', 0.19), ('savanna', 0.12)]
+  land: [('desert', 'Sahara'), ('steppe', 'Sahel'), ('desert', 'Libyan Desert'), ('depression', 'Bodélé Depression'), ('range', 'Tibesti Mountains')]
+  rivers: ['Chari'] lakes: ['Lake Chad'] peak: [('Emi Koussi', 3415)] sea: []
+  cargo: iron★★ ← the Tibesti Mountains, mountains; stone★★ ← the Tibesti Mountains, mountains; grain★★ ← the Sahel, grassland; spice★★ ← the Sahara, desert salt
+  land links: ['CF', 'CM', 'LY', 'NE', 'NG', 'SD']  sea routes: []
+Chile (CL)
+  climate: [('tundra', 0.27), ('cold desert', 0.26), ('mild and rainy', 0.23)]
+  land: [('range', 'Andes'), ('desert', 'Atacama Desert'), ('plateau', 'Altiplano'), ('valley', 'Chilean Central Valley')]
+  rivers: ['Bío-Bío'] lakes: ['General Carrera Lake', 'Lake Llanquihue', 'Lake Ranco'] peak: [('Ojos del Salado', 6880)] sea: ['Pacific Ocean', 'Atlantic Ocean', 'Drake Passage']
+  cargo: fish★★ ← a coast on the Pacific Ocean; iron★★★ ← the Andes, mountains; stone★★★ ← the Andes, mountains; grain★ ← a farming climate (warm summers, enough rain); spice★ ← the Atacama Desert, desert salt
+  land links: ['AR', 'BO', 'PE']  sea routes: []
+China (CN)
+  climate: [('cold desert', 0.19), ('tundra', 0.19), ('warm and humid', 0.14)]
+  land: [('plateau', 'Tibetan Plateau'), ('desert', 'Gobi Desert'), ('plain', 'North China Plain'), ('basin', 'Tarim Basin'), ('plateau', 'Yunnan-Guizhou Plateau')]
+  rivers: ['Yangtze', 'Mekong', 'Brahmaputra'] lakes: ['Lake Qinghai', 'Lake Tai', 'Lake Hulun'] peak: [('Mount Everest', 8848)] sea: ['South China Sea', 'Yellow Sea', 'East China Sea']
+  cargo: fish★★ ← a coast on the South China Sea; iron★★★ ← the Tian Shan Mountains, mountains; stone★★★ ← the Tian Shan Mountains, mountains; grain★★ ← a farming climate (warm summers, enough rain)
+  land links: ['AF', 'BT', 'IN', 'KG', 'KP', 'KZ', 'LA', 'MM', 'MN', 'NP', 'PK', 'RU', 'TJ', 'VN']  sea routes: ['JP', 'KH', 'KR', 'TH']
+Colombia (CO)
+  climate: [('rainforest', 0.5), ('monsoon', 0.25), ('savanna', 0.12)]
+  land: [('range', 'Andes'), ('basin', 'Amazon Basin'), ('foothills', 'Amazon rainforest edge (Selva)'), ('range', 'Cordillera Oriental'), ('plain', 'Llanos')]
+  rivers: ['Orinoco', 'Magdalena', 'Caquetá'] lakes: [] peak: [('Pico Cristóbal Colón', 5775)] sea: ['Pacific Ocean', 'Caribbean Sea', 'Gulf of Panama']
+  cargo: fish★★ ← a coast on the Pacific Ocean; timber★★★ ← rainforest climate; iron★★★ ← the Andes, mountains; stone★★★ ← the Andes, mountains
+  land links: ['BR', 'EC', 'PA', 'PE', 'VE']  sea routes: ['CR', 'HN', 'NI']
+Comoros (KM)
+  climate: [('rainforest', 0.83), ('warm and humid', 0.08), ('mild and rainy', 0.08)]
+  land: []
+  rivers: [] lakes: [] peak: [('Kartala', 2361)] sea: ['Mozambique Channel', 'Indian Ocean']
+  cargo: fish★★★ ← an island nation on the Mozambique Channel; timber★★★ ← rainforest climate; stone★★ ← mountains up to 2,361 m (Kartala); spice★★★ ← a major vanilla grower
+  land links: []  sea routes: ['MG', 'MZ', 'SC', 'TZ']
+Costa Rica (CR)
+  climate: [('rainforest', 0.5), ('monsoon', 0.29), ('savanna', 0.13)]
+  land: []
+  rivers: [] lakes: [] peak: [('Cerro Chirripó', 3820)] sea: ['Pacific Ocean', 'Caribbean Sea']
+  cargo: fish★★ ← a coast on the Pacific Ocean; timber★★★ ← rainforest climate; iron★★ ← Cerro Chirripó (3,820 m), mountains; stone★★ ← mountains up to 3,820 m (Cerro Chirripó)
+  land links: ['NI', 'PA']  sea routes: ['CO', 'HN', 'SV']
+Croatia (HR)
+  climate: [('mild and rainy', 0.5), ('warm and humid', 0.33), ('Mediterranean', 0.17)]
+  land: [('range', 'Dinaric Alps')]
+  rivers: ['Danube', 'Mur'] lakes: [] peak: [('Dinara', 1831)] sea: ['Adriatic Sea']
+  cargo: fish★★ ← a coast on the Adriatic Sea; timber★ ← cool, rainy forest climate; iron★★★ ← the Dinaric Alps, mountains; stone★★ ← the Dinaric Alps, mountains; grain★★ ← a farming climate (warm summers, enough rain)
+  land links: ['BA', 'HU', 'ME', 'RS', 'SI']  sea routes: ['AL', 'GR', 'IT']
+Cuba (CU)
+  climate: [('savanna', 0.91), ('monsoon', 0.1)]
+  land: []
+  rivers: [] lakes: [] peak: [('Pico Turquino', 1974)] sea: ['Atlantic Ocean', 'Caribbean Sea', 'Gulf of Mexico']
+  cargo: fish★★★ ← an island nation on the Atlantic Ocean; stone★ ← mountains up to 1,974 m (Pico Turquino); grain★★ ← savanna grassland
+  land links: []  sea routes: ['BS', 'DO', 'HT', 'JM', 'MX', 'US']
+Cyprus (CY)
+  climate: [('Mediterranean', 0.94), ('dry grassland', 0.06)]
+  land: []
+  rivers: [] lakes: [] peak: [('Mount Olympus', 1951)] sea: ['Mediterranean Sea']
+  cargo: fish★★★ ← an island nation on the Mediterranean Sea; stone★ ← mountains up to 1,951 m (Mount Olympus); grain★★★ ← a farming climate (warm summers, enough rain)
+  land links: []  sea routes: ['EG', 'GR', 'IL', 'JO', 'LB', 'SY', 'TR']
+Czechia (CZ)
+  climate: [('mild and rainy', 0.92), ('cold winter', 0.08)]
+  land: [('range', 'Carpathian Mountains'), ('range', 'Bohemian Forest'), ('range', 'Sudetes Mountains'), ('range', 'Ore Mountains')]
+  rivers: ['Oder', 'Elbe'] lakes: [] peak: [('Sněžka', 1603)] sea: []
+  cargo: timber★ ← cool, rainy forest climate; iron★★ ← the Carpathian Mountains, mountains; stone★★ ← the Carpathian Mountains, mountains
+  land links: ['AT', 'DE', 'PL', 'SK']  sea routes: []
+DR Congo (CD)
+  climate: [('savanna', 0.57), ('rainforest', 0.23), ('monsoon', 0.16)]
+  land: [('basin', 'Congo Basin'), ('plateau', 'Katanga Plateau'), ('range', 'Mitumba Mountains')]
+  rivers: ['Congo', 'Uele', 'Kasai'] lakes: ['Lake Mweru', 'Lake Edward', 'Lake Kivu'] peak: [('Mount Stanley', 4979)] sea: ['Atlantic Ocean']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; timber★★ ← rainforest climate; iron★★ ← the Mitumba Mountains, mountains; stone★★ ← the Mitumba Mountains, mountains; grain★ ← savanna grassland
+  land links: ['AO', 'BI', 'CF', 'CG', 'RW', 'SS', 'TZ', 'UG', 'ZM']  sea routes: ['GA']
+Denmark (DK)
+  climate: [('mild and rainy', 1.0)]
+  land: []
+  rivers: [] lakes: [] peak: [('Møllehøj', 171)] sea: ['Baltic Sea', 'North Sea']
+  cargo: fish★★ ← a coast on the Baltic Sea; timber★ ← cool, rainy forest climate
+  land links: ['DE']  sea routes: ['LT', 'LV', 'NL', 'NO', 'PL', 'RU', 'SE']
+Djibouti (DJ)
+  climate: [('hot desert', 1.0)]
+  land: [('desert', 'Danakil Desert'), ('valley', 'Great Rift Valley')]
+  rivers: [] lakes: [] peak: [('Mousa Ali', 2021)] sea: ['Red Sea', 'Gulf of Aden']
+  cargo: fish★★ ← a coast on the Red Sea; stone★★ ← mountains up to 2,021 m (Mousa Ali); spice★★★ ← the Danakil Desert, desert salt
+  land links: ['ER', 'ET', 'SO']  sea routes: ['SA', 'YE']
+Dominica (DM)
+  climate: [('rainforest', 1.0)]
+  land: []
+  rivers: [] lakes: [] peak: [('Morne Diablotins', 1447)] sea: ['Caribbean Sea']
+  cargo: fish★★★ ← an island nation on the Caribbean Sea; timber★ ← rainforest climate; stone★ ← hills up to 1,447 m (Morne Diablotins)
+  land links: []  sea routes: ['AG', 'BB', 'GD', 'KN', 'LC', 'TT', 'VC', 'VE']
+Dominican Republic (DO)
+  climate: [('rainforest', 0.34), ('savanna', 0.33), ('monsoon', 0.19)]
+  land: []
+  rivers: [] lakes: ['Lake Enriquillo'] peak: [('Pico Duarte', 3098)] sea: ['Atlantic Ocean', 'Caribbean Sea']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; timber★★★ ← rainforest climate; iron★★ ← Pico Duarte (3,098 m), mountains; stone★★ ← mountains up to 3,098 m (Pico Duarte)
+  land links: ['HT']  sea routes: ['BS', 'CU', 'JM']
+Ecuador (EC)
+  climate: [('rainforest', 0.4), ('savanna', 0.2), ('mild and rainy', 0.18)]
+  land: [('range', 'Andes'), ('basin', 'Amazon Basin'), ('foothills', 'Amazon rainforest edge (Selva)'), ('range', 'Cordillera Blanca'), ('range', 'Cordillera Occidental')]
+  rivers: [] lakes: [] peak: [('Chimborazo volcano', 6267)] sea: ['Pacific Ocean']
+  cargo: fish★★ ← a coast on the Pacific Ocean; timber★★★ ← rainforest climate; iron★★★ ← the Andes, mountains; stone★★★ ← the Andes, mountains
+  land links: ['CO', 'PE']  sea routes: []
+Egypt (EG)
+  climate: [('hot desert', 0.99)]
+  land: [('desert', 'Sahara'), ('desert', 'Libyan Desert'), ('desert', 'Western Desert'), ('desert', 'Eastern Desert'), ('plateau', 'Gilf Kebir')]
+  rivers: ['Nile'] lakes: [] peak: [('Mount Catherine', 2629)] sea: ['Red Sea', 'Mediterranean Sea']
+  cargo: fish★★ ← a coast on the Red Sea; iron★ ← Mount Catherine (2,629 m), mountains; stone★★ ← the Gilf Kebir, rocky uplands; spice★★★ ← the Sahara, desert salt
+  land links: ['IL', 'LY', 'SD']  sea routes: ['CY', 'GR', 'JO', 'LB', 'SA', 'SY']
+El Salvador (SV)
+  climate: [('savanna', 0.98), ('monsoon', 0.02)]
+  land: []
+  rivers: [] lakes: [] peak: [('Cerro El Pital', 2730)] sea: ['Pacific Ocean']
+  cargo: fish★★ ← a coast on the Pacific Ocean; iron★ ← Cerro El Pital (2,730 m), mountains; stone★★ ← mountains up to 2,730 m (Cerro El Pital); grain★★ ← savanna grassland
+  land links: ['GT', 'HN']  sea routes: ['CR', 'MX', 'NI']
+Equatorial Guinea (GQ)
+  climate: [('monsoon', 0.78), ('rainforest', 0.14), ('savanna', 0.06)]
+  land: []
+  rivers: [] lakes: [] peak: [('Pico Basilé', 3008)] sea: ['Atlantic Ocean', 'Gulf of Guinea']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; timber★★★ ← rainforest climate; iron★★ ← Pico Basilé (3,008 m), mountains; stone★★ ← mountains up to 3,008 m (Pico Basilé)
+  land links: ['CM', 'GA']  sea routes: ['CG', 'NG', 'ST']
+Eritrea (ER)
+  climate: [('hot desert', 0.67), ('dry grassland', 0.3), ('savanna', 0.01)]
+  land: [('range', 'Ethiopian Highlands'), ('desert', 'Sahara'), ('steppe', 'Sahel'), ('desert', 'Danakil Desert'), ('valley', 'Great Rift Valley')]
+  rivers: [] lakes: [] peak: [('Emba Soira', 3018)] sea: ['Red Sea', 'Gulf of Aden']
+  cargo: fish★★ ← a coast on the Red Sea; iron★★★ ← the Ethiopian Highlands, mountains; stone★★★ ← the Ethiopian Highlands, mountains; grain★★ ← the Sahel, grassland; spice★★ ← the Sahara, desert salt
+  land links: ['DJ', 'ET', 'SD']  sea routes: ['SA', 'YE']
+Estonia (EE)
+  climate: [('cold winter', 0.93), ('mild and rainy', 0.07)]
+  land: [('plain', 'North European Plain'), ('plain', 'North-Estonian Coastal Plain')]
+  rivers: [] lakes: ['Lake Peipus', 'Lake Võrtsjärv'] peak: [('Suur Munamägi', 318)] sea: ['Baltic Sea', 'Gulf of Finland']
+  cargo: fish★★ ← a coast on the Baltic Sea; timber★★ ← cool, rainy forest climate; grain★★★ ← the North European Plain, plains
+  land links: ['LV', 'RU']  sea routes: ['FI', 'LT', 'PL', 'SE']
+Eswatini (SZ)
+  climate: [('dry grassland', 0.42), ('warm, dry winter', 0.38), ('highland', 0.19)]
+  land: [('range', 'Drakensberg Mountains'), ('range', 'Lebombo Mountains')]
+  rivers: [] lakes: [] peak: [('Emlembe', 1862)] sea: []
+  cargo: iron★★★ ← the Drakensberg Mountains, mountains; stone★★★ ← the Drakensberg Mountains, mountains; grain★★ ← dry grassland (steppe)
+  land links: ['MZ', 'ZA']  sea routes: []
+Ethiopia (ET)
+  climate: [('savanna', 0.34), ('dry grassland', 0.22), ('hot desert', 0.17)]
+  land: [('range', 'Ethiopian Highlands'), ('valley', 'Great Rift Valley'), ('desert', 'Danakil Desert'), ('range', 'Ahmar Mountains')]
+  rivers: ['Blue Nile', 'Omo'] lakes: ['Lake Tana', 'Lake Abaya', 'Lake Turkana'] peak: [('Ras Dashen', 4533)] sea: []
+  cargo: iron★★★ ← the Ethiopian Highlands, mountains; stone★★★ ← the Ethiopian Highlands, mountains; grain★ ← savanna grassland
+  land links: ['DJ', 'ER', 'KE', 'SD', 'SO', 'SS']  sea routes: []
+Fiji (FJ)
+  climate: [('rainforest', 0.94), ('monsoon', 0.05), ('warm and humid', 0.01)]
+  land: []
+  rivers: [] lakes: [] peak: [('Mount Tomanivi', 1323)] sea: ['Pacific Ocean']
+  cargo: fish★★★ ← an island nation on the Pacific Ocean; timber★★★ ← rainforest climate; stone★ ← hills up to 1,323 m (Mount Tomanivi)
+  land links: []  sea routes: ['NZ', 'TO', 'TV', 'VU', 'WS']
+Finland (FI)
+  climate: [('taiga', 0.8), ('cold winter', 0.2)]
+  land: [('plateau', 'Finnmarksvidda')]
+  rivers: ['Kemijoki'] lakes: ['Lake Saimaa', 'Lake Päijänne', 'Lake Inari'] peak: [('Halti', 1328)] sea: ['Baltic Sea', 'Gulf of Bothnia', 'Gulf of Finland']
+  cargo: fish★★ ← a coast on the Baltic Sea; timber★★★ ← about three-quarters of Finland is forest; stone★ ← the Finnmarksvidda, rocky uplands
+  land links: ['NO', 'RU', 'SE']  sea routes: ['EE', 'LT', 'LV']
+France (FR)
+  climate: [('mild and rainy', 0.83), ('Mediterranean', 0.08), ('warm and humid', 0.08)]
+  land: [('plain', 'North European Plain'), ('plateau', 'Massif Central'), ('range', 'Alps'), ('range', 'Pyrenees'), ('range', 'Vosges Mountains')]
+  rivers: ['Seine', 'Rhine', 'Loire'] lakes: [] peak: [('Mont Blanc', 4807)] sea: ['Mediterranean Sea', 'Bay of Biscay', 'North Sea']
+  cargo: fish★★ ← a coast on the Mediterranean Sea; timber★ ← cool, rainy forest climate; iron★★ ← the Alps, mountains; stone★★ ← the Alps, mountains; grain★★ ← the North European Plain, plains
+  land links: ['AD', 'BE', 'CH', 'DE', 'ES', 'IT', 'LU', 'MC']  sea routes: ['GB', 'IE', 'NL', 'TN']
+Gabon (GA)
+  climate: [('savanna', 0.88), ('monsoon', 0.12)]
+  land: []
+  rivers: [] lakes: [] peak: [('Mont Bengoué', 1070)] sea: ['Atlantic Ocean', 'Gulf of Guinea']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; timber★★★ ← almost all of Gabon is rainforest; stone★ ← hills up to 1,070 m (Mont Bengoué); grain★ ← savanna grassland
+  land links: ['CG', 'CM', 'GQ']  sea routes: ['AO', 'CD', 'NG', 'ST']
+Gambia (GM)
+  climate: [('dry grassland', 0.73), ('savanna', 0.26)]
+  land: []
+  rivers: [] lakes: [] peak: [] sea: ['Atlantic Ocean']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; grain★★ ← dry grassland (steppe)
+  land links: ['SN']  sea routes: ['CV', 'GN', 'GW', 'MR', 'SL']
+Georgia (GE)
+  climate: [('cold winter', 0.45), ('warm and humid', 0.31), ('taiga', 0.15)]
+  land: [('range', 'Caucasus Mountains'), ('range', 'Lesser Caucasus')]
+  rivers: [] lakes: [] peak: [('Shkhara', 5200)] sea: ['Black Sea']
+  cargo: fish★★ ← a coast on the Black Sea; timber★★ ← cool, rainy forest climate; iron★★★ ← the Caucasus Mountains, mountains; stone★★★ ← the Caucasus Mountains, mountains; grain★★ ← a farming climate (warm summers, enough rain)
+  land links: ['AM', 'AZ', 'RU', 'TR']  sea routes: ['UA']
+Germany (DE)
+  climate: [('mild and rainy', 1.0)]
+  land: [('plain', 'North European Plain'), ('range', 'Harz Mountains'), ('range', 'Vosges Mountains'), ('range', 'Ore Mountains'), ('range', 'Bohemian Forest')]
+  rivers: ['Danube', 'Rhine', 'Elbe'] lakes: ['Lake Constance'] peak: [('Zugspitze', 2963)] sea: ['Baltic Sea', 'North Sea']
+  cargo: fish★★ ← a coast on the Baltic Sea; timber★ ← cool, rainy forest climate; iron★ ← the Harz Mountains, mountains; stone★★ ← the Harz Mountains, mountains; grain★ ← the North European Plain, plains
+  land links: ['AT', 'BE', 'CH', 'CZ', 'DK', 'FR', 'LU', 'NL', 'PL']  sea routes: ['GB', 'NO', 'RU', 'SE']
+Ghana (GH)
+  climate: [('savanna', 1.0)]
+  land: []
+  rivers: ['Black Volta', 'White Volta'] lakes: [] peak: [('Mount Afadja', 885)] sea: ['Gulf of Guinea']
+  cargo: fish★★ ← a coast on the Gulf of Guinea; grain★★ ← savanna grassland
+  land links: ['BF', 'CI', 'TG']  sea routes: ['BJ', 'NG']
+Greece (GR)
+  climate: [('Mediterranean', 0.9), ('dry grassland', 0.04), ('warm and humid', 0.03)]
+  land: [('range', 'Pindus Mountains')]
+  rivers: [] lakes: [] peak: [('Mount Olympus', 2917)] sea: ['Mediterranean Sea', 'Adriatic Sea', 'Ionian Sea']
+  cargo: fish★★ ← a coast on the Mediterranean Sea; iron★★ ← the Pindus Mountains, mountains; stone★★ ← the Pindus Mountains, mountains; grain★★★ ← a farming climate (warm summers, enough rain)
+  land links: ['AL', 'BG', 'MK', 'TR']  sea routes: ['BA', 'CY', 'EG', 'HR', 'IT', 'LY', 'ME']
+Grenada (GD)
+  climate: [('tropical', 1)]
+  land: []
+  rivers: [] lakes: [] peak: [('Mount Saint Catherine', 840)] sea: ['Caribbean Sea']
+  cargo: fish★★★ ← an island nation on the Caribbean Sea; spice★★★ ← the 'Isle of Spice', famous for nutmeg
+  land links: []  sea routes: ['BB', 'DM', 'LC', 'TT', 'VC', 'VE']
+Guatemala (GT)
+  climate: [('monsoon', 0.34), ('savanna', 0.25), ('rainforest', 0.2)]
+  land: [('range', 'Sierra Madre de Chiapas')]
+  rivers: [] lakes: ['Lake Izabal'] peak: [('Volcán Tajumulco y Tacana', 4220)] sea: ['Pacific Ocean', 'Gulf of Honduras']
+  cargo: fish★★ ← a coast on the Pacific Ocean; timber★★★ ← rainforest climate; iron★★ ← the Sierra Madre de Chiapas, mountains; stone★★ ← the Sierra Madre de Chiapas, mountains; spice★★★ ← the world's biggest cardamom exporter
+  land links: ['BZ', 'HN', 'MX', 'SV']  sea routes: ['NI']
+Guinea (GN)
+  climate: [('savanna', 0.95), ('monsoon', 0.05)]
+  land: [('plateau', 'Fouta Djallon'), ('range', 'Guinea Highlands')]
+  rivers: ['Niger', 'Bafing'] lakes: [] peak: [('Mount Richard-Molard', 1752)] sea: ['Atlantic Ocean']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; iron★★ ← the Guinea Highlands, mountains; stone★★★ ← the Guinea Highlands, mountains; grain★★ ← savanna grassland
+  land links: ['CI', 'GW', 'LR', 'ML', 'SL', 'SN']  sea routes: ['GM', 'MR']
+Guinea-Bissau (GW)
+  climate: [('savanna', 1.0)]
+  land: []
+  rivers: [] lakes: [] peak: [] sea: ['Atlantic Ocean']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; grain★★ ← savanna grassland
+  land links: ['GN', 'SN']  sea routes: ['GM', 'MR', 'SL']
+Guyana (GY)
+  climate: [('rainforest', 0.66), ('monsoon', 0.29), ('savanna', 0.05)]
+  land: [('plateau', 'Guiana Highlands'), ('range', 'Acarai Mountains')]
+  rivers: [] lakes: [] peak: [] sea: ['Atlantic Ocean']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; timber★★★ ← almost all of Guyana is rainforest; iron★ ← the Acarai Mountains, mountains; stone★★★ ← the Acarai Mountains, mountains
+  land links: ['BR', 'SR', 'VE']  sea routes: ['TT']
+Haiti (HT)
+  climate: [('rainforest', 0.6), ('savanna', 0.26), ('monsoon', 0.12)]
+  land: []
+  rivers: [] lakes: [] peak: [('Pic la Selle', 2680)] sea: ['Atlantic Ocean', 'Caribbean Sea']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; timber★★★ ← rainforest climate; iron★ ← Pic la Selle (2,680 m), mountains; stone★★ ← mountains up to 2,680 m (Pic la Selle)
+  land links: ['DO']  sea routes: ['BS', 'CU', 'JM']
+Honduras (HN)
+  climate: [('savanna', 0.51), ('monsoon', 0.37), ('highland', 0.05)]
+  land: []
+  rivers: [] lakes: [] peak: [('Cerro Las Minas', 2849)] sea: ['Pacific Ocean', 'Caribbean Sea', 'Gulf of Honduras']
+  cargo: fish★★ ← a coast on the Pacific Ocean; timber★★ ← rainforest climate; iron★ ← Cerro Las Minas (2,849 m), mountains; stone★★ ← mountains up to 2,849 m (Cerro Las Minas); grain★ ← savanna grassland
+  land links: ['GT', 'NI', 'SV']  sea routes: ['BZ', 'CO', 'CR', 'MX']
+Hungary (HU)
+  climate: [('mild and rainy', 0.88), ('warm and humid', 0.11)]
+  land: [('plain', 'Great Hungarian Plain'), ('range', 'Carpathian Mountains')]
+  rivers: ['Danube', 'Mur'] lakes: ['Lake Balaton'] peak: [('Kékes', 1015)] sea: []
+  cargo: timber★ ← cool, rainy forest climate; iron★ ← the Carpathian Mountains, mountains; stone★ ← the Carpathian Mountains, mountains; grain★★ ← the Great Hungarian Plain, plains
+  land links: ['AT', 'HR', 'RO', 'RS', 'SI', 'SK', 'UA']  sea routes: []
+Iceland (IS)
+  climate: [('tundra', 0.73), ('mild and rainy', 0.25), ('taiga', 0.02)]
+  land: [('icecap', 'Vatnajökull')]
+  rivers: [] lakes: [] peak: [('Hvannadalshnúkur', 2110)] sea: ['Atlantic Ocean', 'Norwegian Sea', 'Greenland Sea']
+  cargo: fish★★★ ← an island nation on the Atlantic Ocean; stone★★ ← mountains up to 2,110 m (Hvannadalshnúkur)
+  land links: []  sea routes: ['CA', 'GB', 'NO']
+India (IN)
+  climate: [('savanna', 0.35), ('dry grassland', 0.23), ('warm, dry winter', 0.17)]
+  land: [('plain', 'Indo-Gangetic Plain'), ('plateau', 'Deccan Plateau'), ('plateau', 'Tibetan Plateau'), ('plateau', 'Chota Nagpur Plateau'), ('range', 'Eastern Ghats')]
+  rivers: ['Brahmaputra', 'Ganges', 'Indus'] lakes: [] peak: [('Kanchenjunga', 8586)] sea: ['Bay of Bengal', 'Arabian Sea', 'Andaman Sea']
+  cargo: fish★★ ← a coast on the Bay of Bengal; iron★★★ ← the Himalayas, mountains; stone★★★ ← the Himalayas, mountains; grain★★ ← the Indo-Gangetic Plain, plains; spice★★★ ← the world's biggest spice grower (pepper, cardamom, turmeric)
+  land links: ['BD', 'BT', 'CN', 'MM', 'NP', 'PK']  sea routes: ['ID', 'LK', 'MV']
+Indonesia (ID)
+  climate: [('rainforest', 0.86), ('monsoon', 0.07), ('savanna', 0.04)]
+  land: [('range', 'New Guinea Highlands'), ('range', 'Maoke Mountains'), ('range', 'Barisan Mountains')]
+  rivers: ['Kapuas', 'Kayan', 'Indragi'] lakes: ['Lake Toba'] peak: [('Puncak Jaya', 4884)] sea: ['Pacific Ocean', 'Indian Ocean', 'Philippine Sea']
+  cargo: fish★★ ← a coast on the Pacific Ocean; timber★★★ ← rainforest climate; iron★★ ← the New Guinea Highlands, mountains; stone★★ ← the New Guinea Highlands, mountains; spice★★★ ← the Maluku 'Spice Islands', home of nutmeg and cloves
+  land links: ['MY', 'PG', 'TL']  sea routes: ['AU', 'BN', 'IN', 'PH', 'PW', 'SG', 'TH']
+Iran (IR)
+  climate: [('hot desert', 0.42), ('dry grassland', 0.27), ('Mediterranean', 0.15)]
+  land: [('range', 'Zagros Mountains'), ('desert', 'Dasht-e Lut'), ('range', 'Kuhrud Mountains'), ('range', 'Alborz Mountains'), ('desert', 'Dasht-e Kavir')]
+  rivers: [] lakes: ['Lake Urmia'] peak: [('Damavand', 5610)] sea: ['Arabian Sea', 'Caspian Sea', 'Persian Gulf']
+  cargo: fish★★ ← a coast on the Arabian Sea; iron★★★ ← the Zagros Mountains, mountains; stone★★ ← the Zagros Mountains, mountains; grain★ ← dry grassland (steppe); spice★★★ ← grows most of the world's saffron
+  land links: ['AF', 'AM', 'AZ', 'IQ', 'PK', 'TM', 'TR']  sea routes: ['AE', 'BH', 'KW', 'OM', 'QA', 'RU', 'SA']
+Iraq (IQ)
+  climate: [('hot desert', 0.71), ('dry grassland', 0.18), ('Mediterranean', 0.1)]
+  land: [('desert', 'Syrian Desert')]
+  rivers: ['Euphrates', 'Shatt al Arab', 'Tigris'] lakes: ['Lake Milh', 'Lake Hammar'] peak: [('Cheekha Dar', 3611)] sea: ['Persian Gulf']
+  cargo: fish★★ ← a coast on the Persian Gulf; iron★★ ← Cheekha Dar (3,611 m), mountains; stone★★ ← mountains up to 3,611 m (Cheekha Dar); spice★★★ ← the Syrian Desert, desert salt
+  land links: ['IR', 'JO', 'KW', 'SA', 'SY', 'TR']  sea routes: []
+Ireland (IE)
+  climate: [('mild and rainy', 1.0)]
+  land: []
+  rivers: [] lakes: [] peak: [('Carrauntoohil', 1038)] sea: ['Atlantic Ocean', 'Irish Sea', 'Sea of the Hebrides']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; timber★ ← cool, rainy forest climate; stone★ ← hills up to 1,038 m (Carrauntoohil)
+  land links: ['GB']  sea routes: ['FR']
+Israel (IL)
+  climate: [('Mediterranean', 0.35), ('hot desert', 0.35), ('dry grassland', 0.29)]
+  land: [('desert', 'Negev Desert')]
+  rivers: ['Jordan'] lakes: ['Sea of Galilee'] peak: [('Meron', 1208)] sea: ['Mediterranean Sea']
+  cargo: fish★★ ← a coast on the Mediterranean Sea; stone★ ← hills up to 1,208 m (Meron); grain★★ ← a farming climate (warm summers, enough rain); spice★ ← the Negev Desert, desert salt
+  land links: ['EG', 'JO', 'LB', 'SY']  sea routes: ['CY', 'TR']
+Italy (IT)
+  climate: [('Mediterranean', 0.49), ('warm and humid', 0.23), ('mild and rainy', 0.17)]
+  land: [('range', 'Appennino Ligure'), ('range', 'Alps')]
+  rivers: ['Po'] lakes: [] peak: [('Mont Blanc', 4807)] sea: ['Mediterranean Sea', 'Tyrrhenian Sea', 'Adriatic Sea']
+  cargo: fish★★ ← a coast on the Mediterranean Sea; timber★ ← warm, humid forest climate; iron★★★ ← the Alps, mountains; stone★★ ← the Alps, mountains; grain★★★ ← a farming climate (warm summers, enough rain)
+  land links: ['AT', 'CH', 'FR', 'SI', 'SM', 'VA']  sea routes: ['AL', 'BA', 'DZ', 'ES', 'GR', 'HR', 'LY', 'MC', 'ME', 'MT', 'TN']
+Ivory Coast (CI)
+  climate: [('savanna', 0.98), ('monsoon', 0.02)]
+  land: [('range', 'Guinea Highlands')]
+  rivers: ['Sassandra'] lakes: [] peak: [('Mount Richard-Molard', 1752)] sea: ['Gulf of Guinea', 'Atlantic Ocean']
+  cargo: fish★★ ← a coast on the Gulf of Guinea; iron★ ← the Guinea Highlands, mountains; stone★ ← the Guinea Highlands, mountains; grain★★ ← savanna grassland
+  land links: ['BF', 'GH', 'GN', 'LR', 'ML']  sea routes: ['BJ', 'SL', 'SN', 'TG']
+Jamaica (JM)
+  climate: [('monsoon', 0.51), ('rainforest', 0.38), ('savanna', 0.11)]
+  land: []
+  rivers: [] lakes: [] peak: [('Blue Mountain Peak', 2256)] sea: ['Caribbean Sea']
+  cargo: fish★★★ ← an island nation on the Caribbean Sea; timber★★★ ← rainforest climate; stone★★ ← mountains up to 2,256 m (Blue Mountain Peak); spice★★★ ← allspice was first grown here
+  land links: []  sea routes: ['BS', 'CU', 'DO', 'HT']
+Japan (JP)
+  climate: [('warm and humid', 0.63), ('cold winter', 0.28), ('mild and rainy', 0.06)]
+  land: []
+  rivers: ['Ishikari'] lakes: [] peak: [('Mount Fuji', 3776)] sea: ['Pacific Ocean', 'Philippine Sea', 'Sea of Okhotsk']
+  cargo: fish★★★ ← an island nation on the Pacific Ocean; timber★★★ ← about two-thirds of Japan is forest; iron★★ ← Mount Fuji (3,776 m), mountains; stone★★ ← mountains up to 3,776 m (Mount Fuji); grain★★★ ← a farming climate (warm summers, enough rain)
+  land links: []  sea routes: ['CN', 'KP', 'KR', 'PH', 'RU']
+Jordan (JO)
+  climate: [('hot desert', 0.74), ('dry grassland', 0.12), ('cold desert', 0.12)]
+  land: [('desert', 'Syrian Desert')]
+  rivers: [] lakes: ['Dead Sea', 'Dead Sea'] peak: [('Jabal Ram', 1754)] sea: ['Mediterranean Sea']
+  cargo: fish★★ ← a coast on the Mediterranean Sea; stone★ ← mountains up to 1,754 m (Jabal Ram); spice★★★ ← the Syrian Desert, desert salt
+  land links: ['IL', 'IQ', 'SA', 'SY']  sea routes: ['CY', 'EG', 'LB', 'TR']
+Kazakhstan (KZ)
+  climate: [('dry grassland', 0.39), ('cold winter', 0.33), ('cold desert', 0.24)]
+  land: [('steppe', 'Kazakh Steppe'), ('plateau', 'Kazakh Uplands'), ('desert', 'Kyzylkum Desert'), ('lowland', 'Turan Lowland'), ('lowland', 'Caspian Depression')]
+  rivers: ['Irtysh', 'Ural', 'Syr Darya'] lakes: ['Lake Alakol', 'Lake Siletiteniz'] peak: [('Pik Talgar', 4979)] sea: []
+  cargo: iron★★ ← the Tarbagatai Mountains, mountains; stone★★ ← the Tarbagatai Mountains, mountains; grain★★★ ← the Kazakh Steppe, grassland
+  land links: ['CN', 'KG', 'RU', 'TM', 'UZ']  sea routes: []
+Kenya (KE)
+  climate: [('dry grassland', 0.48), ('savanna', 0.2), ('hot desert', 0.16)]
+  land: [('desert', 'Chalbi Desert'), ('valley', 'Great Rift Valley'), ('steppe', 'Serengeti')]
+  rivers: [] lakes: ['Lake Turkana'] peak: [('Mount Kenya', 5199)] sea: ['Indian Ocean']
+  cargo: fish★★ ← a coast on the Indian Ocean; iron★★★ ← Mount Kenya (5,199 m), mountains; stone★★ ← mountains up to 5,199 m (Mount Kenya); grain★ ← dry grassland (steppe); spice★ ← the Chalbi Desert, desert salt
+  land links: ['ET', 'SO', 'SS', 'TZ', 'UG']  sea routes: []
+Kiribati (KI)
+  climate: [('tropical', 1)]
+  land: []
+  rivers: [] lakes: [] peak: [] sea: ['Pacific Ocean']
+  cargo: fish★★★ ← an island nation on the Pacific Ocean
+  land links: []  sea routes: ['MH', 'TV', 'WS']
+Kosovo (XK) [NEUTRAL]
+  climate: [('mild and rainy', 0.65), ('warm and humid', 0.17), ('cold winter', 0.15)]
+  land: [('range', 'Dinaric Alps')]
+  rivers: [] lakes: [] peak: [('Đeravica', 2656)] sea: []
+  cargo: timber★★ ← cool, rainy forest climate; iron★★★ ← the Dinaric Alps, mountains; stone★★ ← the Dinaric Alps, mountains; grain★ ← a farming climate (warm summers, enough rain)
+  land links: ['AL', 'ME', 'MK', 'RS']  sea routes: []
+Kuwait (KW)
+  climate: [('hot desert', 1.0)]
+  land: [('dryplain', 'Hasa Plain')]
+  rivers: [] lakes: [] peak: [] sea: ['Persian Gulf']
+  cargo: fish★★ ← a coast on the Persian Gulf; spice★★★ ← desert salt pans
+  land links: ['IQ', 'SA']  sea routes: ['BH', 'IR', 'QA']
+Kyrgyzstan (KG)
+  climate: [('taiga', 0.27), ('cold winter', 0.26), ('tundra', 0.25)]
+  land: [('range', 'Tian Shan Mountains')]
+  rivers: ['Naryn'] lakes: ['Lake Issyk-Kul'] peak: [('Jengish Chokusu', 7439)] sea: []
+  cargo: timber★★ ← taiga (northern forest) climate; iron★★★ ← the Tian Shan Mountains, mountains; stone★★★ ← the Tian Shan Mountains, mountains; grain★ ← dry grassland (steppe)
+  land links: ['CN', 'KZ', 'TJ', 'UZ']  sea routes: []
+Laos (LA)
+  climate: [('savanna', 0.49), ('warm, dry winter', 0.31), ('monsoon', 0.17)]
+  land: [('range', 'Annamite Range')]
+  rivers: ['Mekong'] lakes: [] peak: [('Phou Bia', 2830)] sea: []
+  cargo: timber★★★ ← most of Laos is forest; iron★★★ ← the Annamite Range, mountains; stone★★★ ← the Annamite Range, mountains; grain★★ ← savanna grassland
+  land links: ['CN', 'KH', 'MM', 'TH', 'VN']  sea routes: []
+Latvia (LV)
+  climate: [('cold winter', 0.64), ('mild and rainy', 0.35)]
+  land: [('plain', 'North European Plain'), ('plain', 'North-Estonian Coastal Plain')]
+  rivers: ['Daugava'] lakes: [] peak: [] sea: ['Baltic Sea']
+  cargo: fish★★ ← a coast on the Baltic Sea; timber★★ ← cool, rainy forest climate; grain★★★ ← the North European Plain, plains
+  land links: ['BY', 'EE', 'LT', 'RU']  sea routes: ['DK', 'FI', 'PL', 'SE']
+Lebanon (LB)
+  climate: [('Mediterranean', 0.99)]
+  land: [('range', 'Mount Lebanon Range')]
+  rivers: ['Jordan'] lakes: [] peak: [("Qurnat as Sawda'", 3088)] sea: ['Mediterranean Sea']
+  cargo: fish★★ ← a coast on the Mediterranean Sea; iron★★★ ← the Mount Lebanon Range, mountains; stone★★★ ← the Mount Lebanon Range, mountains; grain★★★ ← a farming climate (warm summers, enough rain)
+  land links: ['IL', 'SY']  sea routes: ['CY', 'EG', 'JO', 'TR']
+Lesotho (LS)
+  climate: [('highland', 0.97), ('dry grassland', 0.02), ('warm, dry winter', 0.01)]
+  land: [('range', 'Drakensberg Mountains')]
+  rivers: ['Orange'] lakes: [] peak: [('Thabana Ntlenyana', 3482)] sea: []
+  cargo: iron★★★ ← the Drakensberg Mountains, mountains; stone★★★ ← the Drakensberg Mountains, mountains
+  land links: ['ZA']  sea routes: []
+Liberia (LR)
+  climate: [('monsoon', 0.76), ('savanna', 0.24)]
+  land: [('range', 'Guinea Highlands')]
+  rivers: [] lakes: [] peak: [('Mount Wuteve', 1380)] sea: ['Atlantic Ocean', 'Gulf of Guinea']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; timber★★★ ← rainforest climate; iron★★ ← the Guinea Highlands, mountains; stone★ ← the Guinea Highlands, mountains
+  land links: ['CI', 'GN', 'SL']  sea routes: ['SN']
+Libya (LY)
+  climate: [('hot desert', 0.96), ('dry grassland', 0.04)]
+  land: [('desert', 'Sahara'), ('desert', 'Libyan Desert'), ('desert', 'Calanshio Sand Sea'), ('plateau', 'Libyan Plateau'), ('desert', 'Hamada de Tinrhert')]
+  rivers: [] lakes: [] peak: [('Bikku Bitti', 2266)] sea: ['Mediterranean Sea']
+  cargo: fish★★ ← a coast on the Mediterranean Sea; iron★ ← the Tibesti Mountains, mountains; stone★★ ← the Tibesti Mountains, mountains; spice★★★ ← the Sahara, desert salt
+  land links: ['DZ', 'EG', 'NE', 'SD', 'TD', 'TN']  sea routes: ['GR', 'IT', 'MT']
+Liechtenstein (LI)
+  climate: [('mild and rainy', 0.91), ('taiga', 0.09)]
+  land: []
+  rivers: [] lakes: [] peak: [('Grauspitz', 2599)] sea: []
+  cargo: timber★ ← cool, rainy forest climate; iron★ ← Grauspitz (2,599 m), mountains; stone★ ← mountains up to 2,599 m (Grauspitz)
+  land links: ['AT', 'CH']  sea routes: []
+Lithuania (LT)
+  climate: [('cold winter', 0.78), ('mild and rainy', 0.22)]
+  land: [('plain', 'North European Plain'), ('plain', 'North-Estonian Coastal Plain')]
+  rivers: [] lakes: [] peak: [] sea: ['Baltic Sea']
+  cargo: fish★★ ← a coast on the Baltic Sea; timber★★ ← cool, rainy forest climate; grain★★★ ← the North European Plain, plains
+  land links: ['BY', 'LV', 'PL', 'RU']  sea routes: ['DK', 'EE', 'FI', 'SE']
+Luxembourg (LU)
+  climate: [('mild and rainy', 1.0)]
+  land: []
+  rivers: [] lakes: [] peak: [('Buurgplaatz', 559)] sea: []
+  cargo: timber★ ← cool, rainy forest climate
+  land links: ['BE', 'DE', 'FR']  sea routes: []
+Madagascar (MG)
+  climate: [('savanna', 0.39), ('warm, dry winter', 0.15), ('dry grassland', 0.11)]
+  land: []
+  rivers: ['Mangoky'] lakes: [] peak: [('Maromokotro', 2876)] sea: ['Indian Ocean', 'Mozambique Channel']
+  cargo: fish★★★ ← an island nation on the Indian Ocean; timber★ ← rainforest climate; iron★ ← Maromokotro (2,876 m), mountains; stone★★ ← mountains up to 2,876 m (Maromokotro); grain★★ ← savanna grassland; spice★★★ ← the world's biggest vanilla grower
+  land links: []  sea routes: ['KM', 'MU', 'MZ', 'SC']
+Malawi (MW)
+  climate: [('savanna', 0.51), ('warm, dry winter', 0.42), ('highland', 0.06)]
+  land: [('valley', 'Great Rift Valley')]
+  rivers: ['Shire'] lakes: [] peak: [('Sapitwa', 3003)] sea: []
+  cargo: iron★★ ← Sapitwa (3,003 m), mountains; stone★★ ← mountains up to 3,003 m (Sapitwa); grain★★ ← savanna grassland
+  land links: ['MZ', 'TZ', 'ZM']  sea routes: []
+Malaysia (MY)
+  climate: [('rainforest', 0.98), ('monsoon', 0.01)]
+  land: []
+  rivers: [] lakes: [] peak: [('Mount Kinabalu', 4101)] sea: ['South China Sea', 'Celebes Sea', 'Sulu Sea']
+  cargo: fish★★ ← a coast on the South China Sea; timber★★★ ← rainforest climate; iron★★ ← Mount Kinabalu (4,101 m), mountains; stone★★ ← mountains up to 4,101 m (Mount Kinabalu); spice★★★ ← pepper farms in Sarawak
+  land links: ['BN', 'ID', 'TH']  sea routes: ['MM', 'PH', 'SG', 'VN']
+Maldives (MV)
+  climate: [('tropical', 1)]
+  land: []
+  rivers: [] lakes: [] peak: [] sea: ['Indian Ocean', 'Arabian Sea', 'Laccadive Sea']
+  cargo: fish★★★ ← an island nation on the Indian Ocean
+  land links: []  sea routes: ['IN', 'LK']
+Mali (ML)
+  climate: [('hot desert', 0.72), ('dry grassland', 0.17), ('savanna', 0.1)]
+  land: [('desert', 'Sahara'), ('steppe', 'Sahel'), ('desert', 'El Djouf'), ('desert', 'Erg Chech')]
+  rivers: ['Niger', 'Bafing', 'Senegal'] lakes: [] peak: [('Mount Hombori', 1155)] sea: []
+  cargo: stone★ ← hills up to 1,155 m (Mount Hombori); grain★★ ← the Sahel, grassland; spice★★★ ← the Sahara, desert salt
+  land links: ['BF', 'CI', 'DZ', 'GN', 'MR', 'NE', 'SN']  sea routes: []
+Malta (MT)
+  climate: [('Mediterranean', 1)]
+  land: []
+  rivers: [] lakes: [] peak: [('Dingli Cliffs', 253)] sea: ['Mediterranean Sea']
+  cargo: fish★★★ ← an island nation on the Mediterranean Sea
+  land links: []  sea routes: ['IT', 'LY', 'TN']
+Marshall Islands (MH)
+  climate: [('tropical', 1)]
+  land: []
+  rivers: [] lakes: [] peak: [] sea: ['Pacific Ocean']
+  cargo: fish★★★ ← an island nation on the Pacific Ocean
+  land links: []  sea routes: ['FM', 'KI', 'NR']
+Mauritania (MR)
+  climate: [('hot desert', 0.99)]
+  land: [('desert', 'Sahara'), ('steppe', 'Sahel'), ('desert', 'El Djouf'), ('depression', 'Aoukâr'), ('desert', 'Trarza')]
+  rivers: ['Senegal'] lakes: [] peak: [('Kdeyyat ej Joul', 915)] sea: ['Atlantic Ocean']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; grain★ ← the Sahel, grassland; spice★★★ ← the Sahara, desert salt
+  land links: ['DZ', 'ML', 'SN']  sea routes: ['CV', 'ES', 'GM', 'GN', 'GW', 'MA']
+Mauritius (MU)
+  climate: [('tropical', 1)]
+  land: []
+  rivers: [] lakes: [] peak: [('Piton de la Petite Rivière Noire', 828)] sea: ['Indian Ocean']
+  cargo: fish★★★ ← an island nation on the Indian Ocean
+  land links: []  sea routes: ['MG', 'SC']
+Mexico (MX)
+  climate: [('dry grassland', 0.37), ('savanna', 0.18), ('hot desert', 0.17)]
+  land: [('plateau', 'Mexican Plateau'), ('range', 'Sierra Madre Occidental'), ('range', 'Sierra Madre del Sur'), ('desert', 'Chihuahuan Desert'), ('range', 'Sierra Madre Oriental')]
+  rivers: ['Rio Grande'] lakes: ['Laguna Madre', 'Lake Chapala'] peak: [('Pico de Orizaba', 5636)] sea: ['Pacific Ocean', 'Caribbean Sea', 'Gulf of Mexico']
+  cargo: fish★★ ← a coast on the Pacific Ocean; iron★★★ ← the Sierra Madre Occidental, mountains; stone★★★ ← the Sierra Madre Occidental, mountains; grain★★ ← dry grassland (steppe); spice★★★ ← vanilla first came from Mexico
+  land links: ['BZ', 'GT', 'US']  sea routes: ['CU', 'HN', 'SV']
+Micronesia (FM)
+  climate: [('tropical', 1)]
+  land: []
+  rivers: [] lakes: [] peak: [('Mount Nanlaud', 791)] sea: ['Pacific Ocean', 'Philippine Sea']
+  cargo: fish★★★ ← an island nation on the Pacific Ocean
+  land links: []  sea routes: ['MH', 'NR', 'PG', 'PW', 'SB']
+Moldova (MD)
+  climate: [('warm and humid', 0.84), ('mild and rainy', 0.16)]
+  land: [('steppe', 'Pontic–Caspian Steppe')]
+  rivers: ['Dniester'] lakes: [] peak: [('Bălănești Hill', 429)] sea: []
+  cargo: timber★ ← warm, humid forest climate; grain★★★ ← the Pontic–Caspian Steppe, grassland
+  land links: ['RO', 'UA']  sea routes: []
+Monaco (MC)
+  climate: [('Mediterranean', 0.5), ('mild and rainy', 0.47), ('taiga', 0.03)]
+  land: []
+  rivers: [] lakes: [] peak: [('Mont Agel', 140)] sea: ['Mediterranean Sea']
+  cargo: fish★★ ← a coast on the Mediterranean Sea
+  land links: ['FR']  sea routes: ['ES', 'IT']
+Mongolia (MN)
+  climate: [('cold desert', 0.39), ('dry grassland', 0.35), ('taiga', 0.2)]
+  land: [('plateau', 'Mongolian Plateau'), ('desert', 'Gobi Desert'), ('range', 'Altai Mountains'), ('range', 'Khangai Mountains'), ('range', 'Khentii Mountains')]
+  rivers: ['Selenga'] lakes: ['Lake Uvs', 'Lake Khövsgöl', 'Lake Khar-Us'] peak: [('Tavan Bogd', 4374)] sea: []
+  cargo: timber★ ← taiga (northern forest) climate; iron★★★ ← the Altai Mountains, mountains; stone★★★ ← the Altai Mountains, mountains; grain★ ← dry grassland (steppe); spice★ ← the Gobi Desert, desert salt
+  land links: ['CN', 'RU']  sea routes: []
+Montenegro (ME)
+  climate: [('mild and rainy', 0.48), ('cold winter', 0.29), ('Mediterranean', 0.16)]
+  land: [('range', 'Dinaric Alps')]
+  rivers: [] lakes: [] peak: [('Durmitor', 2522)] sea: ['Adriatic Sea']
+  cargo: fish★★ ← a coast on the Adriatic Sea; timber★★ ← cool, rainy forest climate; iron★★★ ← the Dinaric Alps, mountains; stone★★★ ← the Dinaric Alps, mountains; grain★ ← a farming climate (warm summers, enough rain)
+  land links: ['AL', 'BA', 'HR', 'RS']  sea routes: ['GR', 'IT', 'SI']
+Morocco (MA)
+  climate: [('hot desert', 0.53), ('Mediterranean', 0.22), ('dry grassland', 0.18)]
+  land: [('range', 'Atlas Mountains'), ('desert', 'Sahara'), ('range', 'Anti-Atlas'), ('range', 'High Atlas'), ('desert', 'Hamada du Draa')]
+  rivers: [] lakes: [] peak: [('Jbel Toubkal', 4165)] sea: ['Atlantic Ocean', 'Strait of Gibraltar']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; iron★★★ ← the Atlas Mountains, mountains; stone★★★ ← the Atlas Mountains, mountains; grain★ ← a farming climate (warm summers, enough rain); spice★★ ← the Sahara, desert salt
+  land links: ['DZ']  sea routes: ['ES', 'MR', 'PT']
+Mozambique (MZ)
+  climate: [('savanna', 0.69), ('dry grassland', 0.24), ('warm, dry winter', 0.07)]
+  land: [('range', 'Mount Nyangani'), ('range', 'Lebombo Mountains'), ('delta', 'Zambezi Delta')]
+  rivers: ['Zambezi', 'Limpopo'] lakes: [] peak: [('Monte Binga', 2436)] sea: ['Indian Ocean', 'Mozambique Channel']
+  cargo: fish★★ ← a coast on the Indian Ocean; iron★ ← the Mount Nyangani, mountains; stone★★ ← the Mount Nyangani, mountains; grain★★ ← savanna grassland
+  land links: ['MW', 'SZ', 'TZ', 'ZA', 'ZM', 'ZW']  sea routes: ['KM', 'MG']
+Myanmar (MM)
+  climate: [('warm, dry winter', 0.33), ('savanna', 0.3), ('monsoon', 0.22)]
+  land: [('plateau', 'Shan Plateau'), ('range', 'Arakan Mountains'), ('delta', 'Irrawaddy Delta'), ('range', 'Naga Hills'), ('range', 'Chin Hills')]
+  rivers: ['Mekong', 'Irrawaddy', 'Salween'] lakes: [] peak: [('Hkakabo Razi', 5881)] sea: ['Bay of Bengal', 'Andaman Sea', 'Gulf of Thailand']
+  cargo: fish★★ ← a coast on the Bay of Bengal; timber★ ← rainforest climate; iron★★★ ← the Arakan Mountains, mountains; stone★★ ← the Arakan Mountains, mountains; grain★ ← a farming climate (warm summers, enough rain)
+  land links: ['BD', 'CN', 'IN', 'LA', 'TH']  sea routes: ['KH', 'MY', 'VN']
+Namibia (NA)
+  climate: [('hot desert', 0.49), ('dry grassland', 0.4), ('cold desert', 0.12)]
+  land: [('desert', 'Kalahari Desert'), ('desert', 'Namib Desert'), ('range', 'Karas Mountains'), ('plateau', 'Khomas Highland'), ('saltflat', 'Etosha Pan')]
+  rivers: ['Orange', 'Cubango'] lakes: [] peak: [('Brandberg', 2579)] sea: ['Atlantic Ocean']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; iron★ ← the Karas Mountains, mountains; stone★★ ← the Karas Mountains, mountains; grain★ ← dry grassland (steppe); spice★★★ ← the Etosha Pan, a salt flat
+  land links: ['AO', 'BW', 'ZA', 'ZM']  sea routes: []
+Nauru (NR)
+  climate: [('tropical', 1)]
+  land: []
+  rivers: [] lakes: [] peak: [] sea: ['Pacific Ocean']
+  cargo: fish★★★ ← an island nation on the Pacific Ocean
+  land links: []  sea routes: ['FM', 'MH', 'SB']
+Nepal (NP)
+  climate: [('warm, dry winter', 0.52), ('highland', 0.23), ('tundra', 0.19)]
+  land: [('range', 'Himalayas'), ('plateau', 'Tibetan Plateau'), ('range', 'Siwalik Hills'), ('plain', 'Indo-Gangetic Plain')]
+  rivers: [] lakes: [] peak: [('Mount Everest', 8848)] sea: []
+  cargo: iron★★★ ← the Himalayas, mountains; stone★★★ ← the Himalayas, mountains; grain★ ← the Indo-Gangetic Plain, plains
+  land links: ['CN', 'IN']  sea routes: []
+Netherlands (NL)
+  climate: [('mild and rainy', 1.0)]
+  land: [('plain', 'North European Plain')]
+  rivers: ['Rhine'] lakes: ['Lake IJsselmeer'] peak: [('Vaalserberg', 321)] sea: ['North Sea']
+  cargo: fish★★ ← a coast on the North Sea; timber★ ← cool, rainy forest climate; grain★★ ← the North European Plain, plains
+  land links: ['BE', 'DE']  sea routes: ['DK', 'FR', 'GB']
+New Zealand (NZ)
+  climate: [('mild and rainy', 0.95), ('tundra', 0.04)]
+  land: [('range', 'Southern Alps'), ('plateau', 'North Island Volcanic Plateau')]
+  rivers: ['Waikato', 'Clutha', 'Whanganui'] lakes: ['Lake Taupō', 'Lake Wakatipu', 'Lake Wānaka'] peak: [('Aoraki / Mount Cook', 3754)] sea: ['Pacific Ocean', 'Indian Ocean', 'Tasman Sea']
+  cargo: fish★★★ ← an island nation on the Pacific Ocean; timber★ ← cool, rainy forest climate; iron★★ ← the Southern Alps, mountains; stone★★ ← the Southern Alps, mountains
+  land links: []  sea routes: ['AU', 'FJ', 'TO']
+Nicaragua (NI)
+  climate: [('monsoon', 0.57), ('savanna', 0.38), ('rainforest', 0.04)]
+  land: []
+  rivers: [] lakes: ['Lake Nicaragua', 'Lake Managua'] peak: [('Mogotón', 2106)] sea: ['Pacific Ocean', 'Caribbean Sea']
+  cargo: fish★★ ← a coast on the Pacific Ocean; timber★★★ ← rainforest climate; stone★★ ← mountains up to 2,106 m (Mogotón)
+  land links: ['CR', 'HN']  sea routes: ['BZ', 'CO', 'GT', 'PA', 'SV']
+Niger (NE)
+  climate: [('hot desert', 0.94), ('dry grassland', 0.06)]
+  land: [('desert', 'Sahara'), ('steppe', 'Sahel'), ('desert', 'Ténéré Desert'), ('depression', 'Bodélé Depression'), ('range', 'Aïr Mountains')]
+  rivers: ['Niger'] lakes: [] peak: [('Monts Bagzane', 2022)] sea: []
+  cargo: iron★ ← the Aïr Mountains, mountains; stone★★ ← the Aïr Mountains, mountains; grain★★ ← the Sahel, grassland; spice★★★ ← the Sahara, desert salt
+  land links: ['BF', 'BJ', 'DZ', 'LY', 'ML', 'NG', 'TD']  sea routes: []
+Nigeria (NG)
+  climate: [('savanna', 0.66), ('dry grassland', 0.22), ('monsoon', 0.07)]
+  land: [('plateau', 'Adamawa Plateau'), ('plateau', 'Jos Plateau')]
+  rivers: ['Niger', 'Benue'] lakes: [] peak: [('Chappal Waddi', 2419)] sea: ['Gulf of Guinea']
+  cargo: fish★★ ← a coast on the Gulf of Guinea; stone★★ ← the Adamawa Plateau, rocky uplands; grain★★ ← savanna grassland
+  land links: ['BJ', 'CM', 'NE', 'TD']  sea routes: ['GA', 'GH', 'GQ', 'ST', 'TG']
+North Korea (KP)
+  climate: [('cold winter', 0.87), ('taiga', 0.12)]
+  land: [('range', 'Hamgyong Mountains')]
+  rivers: [] lakes: [] peak: [('Baekdu Mountain', 2744)] sea: ['Sea of Japan', 'Yellow Sea']
+  cargo: fish★★ ← a coast on the Sea of Japan; timber★★ ← cool, rainy forest climate; iron★★★ ← the Hamgyong Mountains, mountains; stone★★★ ← the Hamgyong Mountains, mountains; grain★★★ ← a farming climate (warm summers, enough rain)
+  land links: ['CN', 'KR', 'RU']  sea routes: ['JP']
+North Macedonia (MK)
+  climate: [('mild and rainy', 0.43), ('warm and humid', 0.37), ('Mediterranean', 0.11)]
+  land: []
+  rivers: [] lakes: [] peak: [('Korab', 2764)] sea: []
+  cargo: timber★ ← cool, rainy forest climate; iron★ ← Korab (2,764 m), mountains; stone★★ ← mountains up to 2,764 m (Korab); grain★★ ← a farming climate (warm summers, enough rain)
+  land links: ['AL', 'BG', 'GR', 'RS']  sea routes: []
+Norway (NO)
+  climate: [('taiga', 0.56), ('tundra', 0.25), ('mild and rainy', 0.14)]
+  land: [('range', 'Scandinavian Mountains'), ('plateau', 'Hardangervidda'), ('plateau', 'Finnmarksvidda')]
+  rivers: [] lakes: [] peak: [('Galdhøpiggen', 2469)] sea: ['Arctic Ocean', 'Norwegian Sea', 'Greenland Sea']
+  cargo: fish★★ ← a coast on the Arctic Ocean; timber★★★ ← taiga (northern forest) climate; iron★★★ ← the Scandinavian Mountains, mountains; stone★★★ ← the Scandinavian Mountains, mountains
+  land links: ['FI', 'RU', 'SE']  sea routes: ['DE', 'DK', 'GB', 'IS']
+Oman (OM)
+  climate: [('hot desert', 1.0)]
+  land: [('desert', "Rub' al Khali"), ('range', 'Al Hajar Mountains'), ('desert', 'Wahiba Sands')]
+  rivers: [] lakes: [] peak: [('Jebel Shams', 3035)] sea: ['Arabian Sea', 'Persian Gulf', 'Gulf of Oman']
+  cargo: fish★★ ← a coast on the Arabian Sea; iron★★ ← the Al Hajar Mountains, mountains; stone★★ ← the Al Hajar Mountains, mountains; spice★★★ ← the Rub' al Khali, desert salt
+  land links: ['AE', 'SA', 'YE']  sea routes: ['IR', 'PK', 'QA']
+Pakistan (PK)
+  climate: [('hot desert', 0.63), ('dry grassland', 0.19), ('warm, dry winter', 0.04)]
+  land: [('range', 'Hindu Kush'), ('desert', 'Thar Desert'), ('plateau', 'Tibetan Plateau'), ('range', 'Sulaiman Mountains'), ('range', 'Central Makran Range')]
+  rivers: ['Indus', 'Chenab', 'Sutlej'] lakes: [] peak: [('K2', 8611)] sea: ['Arabian Sea', 'Gulf of Oman']
+  cargo: fish★★ ← a coast on the Arabian Sea; iron★★★ ← the Hindu Kush, mountains; stone★★ ← the Hindu Kush, mountains; spice★★ ← the Thar Desert, desert salt
+  land links: ['AF', 'CN', 'IN', 'IR']  sea routes: ['OM']
+Palau (PW)
+  climate: [('tropical', 1)]
+  land: []
+  rivers: [] lakes: [] peak: [('Mount Ngerchelchuus', 242)] sea: ['Pacific Ocean', 'Philippine Sea']
+  cargo: fish★★★ ← an island nation on the Pacific Ocean
+  land links: []  sea routes: ['FM', 'ID', 'PH']
+Palestine (PS) [NEUTRAL]
+  climate: [('Mediterranean', 0.7), ('dry grassland', 0.28), ('hot desert', 0.03)]
+  land: []
+  rivers: ['Jordan'] lakes: [] peak: [] sea: ['Mediterranean Sea']
+  cargo: fish★★ ← a coast on the Mediterranean Sea; grain★★★ ← a farming climate (warm summers, enough rain)
+  land links: ['EG', 'IL', 'JO']  sea routes: []
+Panama (PA)
+  climate: [('monsoon', 0.48), ('savanna', 0.24), ('rainforest', 0.24)]
+  land: []
+  rivers: [] lakes: [] peak: [('Barú Volcano', 3475)] sea: ['Pacific Ocean', 'Caribbean Sea', 'Gulf of Panama']
+  cargo: fish★★ ← a coast on the Pacific Ocean; timber★★★ ← rainforest climate; iron★★ ← Barú Volcano (3,475 m), mountains; stone★★ ← mountains up to 3,475 m (Barú Volcano)
+  land links: ['CO', 'CR']  sea routes: ['NI', 'VE']
+Papua New Guinea (PG)
+  climate: [('rainforest', 0.84), ('mild and rainy', 0.09), ('monsoon', 0.06)]
+  land: [('range', 'New Guinea Highlands'), ('range', 'Owen Stanley Range')]
+  rivers: [] lakes: [] peak: [('Mount Wilhelm', 4509)] sea: ['Pacific Ocean', 'Coral Sea', 'Arafura Sea']
+  cargo: fish★★ ← a coast on the Pacific Ocean; timber★★★ ← most of Papua New Guinea is rainforest; iron★★★ ← the New Guinea Highlands, mountains; stone★★ ← the New Guinea Highlands, mountains
+  land links: ['ID']  sea routes: ['AU', 'FM', 'SB']
+Paraguay (PY)
+  climate: [('savanna', 0.37), ('warm and humid', 0.36), ('dry grassland', 0.18)]
+  land: [('plain', 'Gran Chaco'), ('plain', 'Chaco Boreal'), ('plateau', 'Brazilian Highlands')]
+  rivers: ['Paraná'] lakes: [] peak: [('Cerro Tres Kandú', 842)] sea: []
+  cargo: timber★ ← warm, humid forest climate; stone★★ ← the Brazilian Highlands, rocky uplands; grain★★★ ← the Gran Chaco, plains
+  land links: ['AR', 'BO', 'BR']  sea routes: []
+Peru (PE)
+  climate: [('rainforest', 0.41), ('tundra', 0.16), ('monsoon', 0.1)]
+  land: [('basin', 'Amazon Basin'), ('range', 'Andes'), ('foothills', 'Amazon rainforest edge (Selva)'), ('range', 'Cordillera Blanca'), ('range', 'Cordillera Oriental')]
+  rivers: ['Ucayali', 'Amazon', 'Marañón'] lakes: ['Lake Titicaca'] peak: [('Huascarán', 6768)] sea: ['Pacific Ocean']
+  cargo: fish★★ ← a coast on the Pacific Ocean; timber★★★ ← rainforest climate; iron★★★ ← the Andes, mountains; stone★★★ ← the Andes, mountains
+  land links: ['BO', 'BR', 'CL', 'CO', 'EC']  sea routes: []
+Philippines (PH)
+  climate: [('rainforest', 0.63), ('monsoon', 0.29), ('savanna', 0.07)]
+  land: []
+  rivers: [] lakes: [] peak: [('Mount Apo', 2954)] sea: ['Philippine Sea', 'South China Sea', 'Celebes Sea']
+  cargo: fish★★★ ← an island nation on the Philippine Sea; timber★★★ ← rainforest climate; iron★ ← Mount Apo (2,954 m), mountains; stone★★ ← mountains up to 2,954 m (Mount Apo)
+  land links: []  sea routes: ['BN', 'ID', 'JP', 'MY', 'PW']
+Poland (PL)
+  climate: [('mild and rainy', 0.93), ('cold winter', 0.07)]
+  land: [('plain', 'North European Plain'), ('range', 'Carpathian Mountains'), ('range', 'Tatra Mountains'), ('range', 'Sudetes Mountains')]
+  rivers: ['Oder', 'Vistula'] lakes: ['Vistula Lagoon'] peak: [('Sněžka', 1603)] sea: ['Baltic Sea']
+  cargo: fish★★ ← a coast on the Baltic Sea; timber★ ← cool, rainy forest climate; iron★★ ← the Carpathian Mountains, mountains; stone★★ ← the Carpathian Mountains, mountains; grain★ ← the North European Plain, plains
+  land links: ['BY', 'CZ', 'DE', 'LT', 'RU', 'SK', 'UA']  sea routes: ['DK', 'EE', 'LV', 'SE']
+Portugal (PT)
+  climate: [('Mediterranean', 1.0)]
+  land: []
+  rivers: ['Tagus', 'Douro'] lakes: [] peak: [('Mount Pico', 2351)] sea: ['Atlantic Ocean']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; stone★★ ← mountains up to 2,351 m (Mount Pico); grain★★★ ← a farming climate (warm summers, enough rain)
+  land links: ['ES']  sea routes: ['MA']
+Qatar (QA)
+  climate: [('hot desert', 1.0)]
+  land: []
+  rivers: [] lakes: [] peak: [] sea: ['Persian Gulf']
+  cargo: fish★★ ← a coast on the Persian Gulf; spice★★★ ← desert salt pans
+  land links: ['SA']  sea routes: ['AE', 'BH', 'IR', 'KW', 'OM']
+Republic of the Congo (CG)
+  climate: [('savanna', 0.64), ('monsoon', 0.28), ('rainforest', 0.08)]
+  land: [('basin', 'Congo Basin')]
+  rivers: ['Congo', 'Ubangi', 'Sangha'] lakes: [] peak: [('Mont Nabemba', 1020)] sea: ['Atlantic Ocean']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; timber★★ ← rainforest climate; stone★ ← hills up to 1,020 m (Mont Nabemba); grain★ ← savanna grassland
+  land links: ['AO', 'CD', 'CF', 'CM', 'GA']  sea routes: ['GQ']
+Romania (RO)
+  climate: [('warm and humid', 0.37), ('mild and rainy', 0.34), ('cold winter', 0.23)]
+  land: [('range', 'Carpathian Mountains'), ('range', 'Southern Carpathians'), ('steppe', 'Pontic–Caspian Steppe'), ('plain', 'Great Hungarian Plain'), ('delta', 'Danube Delta')]
+  rivers: ['Danube'] lakes: [] peak: [('Moldoveanu Peak', 2543)] sea: ['Black Sea']
+  cargo: fish★★ ← a coast on the Black Sea; timber★★ ← cool, rainy forest climate; iron★★★ ← the Carpathian Mountains, mountains; stone★★★ ← the Carpathian Mountains, mountains; grain★★ ← the Pontic–Caspian Steppe, grassland
+  land links: ['BG', 'HU', 'MD', 'RS', 'UA']  sea routes: ['RU', 'TR']
+Russia (RU)
+  climate: [('taiga', 0.66), ('cold winter', 0.24), ('tundra', 0.07)]
+  land: [('plateau', 'Central Siberian Plateau'), ('lowland', 'West Siberian Plain'), ('plain', 'North European Plain'), ('steppe', 'Pontic–Caspian Steppe'), ('range', 'Yablonoi Mountains')]
+  rivers: ['Lena', 'Ob', 'Irtysh'] lakes: ['Lake Onega', 'Lake Taymyr'] peak: [('Mount Elbrus', 5642)] sea: ['Arctic Ocean', 'Pacific Ocean', 'Black Sea']
+  cargo: fish★★ ← a coast on the Arctic Ocean; timber★★★ ← taiga (northern forest) climate; iron★★★ ← the Yablonoi Mountains, mountains; stone★★ ← the Yablonoi Mountains, mountains; grain★ ← the North European Plain, plains
+  land links: ['AZ', 'BY', 'CN', 'EE', 'FI', 'GE', 'KP', 'KZ', 'LT', 'LV', 'MN', 'NO', 'PL', 'UA']  sea routes: ['BG', 'DE', 'DK', 'IR', 'JP', 'RO', 'SE', 'TR', 'US']
+Rwanda (RW)
+  climate: [('savanna', 0.69), ('mild and rainy', 0.23), ('highland', 0.08)]
+  land: [('valley', 'Great Rift Valley')]
+  rivers: ['Kagera'] lakes: ['Lake Kivu'] peak: [('Mount Karisimbi', 4519)] sea: []
+  cargo: iron★★ ← Mount Karisimbi (4,519 m), mountains; stone★★ ← mountains up to 4,519 m (Mount Karisimbi); grain★ ← savanna grassland
+  land links: ['BI', 'CD', 'TZ', 'UG']  sea routes: []
+Saint Kitts and Nevis (KN)
+  climate: [('monsoon', 1.0)]
+  land: []
+  rivers: [] lakes: [] peak: [('Mount Misery', 1156)] sea: ['Caribbean Sea']
+  cargo: fish★★★ ← an island nation on the Caribbean Sea; timber★ ← rainforest climate; stone★ ← hills up to 1,156 m (Mount Misery)
+  land links: []  sea routes: ['AG', 'DM', 'LC', 'VC', 'VE']
+Saint Lucia (LC)
+  climate: [('tropical', 1)]
+  land: []
+  rivers: [] lakes: [] peak: [('Mount Gimie', 950)] sea: ['Caribbean Sea']
+  cargo: fish★★★ ← an island nation on the Caribbean Sea
+  land links: []  sea routes: ['AG', 'BB', 'DM', 'GD', 'KN', 'TT', 'VC', 'VE']
+Saint Vincent and the Grenadines (VC)
+  climate: [('tropical', 1)]
+  land: []
+  rivers: [] lakes: [] peak: [('La Soufrière', 1234)] sea: ['Caribbean Sea']
+  cargo: fish★★★ ← an island nation on the Caribbean Sea; stone★ ← hills up to 1,234 m (La Soufrière)
+  land links: []  sea routes: ['AG', 'BB', 'DM', 'GD', 'KN', 'LC', 'TT', 'VE']
+Samoa (WS)
+  climate: [('tropical', 1)]
+  land: []
+  rivers: [] lakes: [] peak: [('Silisili', 1858)] sea: ['Pacific Ocean']
+  cargo: fish★★★ ← an island nation on the Pacific Ocean; stone★ ← mountains up to 1,858 m (Silisili)
+  land links: []  sea routes: ['FJ', 'KI', 'TO']
+San Marino (SM)
+  climate: [('warm and humid', 0.67), ('mild and rainy', 0.33)]
+  land: []
+  rivers: [] lakes: [] peak: [('Monte Titano', 739)] sea: []
+  cargo: stone★ ← Mount Titano, the mountain San Marino is built on
+  land links: ['IT']  sea routes: []
+Saudi Arabia (SA)
+  climate: [('hot desert', 0.99)]
+  land: [('desert', "Rub' al Khali"), ('range', 'Hejaz Mountains'), ('range', 'Asir Mountains'), ('desert', 'Nafud Desert'), ('plain', 'Tihāmah')]
+  rivers: [] lakes: [] peak: [('Jabal Sawda', 3000)] sea: ['Red Sea', 'Persian Gulf']
+  cargo: fish★★ ← a coast on the Red Sea; iron★★ ← the Hejaz Mountains, mountains; stone★★ ← the Hejaz Mountains, mountains; spice★★★ ← the Rub' al Khali, desert salt
+  land links: ['AE', 'IQ', 'JO', 'KW', 'OM', 'QA', 'YE']  sea routes: ['BH', 'DJ', 'EG', 'ER', 'IR', 'SD']
+Senegal (SN)
+  climate: [('dry grassland', 0.53), ('savanna', 0.24), ('hot desert', 0.23)]
+  land: [('steppe', 'Sahel'), ('desert', 'Sahara')]
+  rivers: ['Senegal'] lakes: [] peak: [] sea: ['Atlantic Ocean']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; grain★★ ← the Sahel, grassland; spice★ ← the Sahara, desert salt
+  land links: ['GM', 'GN', 'GW', 'ML', 'MR']  sea routes: ['BR', 'CI', 'CV', 'LR', 'SL']
+Serbia (RS)
+  climate: [('warm and humid', 0.56), ('mild and rainy', 0.4), ('cold winter', 0.04)]
+  land: [('range', 'Dinaric Alps'), ('plain', 'Great Hungarian Plain')]
+  rivers: ['Danube', 'Tisza'] lakes: [] peak: [('Midžor', 2168)] sea: []
+  cargo: timber★ ← warm, humid forest climate; iron★★★ ← the Dinaric Alps, mountains; stone★★ ← the Dinaric Alps, mountains; grain★★★ ← the Great Hungarian Plain, plains
+  land links: ['BA', 'BG', 'HR', 'HU', 'ME', 'MK', 'RO']  sea routes: []
+Seychelles (SC)
+  climate: [('tropical', 1)]
+  land: []
+  rivers: [] lakes: [] peak: [('Morne Seychellois', 905)] sea: ['Indian Ocean']
+  cargo: fish★★★ ← an island nation on the Indian Ocean
+  land links: []  sea routes: ['KM', 'MG', 'MU']
+Sierra Leone (SL)
+  climate: [('savanna', 0.64), ('monsoon', 0.36)]
+  land: [('range', 'Loma Mountains')]
+  rivers: [] lakes: [] peak: [('Mount Bintumani', 1945)] sea: ['Atlantic Ocean']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; timber★★ ← rainforest climate; iron★★ ← the Loma Mountains, mountains; stone★★ ← the Loma Mountains, mountains; grain★ ← savanna grassland
+  land links: ['GN', 'LR']  sea routes: ['CI', 'GM', 'GW', 'SN']
+Singapore (SG)
+  climate: [('rainforest', 1.0)]
+  land: []
+  rivers: [] lakes: [] peak: [('Bukit Timah', 176)] sea: ['Singapore Strait', 'Strait of Malacca', 'South China Sea']
+  cargo: fish★★★ ← an island nation on the Singapore Strait; timber★ ← rainforest climate
+  land links: []  sea routes: ['ID', 'MY', 'TH']
+Slovakia (SK)
+  climate: [('mild and rainy', 0.56), ('cold winter', 0.38), ('taiga', 0.06)]
+  land: [('range', 'Carpathian Mountains'), ('range', 'Tatra Mountains')]
+  rivers: ['Danube'] lakes: [] peak: [('Gerlachovský štít', 2655)] sea: []
+  cargo: timber★★ ← cool, rainy forest climate; iron★★★ ← the Carpathian Mountains, mountains; stone★★★ ← the Carpathian Mountains, mountains
+  land links: ['AT', 'CZ', 'HU', 'PL', 'UA']  sea routes: []
+Slovenia (SI)
+  climate: [('mild and rainy', 0.89), ('cold winter', 0.04), ('taiga', 0.04)]
+  land: [('range', 'Dinaric Alps'), ('range', 'Alps')]
+  rivers: ['Mur'] lakes: [] peak: [('Triglav', 2864)] sea: ['Adriatic Sea']
+  cargo: fish★★ ← a coast on the Adriatic Sea; timber★★★ ← most of Slovenia is forest; iron★★★ ← the Alps, mountains; stone★★★ ← the Alps, mountains
+  land links: ['AT', 'HR', 'HU', 'IT']  sea routes: ['BA', 'ME']
+Solomon Islands (SB)
+  climate: [('rainforest', 1.0)]
+  land: []
+  rivers: [] lakes: [] peak: [('Mount Popomanaseu', 2335)] sea: ['Pacific Ocean', 'Coral Sea', 'Solomon Sea']
+  cargo: fish★★★ ← an island nation on the Pacific Ocean; timber★★★ ← most of the Solomon Islands is rainforest; stone★★ ← mountains up to 2,335 m (Mount Popomanaseu)
+  land links: []  sea routes: ['FM', 'NR', 'PG', 'TV', 'VU']
+Somalia (SO)
+  climate: [('hot desert', 0.58), ('dry grassland', 0.41), ('savanna', 0.01)]
+  land: [('range', 'Ogo Mountains')]
+  rivers: ['Jubba'] lakes: [] peak: [] sea: ['Indian Ocean', 'Arabian Sea', 'Gulf of Aden']
+  cargo: fish★★ ← a coast on the Indian Ocean; iron★ ← the Ogo Mountains, mountains; stone★ ← the Ogo Mountains, mountains; grain★ ← dry grassland (steppe); spice★★ ← desert salt pans
+  land links: ['DJ', 'ET', 'KE']  sea routes: ['TZ', 'YE']
+South Africa (ZA)
+  climate: [('dry grassland', 0.44), ('hot desert', 0.18), ('highland', 0.12)]
+  land: [('range', 'Drakensberg Mountains'), ('desert', 'Kalahari Desert'), ('plateau', 'Karoo'), ('plateau', 'Great Karoo'), ('range', 'Witwatersrand')]
+  rivers: ['Orange', 'Vaal'] lakes: [] peak: [('Mafadi', 3451)] sea: ['Indian Ocean', 'Atlantic Ocean', 'Mozambique Channel']
+  cargo: fish★★ ← a coast on the Indian Ocean; iron★★ ← the Drakensberg Mountains, mountains; stone★★★ ← the Drakensberg Mountains, mountains; grain★ ← dry grassland (steppe)
+  land links: ['BW', 'LS', 'MZ', 'NA', 'SZ', 'ZW']  sea routes: []
+South Korea (KR)
+  climate: [('cold winter', 0.41), ('warm, dry winter', 0.38), ('warm and humid', 0.2)]
+  land: []
+  rivers: [] lakes: [] peak: [('Hallasan', 1950)] sea: ['Sea of Japan', 'Yellow Sea', 'East China Sea']
+  cargo: fish★★ ← a coast on the Sea of Japan; timber★★★ ← most of South Korea is forested hills; stone★ ← mountains up to 1,950 m (Hallasan); grain★★★ ← a farming climate (warm summers, enough rain)
+  land links: ['KP']  sea routes: ['CN', 'JP']
+South Sudan (SS)
+  climate: [('savanna', 0.65), ('dry grassland', 0.35)]
+  land: [('basin', 'Congo Basin'), ('steppe', 'Sahel'), ('desert', 'Sahara')]
+  rivers: ['White Nile', 'Bahr el Zeraf'] lakes: [] peak: [('Kinyeti', 3187)] sea: []
+  cargo: iron★★ ← Kinyeti (3,187 m), mountains; stone★★ ← mountains up to 3,187 m (Kinyeti); grain★★ ← the Sahel, grassland
+  land links: ['CD', 'CF', 'ET', 'KE', 'SD', 'UG']  sea routes: []
+Spain (ES)
+  climate: [('Mediterranean', 0.67), ('dry grassland', 0.15), ('mild and rainy', 0.13)]
+  land: [('range', 'Sierra Morena'), ('range', 'Cantabrian Mountains'), ('range', 'Sierra Nevada'), ('range', 'Pyrenees')]
+  rivers: ['Ebro', 'Tagus', 'Douro'] lakes: [] peak: [('Teide', 3718)] sea: ['Atlantic Ocean', 'Mediterranean Sea', 'Bay of Biscay']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; iron★★ ← the Pyrenees, mountains; stone★★ ← the Pyrenees, mountains; grain★★★ ← a farming climate (warm summers, enough rain)
+  land links: ['AD', 'FR', 'PT']  sea routes: ['DZ', 'IT', 'MA', 'MC', 'MR']
+Sri Lanka (LK)
+  climate: [('savanna', 0.42), ('rainforest', 0.29), ('monsoon', 0.28)]
+  land: []
+  rivers: [] lakes: [] peak: [('Pidurutalagala', 2524)] sea: ['Indian Ocean', 'Bay of Bengal', 'Laccadive Sea']
+  cargo: fish★★ ← a coast on the Indian Ocean; timber★★★ ← rainforest climate; iron★ ← Pidurutalagala (2,524 m), mountains; stone★★ ← mountains up to 2,524 m (Pidurutalagala); spice★★★ ← true cinnamon comes from Sri Lanka
+  land links: []  sea routes: ['IN', 'MV']
+Sudan (SD)
+  climate: [('hot desert', 0.77), ('dry grassland', 0.23)]
+  land: [('desert', 'Sahara'), ('steppe', 'Sahel'), ('desert', 'Libyan Desert'), ('desert', 'Nubian Desert'), ('plateau', 'Jabal Abyad Plateau')]
+  rivers: ['Nile', 'White Nile', 'Blue Nile'] lakes: [] peak: [('Marrah Mountains', 3042)] sea: ['Red Sea']
+  cargo: fish★★ ← a coast on the Red Sea; iron★★ ← the Marrah Mountains, mountains; stone★★ ← the Marrah Mountains, mountains; grain★★ ← the Sahel, grassland; spice★★★ ← the Sahara, desert salt
+  land links: ['CF', 'EG', 'ER', 'ET', 'LY', 'SS', 'TD']  sea routes: ['SA']
+Suriname (SR)
+  climate: [('rainforest', 0.53), ('monsoon', 0.47)]
+  land: [('plateau', 'Guiana Highlands'), ('range', 'Wilhelmina Mountains'), ('range', 'Tumuc-Humac Mountains')]
+  rivers: [] lakes: [] peak: [('Julianatop', 1230)] sea: ['Atlantic Ocean']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; timber★★★ ← almost all of Suriname is rainforest; iron★★ ← the Wilhelmina Mountains, mountains; stone★★★ ← the Wilhelmina Mountains, mountains
+  land links: ['BR', 'GY']  sea routes: ['VE']
+Sweden (SE)
+  climate: [('taiga', 0.63), ('mild and rainy', 0.28), ('cold winter', 0.06)]
+  land: [('range', 'Scandinavian Mountains')]
+  rivers: ['Dalälven'] lakes: ['Lake Vänern', 'Lake Vättern', 'Lake Mälaren'] peak: [('Kebnekaise', 2111)] sea: ['Baltic Sea', 'Gulf of Bothnia', 'Norwegian Sea']
+  cargo: fish★★ ← a coast on the Baltic Sea; timber★★★ ← about two-thirds of Sweden is forest; iron★ ← the Scandinavian Mountains, mountains; stone★★ ← the Scandinavian Mountains, mountains
+  land links: ['FI', 'NO']  sea routes: ['DE', 'DK', 'EE', 'LT', 'LV', 'PL', 'RU']
+Switzerland (CH)
+  climate: [('mild and rainy', 0.61), ('tundra', 0.26), ('taiga', 0.12)]
+  land: [('range', 'Alps'), ('range', 'Jura Mountains')]
+  rivers: ['Rhine', 'Rhône'] lakes: ['Lake Geneva'] peak: [('Monte Rosa Massif', 4634)] sea: []
+  cargo: timber★ ← cool, rainy forest climate; iron★★★ ← the Alps, mountains; stone★★★ ← the Alps, mountains
+  land links: ['AT', 'DE', 'FR', 'IT', 'LI']  sea routes: []
+Syria (SY)
+  climate: [('hot desert', 0.37), ('dry grassland', 0.34), ('Mediterranean', 0.2)]
+  land: [('desert', 'Syrian Desert')]
+  rivers: ['Euphrates'] lakes: [] peak: [('Mount Hermon', 2814)] sea: ['Mediterranean Sea']
+  cargo: fish★★ ← a coast on the Mediterranean Sea; iron★ ← Mount Hermon (2,814 m), mountains; stone★★ ← mountains up to 2,814 m (Mount Hermon); grain★★ ← dry grassland (steppe); spice★★ ← the Syrian Desert, desert salt
+  land links: ['IL', 'IQ', 'JO', 'LB', 'TR']  sea routes: ['CY', 'EG']
+São Tomé and Príncipe (ST)
+  climate: [('savanna', 1.0)]
+  land: []
+  rivers: [] lakes: [] peak: [('Pico de São Tomé', 2024)] sea: ['Atlantic Ocean', 'Gulf of Guinea']
+  cargo: fish★★★ ← an island nation on the Atlantic Ocean; stone★★ ← mountains up to 2,024 m (Pico de São Tomé)
+  land links: []  sea routes: ['CM', 'GA', 'GQ', 'NG']
+Taiwan (TW) [NEUTRAL]
+  climate: [('warm and humid', 0.3), ('mild and rainy', 0.26), ('warm, dry winter', 0.24)]
+  land: []
+  rivers: [] lakes: [] peak: [('Yushan Main Peak', 3952)] sea: ['Philippine Sea', 'South China Sea', 'Luzon Strait']
+  cargo: fish★★★ ← an island nation on the Philippine Sea; timber★ ← warm, humid forest climate; iron★★ ← Yushan Main Peak (3,952 m), mountains; stone★★ ← mountains up to 3,952 m (Yushan Main Peak); grain★★ ← a farming climate (warm summers, enough rain)
+  land links: []  sea routes: []
+Tajikistan (TJ)
+  climate: [('tundra', 0.32), ('taiga', 0.17), ('dry grassland', 0.16)]
+  land: [('range', 'Pamir Mountains')]
+  rivers: ['Panj', 'Pamir'] lakes: [] peak: [('Ismoil Somoni Peak', 7495)] sea: []
+  cargo: timber★ ← taiga (northern forest) climate; iron★★★ ← the Pamir Mountains, mountains; stone★★★ ← the Pamir Mountains, mountains; grain★ ← a farming climate (warm summers, enough rain)
+  land links: ['AF', 'CN', 'KG', 'UZ']  sea routes: []
+Tanzania (TZ)
+  climate: [('savanna', 0.75), ('dry grassland', 0.11), ('highland', 0.07)]
+  land: [('steppe', 'Iwembere Steppe'), ('steppe', 'Maasai Steppe'), ('valley', 'Great Rift Valley'), ('steppe', 'Serengeti')]
+  rivers: ['Kagera', 'Ruvuma'] lakes: ['Lake Rukwa', 'Lake Manyara'] peak: [('Mount Kilimanjaro', 5895)] sea: ['Indian Ocean', 'Mozambique Channel']
+  cargo: fish★★ ← a coast on the Indian Ocean; iron★★★ ← Mount Kilimanjaro (5,895 m), mountains; stone★★ ← mountains up to 5,895 m (Mount Kilimanjaro); grain★★★ ← the Iwembere Steppe, grassland; spice★★★ ← Zanzibar's clove farms
+  land links: ['BI', 'CD', 'KE', 'MW', 'MZ', 'RW', 'UG', 'ZM']  sea routes: ['KM', 'SO']
+Thailand (TH)
+  climate: [('savanna', 0.81), ('monsoon', 0.16), ('warm, dry winter', 0.02)]
+  land: [('plateau', 'Khorat Plateau'), ('range', 'Dângrêk Mountains')]
+  rivers: ['Mekong'] lakes: [] peak: [('Doi Inthanon', 2580)] sea: ['Andaman Sea', 'Gulf of Thailand', 'Strait of Malacca']
+  cargo: fish★★ ← a coast on the Andaman Sea; timber★ ← rainforest climate; iron★ ← the Dângrêk Mountains, mountains; stone★★ ← the Dângrêk Mountains, mountains; grain★★ ← savanna grassland
+  land links: ['KH', 'LA', 'MM', 'MY']  sea routes: ['CN', 'ID', 'SG', 'VN']
+Timor-Leste (TL)
+  climate: [('savanna', 0.98), ('highland', 0.02)]
+  land: []
+  rivers: [] lakes: [] peak: [('Tatamailau', 2986)] sea: ['Banda Sea', 'Timor Sea']
+  cargo: fish★★ ← a coast on the Banda Sea; iron★ ← Tatamailau (2,986 m), mountains; stone★★ ← mountains up to 2,986 m (Tatamailau); grain★★ ← savanna grassland
+  land links: ['ID']  sea routes: ['AU']
+Togo (TG)
+  climate: [('savanna', 1.0)]
+  land: []
+  rivers: [] lakes: [] peak: [('Mount Agou', 968)] sea: ['Gulf of Guinea']
+  cargo: fish★★ ← a coast on the Gulf of Guinea; grain★★ ← savanna grassland
+  land links: ['BF', 'BJ', 'GH']  sea routes: ['CI', 'NG']
+Tonga (TO)
+  climate: [('tropical', 1)]
+  land: []
+  rivers: [] lakes: [] peak: [('Kao', 1109)] sea: ['Pacific Ocean']
+  cargo: fish★★★ ← an island nation on the Pacific Ocean; stone★ ← hills up to 1,109 m (Kao)
+  land links: []  sea routes: ['FJ', 'NZ', 'WS']
+Trinidad and Tobago (TT)
+  climate: [('monsoon', 1.0)]
+  land: []
+  rivers: [] lakes: [] peak: [('El Cerro del Aripo', 940)] sea: ['Caribbean Sea', 'Atlantic Ocean']
+  cargo: fish★★★ ← an island nation on the Caribbean Sea; timber★★★ ← rainforest climate
+  land links: []  sea routes: ['BB', 'DM', 'GD', 'GY', 'LC', 'VC', 'VE']
+Tunisia (TN)
+  climate: [('hot desert', 0.64), ('dry grassland', 0.21), ('Mediterranean', 0.15)]
+  land: [('desert', 'Sahara'), ('range', 'Atlas Mountains'), ('desert', 'Grand Erg Oriental'), ('range', 'Nafusa Mountains')]
+  rivers: [] lakes: [] peak: [('Jebel ech Chambi', 1544)] sea: ['Mediterranean Sea']
+  cargo: fish★★ ← a coast on the Mediterranean Sea; iron★★★ ← the Atlas Mountains, mountains; stone★★★ ← the Atlas Mountains, mountains; grain★ ← a farming climate (warm summers, enough rain); spice★★ ← the Sahara, desert salt
+  land links: ['DZ', 'LY']  sea routes: ['FR', 'IT', 'MT']
+Turkmenistan (TM)
+  climate: [('cold desert', 0.77), ('dry grassland', 0.18), ('hot desert', 0.04)]
+  land: [('lowland', 'Turan Lowland'), ('desert', 'Karakum Desert'), ('range', 'Kopet Dag')]
+  rivers: ['Amu Darya'] lakes: ['Lake Sarygamysh'] peak: [('Aýrybaba', 3137)] sea: []
+  cargo: iron★★ ← the Kopet Dag, mountains; stone★★ ← the Kopet Dag, mountains; spice★★★ ← the Karakum Desert, desert salt
+  land links: ['AF', 'IR', 'KZ', 'UZ']  sea routes: []
+Tuvalu (TV)
+  climate: [('tropical', 1)]
+  land: []
+  rivers: [] lakes: [] peak: [] sea: ['Pacific Ocean']
+  cargo: fish★★★ ← an island nation on the Pacific Ocean
+  land links: []  sea routes: ['FJ', 'KI', 'SB']
+Türkiye (TR)
+  climate: [('Mediterranean', 0.59), ('cold winter', 0.25), ('dry grassland', 0.06)]
+  land: [('range', 'Pontic Mountains'), ('range', 'Taurus Mountains')]
+  rivers: ['Euphrates', 'Tigris'] lakes: ['Lake Van', 'Lake Tuz'] peak: [('Mount Ararat', 5137)] sea: ['Black Sea', 'Mediterranean Sea', 'Aegean Sea']
+  cargo: fish★★ ← a coast on the Black Sea; iron★★★ ← the Pontic Mountains, mountains; stone★★ ← the Pontic Mountains, mountains; grain★★★ ← a farming climate (warm summers, enough rain)
+  land links: ['AM', 'AZ', 'BG', 'GE', 'GR', 'IQ', 'IR', 'SY']  sea routes: ['CY', 'IL', 'JO', 'LB', 'RO', 'RU', 'UA']
+Uganda (UG)
+  climate: [('savanna', 0.79), ('monsoon', 0.09), ('rainforest', 0.07)]
+  land: [('valley', 'Great Rift Valley'), ('range', 'Rwenzori Mountains')]
+  rivers: ['White Nile'] lakes: ['Lake Kyoga', 'Lake Edward'] peak: [('Mount Stanley', 4979)] sea: []
+  cargo: timber★ ← rainforest climate; iron★★ ← the Rwenzori Mountains, mountains; stone★★ ← the Rwenzori Mountains, mountains; grain★★ ← savanna grassland
+  land links: ['CD', 'KE', 'RW', 'SS', 'TZ']  sea routes: []
+Ukraine (UA)
+  climate: [('cold winter', 0.75), ('warm and humid', 0.13), ('mild and rainy', 0.11)]
+  land: [('steppe', 'Pontic–Caspian Steppe'), ('plateau', 'Dnieper Upland'), ('plateau', 'Azov Upland')]
+  rivers: ['Dnieper', 'Dniester'] lakes: ['Lake Syvash'] peak: [('Hoverla', 2058)] sea: ['Black Sea']
+  cargo: fish★★ ← a coast on the Black Sea; timber★★ ← cool, rainy forest climate; stone★★ ← the Dnieper Upland, rocky uplands; grain★★★ ← the Pontic–Caspian Steppe, grassland
+  land links: ['BY', 'HU', 'MD', 'PL', 'RO', 'RU', 'SK']  sea routes: ['BG', 'GE', 'TR']
+United Arab Emirates (AE)
+  climate: [('hot desert', 1.0)]
+  land: [('desert', "Rub' al Khali")]
+  rivers: [] lakes: [] peak: [('Jabal Yibir', 1527)] sea: ['Persian Gulf', 'Gulf of Oman']
+  cargo: fish★★ ← a coast on the Persian Gulf; stone★ ← mountains up to 1,527 m (Jabal Yibir); spice★★★ ← the Rub' al Khali, desert salt
+  land links: ['OM', 'SA']  sea routes: ['BH', 'IR', 'QA']
+United Kingdom (GB)
+  climate: [('mild and rainy', 1.0)]
+  land: [('range', 'Cambrian Mountains')]
+  rivers: ['Thames'] lakes: ['Lough Neagh'] peak: [('Ben Nevis', 1343)] sea: ['Atlantic Ocean', 'Norwegian Sea', 'North Sea']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; timber★ ← cool, rainy forest climate; iron★ ← the Cambrian Mountains, mountains; stone★ ← the Cambrian Mountains, mountains
+  land links: ['IE']  sea routes: ['BE', 'DE', 'FR', 'IS', 'NL', 'NO']
+United States (US)
+  climate: [('warm and humid', 0.28), ('cold winter', 0.23), ('dry grassland', 0.19)]
+  land: [('plain', 'Central Lowlands'), ('plain', 'Great Plains'), ('range', 'Rocky Mountains'), ('range', 'Appalachian Mountains'), ('plain', 'Atlantic coastal plain')]
+  rivers: ['Mississippi', 'Missouri', 'Columbia'] lakes: ['Great Salt', 'Lake Iliamna'] peak: [('Denali', 6194)] sea: ['Arctic Ocean', 'Atlantic Ocean', 'Pacific Ocean']
+  cargo: fish★★ ← a coast on the Arctic Ocean; timber★ ← taiga (northern forest) climate; iron★★★ ← the Rocky Mountains, mountains; stone★★★ ← the Rocky Mountains, mountains; grain★★★ ← the Central Lowlands, plains; spice★★★ ← the Great Salt Lake Desert, a salt flat
+  land links: ['CA', 'MX']  sea routes: ['BS', 'CU', 'RU']
+Uruguay (UY)
+  climate: [('warm and humid', 0.99)]
+  land: [('range', 'Cuchilla Grande')]
+  rivers: [] lakes: ['Lagoa Mirim'] peak: [('Cerro Catedral', 514)] sea: ['Atlantic Ocean', 'Río de la Plata']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; timber★ ← warm, humid forest climate; stone★★ ← the Cuchilla Grande, hills; grain★★★ ← a farming climate (warm summers, enough rain)
+  land links: ['AR', 'BR']  sea routes: []
+Uzbekistan (UZ)
+  climate: [('cold desert', 0.68), ('dry grassland', 0.17), ('Mediterranean', 0.1)]
+  land: [('lowland', 'Turan Lowland'), ('desert', 'Kyzylkum Desert'), ('desert', 'Karakum Desert'), ('plateau', 'Ustyurt Plateau'), ('valley', 'Fergana Valley')]
+  rivers: ['Amu Darya', 'Naryn'] lakes: ['Lake Sarygamysh'] peak: [('Gora Manas', 4482)] sea: []
+  cargo: iron★★ ← Gora Manas (4,482 m), mountains; stone★★ ← the Ustyurt Plateau, rocky uplands; grain★ ← dry grassland (steppe); spice★★ ← the Kyzylkum Desert, desert salt
+  land links: ['AF', 'KG', 'KZ', 'TJ', 'TM']  sea routes: []
+Vanuatu (VU)
+  climate: [('rainforest', 0.99)]
+  land: []
+  rivers: [] lakes: [] peak: [('Mount Tabwemasana', 1877)] sea: ['Pacific Ocean', 'Coral Sea']
+  cargo: fish★★★ ← an island nation on the Pacific Ocean; timber★★★ ← rainforest climate; stone★ ← mountains up to 1,877 m (Mount Tabwemasana)
+  land links: []  sea routes: ['FJ', 'SB']
+Vatican City (VA)
+  climate: [('Mediterranean', 0.96), ('mild and rainy', 0.03), ('warm and humid', 0.02)]
+  land: []
+  rivers: [] lakes: [] peak: [] sea: []
+  cargo: stone★ ← Vatican Hill, one of the hills of Rome
+  land links: ['IT']  sea routes: []
+Venezuela (VE)
+  climate: [('savanna', 0.52), ('rainforest', 0.24), ('monsoon', 0.2)]
+  land: [('plateau', 'Guiana Highlands'), ('plain', 'Llanos'), ('range', 'Andes'), ('range', 'Cordillera Oriental'), ('range', 'Cordillera de Mérida')]
+  rivers: ['Orinoco', 'Meta'] lakes: [] peak: [('Pico Bolívar', 4980)] sea: ['Atlantic Ocean', 'Caribbean Sea']
+  cargo: fish★★ ← a coast on the Atlantic Ocean; timber★★ ← rainforest climate; iron★★★ ← the Andes, mountains; stone★★★ ← the Andes, mountains; grain★★ ← the Llanos, plains
+  land links: ['BR', 'CO', 'GY']  sea routes: ['AG', 'BB', 'DM', 'GD', 'KN', 'LC', 'PA', 'SR', 'TT', 'VC']
+Vietnam (VN)
+  climate: [('savanna', 0.41), ('warm, dry winter', 0.33), ('monsoon', 0.23)]
+  land: [('range', 'Annamite Range'), ('range', 'Central Highlands'), ('delta', 'Mekong Delta')]
+  rivers: ['Mekong'] lakes: [] peak: [('Fansipan', 3142)] sea: ['South China Sea', 'Gulf of Thailand', 'Gulf of Tonkin']
+  cargo: fish★★ ← a coast on the South China Sea; timber★ ← rainforest climate; iron★★★ ← the Annamite Range, mountains; stone★★★ ← the Annamite Range, mountains; grain★★ ← savanna grassland; spice★★★ ← the world's biggest black pepper grower
+  land links: ['CN', 'KH', 'LA']  sea routes: ['MM', 'MY', 'TH']
+Yemen (YE)
+  climate: [('hot desert', 0.87), ('cold desert', 0.07), ('dry grassland', 0.06)]
+  land: [('desert', "Rub' al Khali")]
+  rivers: [] lakes: [] peak: [("Jabal an Nabi Shu'ayb", 3666)] sea: ['Arabian Sea', 'Red Sea', 'Gulf of Aden']
+  cargo: fish★★ ← a coast on the Arabian Sea; iron★★ ← Jabal an Nabi Shu'ayb (3,666 m), mountains; stone★★ ← mountains up to 3,666 m (Jabal an Nabi Shu'ayb); spice★★★ ← the Rub' al Khali, desert salt
+  land links: ['OM', 'SA']  sea routes: ['DJ', 'ER', 'SO']
+Zambia (ZM)
+  climate: [('warm, dry winter', 0.57), ('savanna', 0.31), ('dry grassland', 0.12)]
+  land: [('plateau', 'Katanga Plateau'), ('range', 'Muchinga Mountains')]
+  rivers: ['Zambezi', 'Kafue'] lakes: ['Lake Mweru', 'Lake Bangweulu'] peak: [('Mount Sunzu', 2067)] sea: []
+  cargo: iron★★ ← the Muchinga Mountains, mountains; stone★★★ ← the Muchinga Mountains, mountains; grain★★ ← a farming climate (warm summers, enough rain)
+  land links: ['AO', 'BW', 'CD', 'MW', 'MZ', 'NA', 'TZ', 'ZW']  sea routes: []
+Zimbabwe (ZW)
+  climate: [('dry grassland', 0.68), ('warm, dry winter', 0.25), ('highland', 0.05)]
+  land: [('range', 'Mount Nyangani')]
+  rivers: [] lakes: [] peak: [('Mount Nyangani', 2592)] sea: []
+  cargo: iron★ ← the Mount Nyangani, mountains; stone★★ ← the Mount Nyangani, mountains; grain★★ ← dry grassland (steppe)
+  land links: ['BW', 'MZ', 'ZA', 'ZM']  sea routes: []
+
+added to join seas: []
+missing: []
