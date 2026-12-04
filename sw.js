@@ -1,6 +1,6 @@
 // Atlas Explorers: High Seas offline support.
 // Change VERSION whenever you upload a new index.html so phones pick up the update.
-const VERSION = "highseas-v1";
+const VERSION = "highseas-v2";
 const CORE = [
   "./",
   "index.html",

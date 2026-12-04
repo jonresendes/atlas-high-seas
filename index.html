@@ -1854,23 +1854,12 @@ span.off { color: rgba(217,194,145,.55); }
 .hs .hs-panel h4 { margin: 10px 0 4px; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: var(--hs-coral-ink); }
 .hs .hs-panel p { margin: 0 0 6px; line-height: 1.4; }
 .hs .hs-note { font-size: .88rem; color: #5A4530; font-weight: 700; }
-/* mode cards with wax seals */
-.hs .hs-modes { display: grid; gap: 8px; }
-.hs .hs-mode { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: center; padding: 10px 12px; border-radius: 6px;
-  background: var(--grain-soft), linear-gradient(180deg, #F6EAD0, var(--hs-parchment)); border: 2px solid var(--hs-rope); color: var(--hs-ink); }
-.hs .hs-mode b { font-family: var(--hs-title); font-weight: 400; font-size: 1.3rem; display: block; line-height: 1.1; }
-.hs .hs-mode small { font-size: .84rem; line-height: 1.3; display: block; }
 .hs .hs-seal { width: 48px; height: 48px; display: grid; place-items: center; font-size: 1.4rem; border-radius: 50%;
   background: radial-gradient(circle at 35% 30%, #E07A60, var(--hs-coral) 45%, #8E3424); box-shadow: inset 0 -3px 0 rgba(0,0,0,.25), 0 0 0 3px #A9432E, 0 3px 0 3px rgba(0,0,0,.25); }
 .hs .hs-tag { font-size: .7rem; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; padding: 3px 8px; border-radius: 99px; background: var(--hs-sea); color: var(--hs-parchment); white-space: nowrap; }
-.hs .hs-mode:first-child .hs-tag { background: var(--hs-gold); color: var(--hs-sea); }
-/* wooden signboards */
-.hs .hs-ports { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
-.hs .hs-sign, .hs .hs-board { position: relative; display: grid; gap: 2px; justify-items: center; text-align: center; padding: 10px 8px; border-radius: 6px; color: var(--hs-parchment);
+.hs .hs-board { position: relative; display: grid; gap: 2px; justify-items: center; text-align: center; padding: 10px 8px; border-radius: 6px; color: var(--hs-parchment);
   background: repeating-linear-gradient(180deg, transparent 0 14px, rgba(0,0,0,.22) 14px 15px), linear-gradient(180deg, #84552F, var(--hs-wood) 60%, var(--hs-wood-d));
   border: 2px solid var(--hs-wood-d); box-shadow: inset 0 1px 0 rgba(255,255,255,.18), 0 3px 0 rgba(0,0,0,.35); }
-.hs .hs-sign span { font-size: 1.5rem; } .hs .hs-sign b { font-family: var(--hs-title); font-weight: 400; font-size: 1.15rem; color: var(--hs-gold); }
-.hs .hs-sign small { font-size: .74rem; font-weight: 800; }
 .hs .hs-seas { display: flex; flex-wrap: wrap; gap: 6px; }
 .hs .hs-board { font: 800 .9rem var(--hs-body); padding: 8px 12px; cursor: pointer; }
 .hs .hs-board[aria-pressed="true"] { background: linear-gradient(180deg, #F3D370, var(--hs-gold)); color: var(--hs-sea); border-color: #7A5622; }
@@ -1948,23 +1937,8 @@ span.off { color: rgba(217,194,145,.55); }
   background: radial-gradient(circle at 35% 30%, #C4604A, var(--hs-coral-ink) 55%, #7E3021); box-shadow: inset 0 -3px 0 rgba(0,0,0,.25), 0 0 0 3px #8E3424, 0 4px 0 3px rgba(0,0,0,.3); }
 .hs .hs-seal-btn:active:not(:disabled) { transform: translateY(3px) scale(.98); box-shadow: inset 0 -1px 0 rgba(0,0,0,.25), 0 0 0 3px #8E3424, 0 1px 0 3px rgba(0,0,0,.3); }
 .hs .hs-seal-btn:disabled { filter: grayscale(.6); opacity: .75; cursor: default; }
-.hs .hs-hold { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; }
-.hs .hs-hold span { display: grid; justify-items: center; width: 64px; } .hs .hs-hold svg { width: 44px; height: 44px; }
-.hs .hs-hold small { font-size: .72rem; font-weight: 800; text-align: center; }
-.hs .hs-cargokey { display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: center; margin-top: 8px; font-weight: 800; font-size: .85rem; }
 .hs .hs-items { grid-column: 2 / 4; display: flex; gap: 2px; } .hs .hs-items svg { width: 28px; height: 28px; }
-.hs .hs-builds { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-.hs .hs-builds li { display: grid; grid-template-columns: auto 1fr auto; gap: 0 8px; align-items: center; }
-.hs .hs-builds small { grid-column: 2; font-size: .82rem; } .hs .hs-builds .hs-ce { grid-row: span 2; }
-.hs .hs-cost { grid-column: 3; grid-row: 1 / 3; font-weight: 900; white-space: nowrap; }
 .hs button:focus-visible { outline: 3px solid var(--hs-gold); outline-offset: 2px; }
-/* the menu banner that opens The Harbour */
-.hsprev { font-family: var(--body, "Nunito"); font-size: .7rem; letter-spacing: .1em; text-transform: uppercase; opacity: .8; }
-.hs.hsentry { display: grid; width: 100%; gap: 2px; justify-items: center; padding: 14px 12px; border-radius: 14px; cursor: pointer; color: var(--hs-parchment);
-  background: radial-gradient(90% 120% at 85% 120%, rgba(212,160,23,.35), transparent 60%), repeating-linear-gradient(180deg, transparent 0 18px, rgba(0,0,0,.25) 18px 19px), linear-gradient(180deg, #1B4A66, var(--hs-sea));
-  border: 3px solid var(--hs-brass); box-shadow: 0 4px 0 rgba(0,0,0,.35); }
-.hs.hsentry .hsentry-t { font-family: var(--hs-title); font-size: 1.7rem; color: var(--hs-gold); line-height: 1.05; }
-.hs.hsentry .hsentry-s { font-weight: 900; font-size: .9rem; }
 
 .hs .hs-logo { font-size: 1.6rem; }
 .hs .hs-plank > div { flex: 1; min-width: 0; }
@@ -1972,6 +1946,35 @@ span.off { color: rgba(217,194,145,.55); }
   font: 800 .7rem var(--hs-body); cursor: pointer; max-width: 92px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .hs .hs-plankbtn span:first-child { font-size: 1.1rem; }
 @media (prefers-reduced-motion: reduce) { .hs .hs-glass .hgs { animation: none; } }
+
+/* ---------- The Harbour (v2): one calm screen, one kind of card ---------- */
+#s-hs.hs { background: radial-gradient(130% 60% at 50% -10%, #1C4E6B 0%, var(--hs-sea) 55%) fixed, var(--hs-sea); }
+#s-hs.hs::after { content: ""; position: fixed; left: 0; right: 0; bottom: 0; height: 90px; pointer-events: none; opacity: .18;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='30'%3E%3Cpath d='M0 20q15-14 30 0t30 0 30 0 30 0' fill='none' stroke='%23F2E3C2' stroke-width='2'/%3E%3C/svg%3E") repeat-x bottom / 120px 30px; }
+.hs .hs-title { margin: 6px 2px 2px; font-family: var(--hs-title); font-weight: 400; font-size: 1.9rem; color: var(--hs-gold); text-align: center; letter-spacing: .02em; }
+.hs .hs-voys { display: grid; gap: 10px; }
+@media (min-width: 720px) { .hs .hs-body { max-width: 900px; } .hs .hs-voys { grid-template-columns: 1fr 1fr; } .hs .hs-voy.first { grid-column: 1 / -1; } }
+.hs .hs-voy { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; align-items: center; width: 100%; padding: 14px 16px; text-align: left; cursor: pointer;
+  font: inherit; color: var(--hs-ink); border-radius: 10px; border: 2px solid var(--hs-rope);
+  background: var(--grain-soft), linear-gradient(180deg, #F7ECD3, var(--hs-parchment)); box-shadow: 0 4px 0 rgba(0,0,0,.28); }
+.hs .hs-voy:active { transform: translateY(2px); box-shadow: 0 2px 0 rgba(0,0,0,.28); }
+.hs .hs-voy .hs-seal { grid-row: span 2; width: 54px; height: 54px; font-size: 1.55rem; }
+.hs .hs-voyt { display: grid; gap: 1px; min-width: 0; }
+.hs .hs-voyt b { font-family: var(--hs-title); font-weight: 400; font-size: 1.45rem; line-height: 1.05; }
+.hs .hs-who { font-size: .74rem; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; color: var(--hs-coral-ink); }
+.hs .hs-voyt small { font-size: .88rem; line-height: 1.3; color: #4A3826; }
+.hs .hs-voy .hs-tag { grid-column: 2; justify-self: start; font-size: .68rem; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; padding: 3px 9px; border-radius: 99px;
+  background: rgba(15,42,61,.1); color: #4A3826; }
+.hs .hs-voy.first { border-color: var(--hs-gold); box-shadow: 0 0 0 2px rgba(212,160,23,.35), 0 4px 0 rgba(0,0,0,.28); }
+.hs .hs-voy.first .hs-tag { background: var(--hs-sea); color: var(--hs-gold); }
+
+/* High Seas is its own game: the whole page is open sea, not Atlas Explorers' chart background */
+html, body { background: #0F2A3D !important; background-image: none !important; }
+.hs .hs-voy { position: relative; padding: 12px 14px; }
+.hs .hs-voy .hs-tag { position: absolute; top: 8px; right: 10px; grid-column: auto; }
+.hs .hs-voy .hs-seal { grid-row: auto; }
+.hs .hs-voyt b { padding-right: 118px; }
+@media (max-width: 420px) { .hs .hs-voy .hs-seal { width: 46px; height: 46px; font-size: 1.3rem; } .hs .hs-voyt small { font-size: .84rem; } .hs .hs-title { font-size: 1.7rem; } }
 </style>
 
 </head>
@@ -2305,7 +2308,7 @@ span.off { color: rgba(217,194,145,.55); }
   <!-- HIGH SEAS: The Harbour (pirate crossover, preview) -->
   <section class="screen hs" id="s-hs" hidden>
     <header class="hs-plank"><span class="hs-logo" aria-hidden="true">⚓</span>
-      <div><h2>The Harbour</h2><small>Atlas Explorers: High Seas</small></div>
+      <div><h2>High Seas</h2><small>The Harbour</small></div>
       <button class="hs-plankbtn" id="hs-captain" type="button"><span aria-hidden="true">🧭</span><span id="hs-who">Captain</span></button>
       <button class="hs-plankbtn" id="hs-rigging" type="button"><span aria-hidden="true">⚙️</span>Rigging</button></header>
     <div class="hs-body" id="hs-body"></div>
@@ -8231,7 +8234,7 @@ if (window.history && history.pushState) {
 }
 
 /* ================= check for updates ================= */
-const APP_VERSION = "highseas-v1";
+const APP_VERSION = "highseas-v2";
 const verNum = v => +((String(v).match(/(\d+)\s*$/) || [0, 0])[1]);
 async function remoteVersion() {
   const res = await fetch("sw.js?check=" + Date.now(), { cache: "no-store" });
@@ -9336,54 +9339,29 @@ function hsHourglass(secs) {
     <path class="hgst" d="M20 27v23"/></svg><b class="num hs-gsec">${secs}</b></div>`;
 }
 
-/* ---------- The Harbour ---------- */
-const HS = { sea: "world", sel: null, q: null, qt: 0, calm: 0, timer: 0, right: 0, asked: 0, doubloons: 0 };
+/* ---------- The Harbour: the home screen, one card per class voyage ---------- */
+const HS = { sea: "world", sel: null };
 const HS_MODES = [
-  ["plunder", "🏴‍☠️", "Plunder!", "Every captain for themselves. Answer to open chests of gold, silver and gems… and plunder a rival.", "Next up"],
-  ["voyage", "⛵", "All Hands Voyage", "The whole class sails one ship around a sea. Every right answer charts the next country.", "Coming soon"],
-  ["flag", "🚩", "Plant Your Flag", "Crews claim territories by answering questions about them, then build docks, forts and lighthouses.", "Coming soon"],
-  ["port", "🏗️", "Port Builders", "Gather cargo from the regions and build the finest port town.", "Coming soon"],
-  ["parley", "⚔️", "Parley", "A 1 v 1 duel between two captains, best of 7.", "Coming soon"]];
-const HS_PORTS = [["🪙", "Buried Treasure", "Pin Drop"], ["🗺️", "Treasure Map", "Hot & Cold"], ["⚖️", "Cargo Weigh-in", "Bigger or Smaller"],
-  ["🕵️", "Spot the Stowaway", "Odd One Out"], ["🦜", "Polly's Pairs", "Memory Match"], ["🧭", "Chart the Coast", "Landform Hunt"]];
-/* Preview switch: High Seas shows on the menu only on devices that opened the game with #highseas (turn off with #nohighseas) */
-function HS_ON() { return false; }   // the menu banner belongs to the preview inside Atlas Explorers
-function HS_ON_OLD() {   // a function declaration, so the menu can ask before this part of the script has run
-  try { if (/#highseas\b/i.test(location.hash)) LS.set("hs", 1); if (/#nohighseas\b/i.test(location.hash)) LS.set("hs", 0); return !!LS.get("hs", 0); } catch (e) { return false; }
-}
-function hsEntryHTML() {
-  return HS_ON() ? `<h3 class="gsec">High Seas <small class="hsprev">preview</small></h3><button class="hs hsentry" id="hs-entry" type="button" aria-label="High Seas: open The Harbour">
-    <span class="hsentry-t">Atlas Explorers: High Seas</span><span class="hsentry-s">⚓ Sail to The Harbour</span></button>` : "";
-}
-function openHarbour() {
-  sfx("tap"); show("s-hs"); hsRender();
-}
-function hsBack() { sfx("tap"); hsStopQ(); }   // The Harbour is the home screen: nothing to go back to
+  { k: "plunder", e: "🏴‍☠️", n: "Plunder!", who: "Every captain for themselves", d: "Answer to open chests of gold, silver and gems, then plunder a rival's haul.", tag: "Sets sail next" },
+  { k: "voyage", e: "⛵", n: "All Hands Voyage", who: "The whole class, one ship", d: "Every right answer charts the next country on the class's route around a sea.", tag: "Coming soon" },
+  { k: "flag", e: "🚩", n: "Plant Your Flag", who: "Crews", d: "Claim territories by answering questions about them, then build docks, forts and lighthouses.", tag: "Coming soon" },
+  { k: "port", e: "🏗️", n: "Port Builders", who: "Captains or crews", d: "Gather cargo, metals and gems from the regions and build the finest port town.", tag: "Coming soon" },
+  { k: "parley", e: "⚔️", n: "Parley", who: "1 v 1", d: "Two captains duel, best of 7. The winner takes a share of the loser's doubloons.", tag: "Coming soon" }];
+function hsEntryHTML() { return ""; }   // the Atlas Explorers menu calls this; High Seas has no banner of its own
+function openHarbour() { show("s-hs"); hsRender(); }
+function hsBack() { sfx("tap"); }   // The Harbour is the home screen: nothing to go back to
 function hsRender() {
   try { const me = plMe(); $("#hs-who").textContent = me ? plShow(me) : "Captain"; } catch (e) {}
   $("#hs-body").innerHTML = `
-    <div class="hs-panel hs-hero"><h2>Welcome aboard, Captain!</h2>
-      <p>Sail the world map, plant your flag on territories by answering questions about them, haul cargo and treasure… and plunder your rivals.</p>
-      <p class="hs-note">The chart and the practice questions work now. The class voyages arrive in the next updates.</p></div>
-    <h3 class="hs-h">Class voyages</h3>
-    <div class="hs-modes">${HS_MODES.map(([k, e, n, d, tag]) => `<div class="hs-mode"><span class="hs-seal" aria-hidden="true">${e}</span><div><b>${esc(n)}</b><small>${esc(d)}</small></div><span class="hs-tag">${tag}</span></div>`).join("")}</div>
-    <h3 class="hs-h">Solo ports</h3>
-    <div class="hs-ports">${HS_PORTS.map(([e, n, b]) => `<div class="hs-sign"><span aria-hidden="true">${e}</span><b>${esc(n)}</b><small>${esc(b)} · coming soon</small></div>`).join("")}</div>
-    <h3 class="hs-h">The chart room</h3>
-    <div class="hs-seas" role="group" aria-label="Pick a sea">${HS_SEAS.map(s => `<button type="button" class="hs-board" data-sea="${s.k}" aria-pressed="${s.k === HS.sea}">${esc(s.t)}</button>`).join("")}</div>
-    <div class="hs-chartwrap"><div class="hs-chart" id="hs-chart"></div><div class="hs-compass" aria-hidden="true">${hsCompass()}</div></div>
-    <p class="hs-key"><span class="k land"></span>Territory <span class="k route"></span>Sea route <span class="k neutral"></span>Uncharted waters (can't be claimed)</p>
-    <div class="hs-panel hs-card" id="hs-card"><p class="hs-note">Tap a territory on the chart to see its cargo and the real geography behind it.</p></div>
-    <h3 class="hs-h">Test the waters</h3>
-    <div class="hs-panel hs-practice" id="hs-practice"></div>
-    <h3 class="hs-h">The treasure in the hold</h3>
-    <div class="hs-panel hs-treasure"><p class="hs-note">The same gems and precious metals you collect in the Trophy Room.</p>
-      <div class="hs-hold">${METALS.filter(m => m.kind === "Precious").map(m => `<span title="${esc(m.n)}">${ingotSVG(m)}<small>${esc(m.n)}</small></span>`).join("")}${GEMS.slice(0, 6).map(g => `<span title="${esc(g.n)}">${gemSVG(g, true)}<small>${esc(g.n)}</small></span>`).join("")}</div>
-      <div class="hs-cargokey">${HS_CARGO.map(x => `<span>${x.e} ${esc(x.n)}</span>`).join("")}</div></div>
-    <h3 class="hs-h">What cargo builds</h3>
-    <div class="hs-panel"><ul class="hs-builds">${HS_BUILD.map(b => `<li><span class="hs-ce" aria-hidden="true">${b.e}</span><b>${esc(b.n)}</b><small>${esc(b.d)}</small><span class="hs-cost">${Object.entries(b.cost).map(([k, n]) => `<span title="${esc(HS_CARGO_BY[k].n)}">${HS_CARGO_BY[k].e}×${n}</span>`).join(" ")}</span></li>`).join("")}</ul></div>`;
-  $("#hs-body").querySelectorAll("[data-sea]").forEach(b => b.onclick = () => { sfx("tap"); HS.sea = b.dataset.sea; HS.sel = null; hsStopQ(); hsRender(); });
-  hsChart(); hsPractice();
+    <h2 class="hs-title">Choose your voyage</h2>
+    <div class="hs-voys">${HS_MODES.map((m, i) => `<button type="button" class="hs-voy${i === 0 ? " first" : ""}" data-voy="${m.k}">
+      <span class="hs-seal" aria-hidden="true">${m.e}</span>
+      <span class="hs-voyt"><b>${esc(m.n)}</b><span class="hs-who">${esc(m.who)}</span><small>${esc(m.d)}</small></span>
+      <span class="hs-tag">${esc(m.tag)}</span></button>`).join("")}</div>`;
+  $("#hs-body").querySelectorAll("[data-voy]").forEach(b => b.onclick = () => {
+    const m = HS_MODES.find(x => x.k === b.dataset.voy); sfx("tap");
+    toast(m.e, `${m.n} is being built`, m.k === "plunder" ? "It sets sail in the next update." : "It sets sail in a later update.");
+  });
 }
 function hsCompass() {
   return `<svg viewBox="0 0 60 60"><circle cx="30" cy="30" r="27" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="30" cy="30" r="21" fill="none" stroke="currentColor" stroke-width=".8" stroke-dasharray="2 2"/>
@@ -9435,37 +9413,8 @@ function hsCard() {
     ${g.l.length ? `<h4>Land borders</h4><div class="hs-chips">${g.l.map(route).join("")}</div>` : ""}
     ${g.s.length ? `<h4>Sea routes</h4><div class="hs-chips">${g.s.map(route).join("")}</div>` : ""}`;
 }
-/* Practice questions in the chosen sea: one captain, one question at a time. Fair play: a wrong answer loses nothing but becalms you for 3 seconds. */
-const HS_AYE = ["Aye!", "Land ho!", "Shiver me timbers, right!", "Arr, well sailed!"], HS_ARR = ["Arr, not quite!", "Man overboard!", "Blimey, not that one!"];
-function hsStopQ() { clearInterval(HS.timer); HS.timer = 0; }
-function hsPractice() {
-  hsStopQ();
-  const box = $("#hs-practice"); if (!box) return;
-  const pool = hsSeaIds(HS.sea).filter(id => hsCanClaim(id) && (S.level === "hard" || EASY.has(id) || HS.sea !== "world"));
-  let q = null; for (let i = 0; i < 20 && !q; i++) q = qPick(pick(pool), S.level);
-  HS.q = q; if (!q) { box.innerHTML = `<p class="hs-note">No questions here yet.</p>`; return; }
-  const c = BY_ID.get(q.countryId), secs = 20;
-  box.innerHTML = `<div class="hs-pq-top"><span class="hs-chip">${flagImg(c)}${esc(c.n)} · ${esc(HS_TOPICS[q.topic])}</span>${hsHourglass(secs)}<span class="hs-wind" aria-label="Wind">⛵ <b class="num">${HS.right}</b>/${HS.asked}</span></div>
-    ${hsQHTML(q)}<div class="hs-feed" id="hs-feed" aria-live="polite"></div>`;
-  let left = secs; HS.qt = performance.now();
-  HS.timer = setInterval(() => { left--; const el = box.querySelector(".hs-gsec"); if (el) el.textContent = Math.max(0, left); if (left <= 0) { hsStopQ(); hsAnswer(-1); } }, 1000);
-  box.querySelectorAll(".hs-plaque").forEach(b => safeTap(b, () => hsAnswer(+b.dataset.i)));
-}
-function hsAnswer(i) {
-  const q = HS.q, box = $("#hs-practice"); if (!q || q.done) return; q.done = true; hsStopQ();
-  const ok = i === q.answer; HS.asked++; if (ok) HS.right++;
-  box.querySelectorAll(".hs-plaque").forEach((b, k) => { b.disabled = true; b.classList.toggle("right", k === q.answer); b.classList.toggle("wrong", k === i && !ok); });
-  box.querySelector(".hs-glass").classList.add("stop");
-  sfx(ok ? "right" : "wrong"); buzz(ok ? 20 : [30, 40, 30]);
-  const feed = $("#hs-feed"), wind = box.querySelector(".hs-wind b"); if (wind) wind.textContent = HS.right;
-  const next = calm => { feed.insertAdjacentHTML("beforeend", `<button class="hs-seal-btn" id="hs-next" type="button"${calm ? " disabled" : ""}>${calm ? `Becalmed… <span class="num">${calm}</span>` : "Next question"}</button>`); };
-  feed.innerHTML = `<p class="${ok ? "ok" : "no"}"><b>${ok ? pick(HS_AYE) : i < 0 ? "The sand ran out!" : pick(HS_ARR)}</b> ${esc(q.fact)}</p>`;
-  if (ok) { next(0); $("#hs-next").onclick = () => { sfx("tap"); hsPractice(); }; return; }
-  let calm = 3; next(calm);
-  HS.timer = setInterval(() => { calm--; const b = $("#hs-next"); if (!b) return hsStopQ();
-    if (calm <= 0) { hsStopQ(); b.disabled = false; b.textContent = "Next question"; b.onclick = () => { sfx("tap"); hsPractice(); }; }
-    else b.querySelector(".num").textContent = calm; }, 1000);
-}
+/* The chart (hsChart, hsCard) is kept for the voyages that sail on it: All Hands Voyage and Plant Your Flag. */
+
 
 $("#hs-rigging").onclick = () => { sfx("tap"); $("#m-settings").click(); };
 $("#hs-captain").onclick = () => { sfx("tap"); $("#passport").click(); };
